@@ -523,3 +523,28 @@ companies:
   tenant: smucker, site: US_External_Careers}
 - {name: 'vanguard [workday]', platform: workday, host: vanguard.wd5.myworkdayjobs.com,
   tenant: vanguard, site: vanguard_external}
+- {name: 'apex-technology-inc [ashby]', platform: ashby, slug: apex-technology-inc}
+- {name: 'drivewealth [ashby]', platform: ashby, slug: drivewealth}
+- {name: 'lendable [ashby]', platform: ashby, slug: lendable}
+- {name: 'parallel [ashby]', platform: ashby, slug: parallel}
+- {name: 5364856uhdfnvbkldfnbhrpkdfgbdvtyhro, platform: greenhouse, slug: 5364856uhdfnvbkldfnbhrpkdfgbdvtyhro}
+- {name: bandwidth, platform: greenhouse, slug: bandwidth}
+- {name: dept, platform: greenhouse, slug: dept}
+- {name: iconiqhandshake, platform: greenhouse, slug: iconiqhandshake}
+- {name: opensesame, platform: greenhouse, slug: opensesame}
+- {name: xpengmotors, platform: greenhouse, slug: xpengmotors}
+- {name: 'veeva [lever]', platform: lever, slug: veeva}
+- {name: 'intel [workday]', platform: workday, host: intel.wd1.myworkdayjobs.com,
+  tenant: intel, site: external}
+- {name: 'macfound [workday]', platform: workday, host: macfound.wd1.myworkdayjobs.com,
+  tenant: macfound, site: MAC_FOUND_EXT_CAREERS}
+- {name: 'mastercard [workday]', platform: workday, host: mastercard.wd1.myworkdayjobs.com,
+  tenant: mastercard, site: CorporateCareers}
+- {name: 'pg [workday]', platform: workday, host: pg.wd5.myworkdayjobs.com, tenant: pg,
+  site: '1000'}
+- {name: 'revantage [workday]', platform: workday, host: revantage.wd1.myworkdayjobs.com,
+  tenant: revantage, site: Revantage}
+- {name: 'salesforce [workday]', platform: workday, host: salesforce.wd12.myworkdayjobs.com,
+  tenant: salesforce, site: Futureforce_Internships}
+- {name: 'tdwilliamson [workday]', platform: workday, host: tdwilliamson.wd1.myworkdayjobs.com,
+  tenant: tdwilliamson, site: TDWCareers}
