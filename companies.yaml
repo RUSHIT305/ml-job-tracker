@@ -548,3 +548,123 @@ companies:
   tenant: salesforce, site: Futureforce_Internships}
 - {name: 'tdwilliamson [workday]', platform: workday, host: tdwilliamson.wd1.myworkdayjobs.com,
   tenant: tdwilliamson, site: TDWCareers}
+- {name: 'affirm [ashby]', platform: ashby, slug: affirm}
+- {name: 'netic [ashby]', platform: ashby, slug: netic}
+- {name: 'podium-automation [ashby]', platform: ashby, slug: podium-automation}
+- {name: 'rescale [ashby]', platform: ashby, slug: rescale}
+- {name: 'rivet [ashby]', platform: ashby, slug: rivet}
+- {name: ambiqmicroinc, platform: greenhouse, slug: ambiqmicroinc}
+- {name: cellsignalingtechnology79, platform: greenhouse, slug: cellsignalingtechnology79}
+- {name: engelhart, platform: greenhouse, slug: engelhart}
+- {name: hootsuite, platform: greenhouse, slug: hootsuite}
+- {name: hyannisportresearch, platform: greenhouse, slug: hyannisportresearch}
+- {name: langanengineeringandenvironmentalservicesllc, platform: greenhouse, slug: langanengineeringandenvironmentalservicesllc}
+- {name: mill, platform: greenhouse, slug: mill}
+- {name: moloco, platform: greenhouse, slug: moloco}
+- {name: podium81, platform: greenhouse, slug: podium81}
+- {name: relativity, platform: greenhouse, slug: relativity}
+- {name: rothesaygraduates, platform: greenhouse, slug: rothesaygraduates}
+- {name: sevenresearch, platform: greenhouse, slug: sevenresearch}
+- {name: southernpovertylawcenter, platform: greenhouse, slug: southernpovertylawcenter}
+- {name: sparksoftcorporation, platform: greenhouse, slug: sparksoftcorporation}
+- {name: tactilemedical, platform: greenhouse, slug: tactilemedical}
+- {name: tanium, platform: greenhouse, slug: tanium}
+- {name: terrapowerllc, platform: greenhouse, slug: terrapowerllc}
+- {name: usafacts, platform: greenhouse, slug: usafacts}
+- {name: verkada, platform: greenhouse, slug: verkada}
+- {name: xometry, platform: greenhouse, slug: xometry}
+- {name: 'diamondfoundry [lever]', platform: lever, slug: diamondfoundry}
+- {name: 'ekimetrics [lever]', platform: lever, slug: ekimetrics}
+- {name: 'sonatype [lever]', platform: lever, slug: sonatype}
+- {name: 'aaaie [workday]', platform: workday, host: aaaie.wd1.myworkdayjobs.com,
+  tenant: aaaie, site: CSAACareers2}
+- {name: 'amat [workday]', platform: workday, host: amat.wd1.myworkdayjobs.com, tenant: amat,
+  site: External}
+- {name: 'ameren [workday]', platform: workday, host: ameren.wd1.myworkdayjobs.com,
+  tenant: ameren, site: External}
+- {name: 'amfam [workday]', platform: workday, host: amfam.wd1.myworkdayjobs.com,
+  tenant: amfam, site: Careers}
+- {name: 'amgen [workday]', platform: workday, host: amgen.wd1.myworkdayjobs.com,
+  tenant: amgen, site: careers}
+- {name: 'analogdevices [workday]', platform: workday, host: analogdevices.wd1.myworkdayjobs.com,
+  tenant: analogdevices, site: External}
+- {name: 'andersonsinc [workday]', platform: workday, host: andersonsinc.wd1.myworkdayjobs.com,
+  tenant: andersonsinc, site: TheAndersonsCareers}
+- {name: 'apacheip [workday]', platform: workday, host: apacheip.wd1.myworkdayjobs.com,
+  tenant: apacheip, site: apache_careers}
+- {name: 'archgroup [workday]', platform: workday, host: archgroup.wd1.myworkdayjobs.com,
+  tenant: archgroup, site: careers}
+- {name: 'arkbluecross [workday]', platform: workday, host: arkbluecross.wd1.myworkdayjobs.com,
+  tenant: arkbluecross, site: abcbs_external_careers}
+- {name: 'assurant [workday]', platform: workday, host: assurant.wd1.myworkdayjobs.com,
+  tenant: assurant, site: Assurant_Careers}
+- {name: 'aveva [workday]', platform: workday, host: aveva.wd3.myworkdayjobs.com,
+  tenant: aveva, site: AVEVA_careers}
+- {name: 'awg [workday]', platform: workday, host: awg.wd3.myworkdayjobs.com, tenant: awg,
+  site: AW}
+- {name: 'barclays [workday]', platform: workday, host: barclays.wd3.myworkdayjobs.com,
+  tenant: barclays, site: External_Career_Site_Barclays}
+- {name: 'bcbsma [workday]', platform: workday, host: bcbsma.wd5.myworkdayjobs.com,
+  tenant: bcbsma, site: bcbsma}
+- {name: 'bcbst [workday]', platform: workday, host: bcbst.wd1.myworkdayjobs.com,
+  tenant: bcbst, site: External}
+- {name: 'bmo [workday]', platform: workday, host: bmo.wd3.myworkdayjobs.com, tenant: bmo,
+  site: External}
+- {name: 'bmo [workday]', platform: workday, host: bmo.wd3.myworkdayjobs.com, tenant: bmo,
+  site: Privileged}
+- {name: 'cambridgeassociates [workday]', platform: workday, host: cambridgeassociates.wd5.myworkdayjobs.com,
+  tenant: cambridgeassociates, site: Handshake}
+- {name: 'campingworld [workday]', platform: workday, host: campingworld.wd5.myworkdayjobs.com,
+  tenant: campingworld, site: Jobs}
+- {name: 'cartech [workday]', platform: workday, host: cartech.wd5.myworkdayjobs.com,
+  tenant: cartech, site: CTCExternal}
+- {name: 'cat [workday]', platform: workday, host: cat.wd5.myworkdayjobs.com, tenant: cat,
+  site: CaterpillarCareers}
+- {name: 'citi [workday]', platform: workday, host: citi.wd5.myworkdayjobs.com, tenant: citi,
+  site: '2'}
+- {name: 'cohesity [workday]', platform: workday, host: cohesity.wd5.myworkdayjobs.com,
+  tenant: cohesity, site: Cohesity_Careers}
+- {name: 'compassion [workday]', platform: workday, host: compassion.wd5.myworkdayjobs.com,
+  tenant: compassion, site: compassioncareers}
+- {name: 'conning [workday]', platform: workday, host: conning.wd503.myworkdayjobs.com,
+  tenant: conning, site: conningcareers}
+- {name: 'cranecompany [workday]', platform: workday, host: cranecompany.wd5.myworkdayjobs.com,
+  tenant: cranecompany, site: Careers}
+- {name: 'crowe [workday]', platform: workday, host: crowe.wd12.myworkdayjobs.com,
+  tenant: crowe, site: external_careers}
+- {name: 'dimensional [workday]', platform: workday, host: dimensional.wd5.myworkdayjobs.com,
+  tenant: dimensional, site: dfa_careers}
+- {name: 'gevernova [workday]', platform: workday, host: gevernova.wd5.myworkdayjobs.com,
+  tenant: gevernova, site: vernova_externalsite}
+- {name: 'godirect [workday]', platform: workday, host: godirect.wd5.myworkdayjobs.com,
+  tenant: godirect, site: voya_jobs}
+- {name: 'livenation [workday]', platform: workday, host: livenation.wd503.myworkdayjobs.com,
+  tenant: livenation, site: LNExternalSite}
+- {name: 'my7elevenhr [workday]', platform: workday, host: my7elevenhr.wd12.myworkdayjobs.com,
+  tenant: my7elevenhr, site: Careers}
+- {name: 'nutrabolt [workday]', platform: workday, host: nutrabolt.wd108.myworkdayjobs.com,
+  tenant: nutrabolt, site: BloomNu_Careers}
+- {name: 'salesforce [workday]', platform: workday, host: salesforce.wd12.myworkdayjobs.com,
+  tenant: salesforce, site: External_Career_Site}
+- {name: 'salesforce [workday]', platform: workday, host: salesforce.wd12.myworkdayjobs.com,
+  tenant: salesforce, site: Futureforce_NewGradRoles}
+- {name: 'signetjewelers [workday]', platform: workday, host: signetjewelers.wd1.myworkdayjobs.com,
+  tenant: signetjewelers, site: SignetCorporateCareers}
+- {name: 'son [workday]', platform: workday, host: son.wd108.myworkdayjobs.com, tenant: son,
+  site: NebraskaStateCareers}
+- {name: 'swib [workday]', platform: workday, host: swib.wd12.myworkdayjobs.com, tenant: swib,
+  site: ext}
+- {name: 'texascapitalbank [workday]', platform: workday, host: texascapitalbank.wd12.myworkdayjobs.com,
+  tenant: texascapitalbank, site: Careers}
+- {name: 'trinzic [workday]', platform: workday, host: trinzic.wd115.myworkdayjobs.com,
+  tenant: trinzic, site: Trinzic_Careers}
+- {name: 'tsc [workday]', platform: workday, host: tsc.wd12.myworkdayjobs.com, tenant: tsc,
+  site: TSC-Careers}
+- {name: 'tt [workday]', platform: workday, host: tt.wd503.myworkdayjobs.com, tenant: tt,
+  site: thorntontomasetti}
+- {name: 'veradigm [workday]', platform: workday, host: veradigm.wd12.myworkdayjobs.com,
+  tenant: veradigm, site: VR}
+- {name: 'withum [workday]', platform: workday, host: withum.wd108.myworkdayjobs.com,
+  tenant: withum, site: CR_Career_Site}
+- {name: 'zebra [workday]', platform: workday, host: zebra.wd501.myworkdayjobs.com,
+  tenant: zebra, site: Zebra_careers}
