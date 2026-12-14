@@ -668,3 +668,42 @@ companies:
   tenant: withum, site: CR_Career_Site}
 - {name: 'zebra [workday]', platform: workday, host: zebra.wd501.myworkdayjobs.com,
   tenant: zebra, site: Zebra_careers}
+- {name: 'G2 [ashby]', platform: ashby, slug: G2}
+- {name: 'agentdynamics [ashby]', platform: ashby, slug: agentdynamics}
+- {name: 'american-housing [ashby]', platform: ashby, slug: american-housing}
+- {name: 'austinsensing [ashby]', platform: ashby, slug: austinsensing}
+- {name: 'basecamp-research [ashby]', platform: ashby, slug: basecamp-research}
+- {name: 'bayesianhealth [ashby]', platform: ashby, slug: bayesianhealth}
+- {name: 'helsing [ashby]', platform: ashby, slug: helsing}
+- {name: 'kaluza [ashby]', platform: ashby, slug: kaluza}
+- {name: 'machinacognita [ashby]', platform: ashby, slug: machinacognita}
+- {name: 'parasail [ashby]', platform: ashby, slug: parasail}
+- {name: 'parspec [ashby]', platform: ashby, slug: parspec}
+- {name: 'remarcable-inc [ashby]', platform: ashby, slug: remarcable-inc}
+- {name: aon3d, platform: greenhouse, slug: aon3d}
+- {name: chaosindustries, platform: greenhouse, slug: chaosindustries}
+- {name: echodyneinternships, platform: greenhouse, slug: echodyneinternships}
+- {name: eulerity, platform: greenhouse, slug: eulerity}
+- {name: forwardnetworks, platform: greenhouse, slug: forwardnetworks}
+- {name: galaxydigitalservices, platform: greenhouse, slug: galaxydigitalservices}
+- {name: geniussports, platform: greenhouse, slug: geniussports}
+- {name: grvty, platform: greenhouse, slug: grvty}
+- {name: heartflowinc, platform: greenhouse, slug: heartflowinc}
+- {name: krollbondratingagency, platform: greenhouse, slug: krollbondratingagency}
+- {name: merqube, platform: greenhouse, slug: merqube}
+- {name: nasdaq, platform: greenhouse, slug: nasdaq}
+- {name: nationallifeinsurancecompany, platform: greenhouse, slug: nationallifeinsurancecompany}
+- {name: 'emersoncollective [lever]', platform: lever, slug: emersoncollective}
+- {name: 'evr [lever]', platform: lever, slug: evr}
+- {name: 'gauntlet [lever]', platform: lever, slug: gauntlet}
+- {name: 'humble-robotics [lever]', platform: lever, slug: humble-robotics}
+- {name: 'until [lever]', platform: lever, slug: until}
+- {name: 'virginiagreen [lever]', platform: lever, slug: virginiagreen}
+- {name: 'menasha [workday]', platform: workday, host: menasha.wd12.myworkdayjobs.com,
+  tenant: menasha, site: menashacorp}
+- {name: 'nc [workday]', platform: workday, host: nc.wd108.myworkdayjobs.com, tenant: nc,
+  site: NC_Careers}
+- {name: 'tandemdiabetes [workday]', platform: workday, host: tandemdiabetes.wd12.myworkdayjobs.com,
+  tenant: tandemdiabetes, site: tandemdiabetes}
+- {name: 'theclearinghouse [workday]', platform: workday, host: theclearinghouse.wd108.myworkdayjobs.com,
+  tenant: theclearinghouse, site: TheClearingHouse}
