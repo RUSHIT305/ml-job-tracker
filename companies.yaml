@@ -707,3 +707,72 @@ companies:
   tenant: tandemdiabetes, site: tandemdiabetes}
 - {name: 'theclearinghouse [workday]', platform: workday, host: theclearinghouse.wd108.myworkdayjobs.com,
   tenant: theclearinghouse, site: TheClearingHouse}
+- {name: 'angi [ashby]', platform: ashby, slug: angi}
+- {name: 'cobot [ashby]', platform: ashby, slug: cobot}
+- {name: 'freetrade [ashby]', platform: ashby, slug: freetrade}
+- {name: 'hedge [ashby]', platform: ashby, slug: hedge}
+- {name: 'hud [ashby]', platform: ashby, slug: hud}
+- {name: 'hudson-pacific-properties [ashby]', platform: ashby, slug: hudson-pacific-properties}
+- {name: 'niantic-spatial [ashby]', platform: ashby, slug: niantic-spatial}
+- {name: 'philolabs [ashby]', platform: ashby, slug: philolabs}
+- {name: amperesand, platform: greenhouse, slug: amperesand}
+- {name: clevelandguardiansbops, platform: greenhouse, slug: clevelandguardiansbops}
+- {name: densityai, platform: greenhouse, slug: densityai}
+- {name: neptunemedical, platform: greenhouse, slug: neptunemedical}
+- {name: pathward, platform: greenhouse, slug: pathward}
+- {name: planetlabs, platform: greenhouse, slug: planetlabs}
+- {name: quantumspacellc, platform: greenhouse, slug: quantumspacellc}
+- {name: rocketlab, platform: greenhouse, slug: rocketlab}
+- {name: smartsheetjobads, platform: greenhouse, slug: smartsheetjobads}
+- {name: smartsheetur, platform: greenhouse, slug: smartsheetur}
+- {name: spacekinetic, platform: greenhouse, slug: spacekinetic}
+- {name: 'esrtreit [lever]', platform: lever, slug: esrtreit}
+- {name: 'mirego [lever]', platform: lever, slug: mirego}
+- {name: 'steerbridge [lever]', platform: lever, slug: steerbridge}
+- {name: 'tahoebio-ai [lever]', platform: lever, slug: tahoebio-ai}
+- {name: 'amfam [workday]', platform: workday, host: amfam.wd1.myworkdayjobs.com,
+  tenant: amfam, site: AmFamGroupInternCareers}
+- {name: 'bristolmyerssquibb [workday]', platform: workday, host: bristolmyerssquibb.wd5.myworkdayjobs.com,
+  tenant: bristolmyerssquibb, site: bms}
+- {name: 'broadcom [workday]', platform: workday, host: broadcom.wd1.myworkdayjobs.com,
+  tenant: broadcom, site: external_career}
+- {name: 'costar [workday]', platform: workday, host: costar.wd1.myworkdayjobs.com,
+  tenant: costar, site: confidential}
+- {name: 'draper [workday]', platform: workday, host: draper.wd5.myworkdayjobs.com,
+  tenant: draper, site: Draper_Careers}
+- {name: 'freddiemac [workday]', platform: workday, host: freddiemac.wd5.myworkdayjobs.com,
+  tenant: freddiemac, site: External}
+- {name: 'generalmotors [workday]', platform: workday, host: generalmotors.wd5.myworkdayjobs.com,
+  tenant: generalmotors, site: Careers_GM}
+- {name: 'hitachi [workday]', platform: workday, host: hitachi.wd1.myworkdayjobs.com,
+  tenant: hitachi, site: hitachi}
+- {name: 'hntb [workday]', platform: workday, host: hntb.wd5.myworkdayjobs.com, tenant: hntb,
+  site: hntb_careers}
+- {name: 'hntb [workday]', platform: workday, host: hntb.wd5.myworkdayjobs.com, tenant: hntb,
+  site: hntb_university_careers}
+- {name: 'humana [workday]', platform: workday, host: humana.wd5.myworkdayjobs.com,
+  tenant: humana, site: humana_external_career_site}
+- {name: 'insulet [workday]', platform: workday, host: insulet.wd5.myworkdayjobs.com,
+  tenant: insulet, site: insuletcareers}
+- {name: 'invesco [workday]', platform: workday, host: invesco.wd1.myworkdayjobs.com,
+  tenant: invesco, site: IVZ}
+- {name: 'jci [workday]', platform: workday, host: jci.wd5.myworkdayjobs.com, tenant: jci,
+  site: JCI}
+- {name: 'jj [workday]', platform: workday, host: jj.wd5.myworkdayjobs.com, tenant: jj,
+  site: JJ}
+- {name: 'myhrabc [workday]', platform: workday, host: myhrabc.wd5.myworkdayjobs.com,
+  tenant: myhrabc, site: Global}
+- {name: 'nwis [workday]', platform: workday, host: nwis.wd12.myworkdayjobs.com, tenant: nwis,
+  site: NW}
+- {name: 'pae [workday]', platform: workday, host: pae.wd1.myworkdayjobs.com, tenant: pae,
+  site: amentum_careers}
+- {name: 'racetrac [workday]', platform: workday, host: racetrac.wd5.myworkdayjobs.com,
+  tenant: racetrac, site: ssc}
+- {name: 'spscommerce [workday]', platform: workday, host: spscommerce.wd108.myworkdayjobs.com,
+  tenant: spscommerce, site: SPS}
+- {name: 'stbancorp [workday]', platform: workday, host: stbancorp.wd5.myworkdayjobs.com,
+  tenant: stbancorp, site: ST_Bank_Careers}
+- {name: 'tp [workday]', platform: workday, host: tp.wd107.myworkdayjobs.com, tenant: tp,
+  site: TP-ICAP}
+- {name: 'velco [workday]', platform: workday, host: velco.wd12.myworkdayjobs.com,
+  tenant: velco, site: VELCO}
