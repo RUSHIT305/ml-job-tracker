@@ -1,6 +1,5 @@
-# Currently open matching roles (6689)
+# Currently open matching roles (6731)
 
-- **5364856uhdfnvbkldfnbhrpkdfgbdvtyhro** | Quantitative Investment Research Intern (London) | London | https://job-boards.greenhouse.io/5364856uhdfnvbkldfnbhrpkdfgbdvtyhro/jobs/8926928002
 - **abridge [ashby]** | Associate General Counsel, AI Products   | SF Office | https://jobs.ashbyhq.com/Abridge/c709786d-5d36-4c8a-b973-e4cd0c2a16cd
 - **abridge [ashby]** | Engineering Leader, GenAI | SF Office | https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d
 - **abridge [ashby]** | Member of Data Science Staff | SF Office | https://jobs.ashbyhq.com/Abridge/c3837e7e-2d59-49b6-95dc-0f670494fb31
@@ -13,14 +12,14 @@
 - **addepar1** | AI Engineering Intern - Summer 2027 | New York, NY | https://job-boards.greenhouse.io/addepar1/jobs/8927543002
 - **addepar1** | Data Engineering Intern - Summer 2027 | New York, NY | https://job-boards.greenhouse.io/addepar1/jobs/8910327002
 - **addepar1** | Full Stack Software Engineer - Alts & Data Management | New York, NY | https://job-boards.greenhouse.io/addepar1/jobs/8912699002
-- **addepar1** | Portfolio Analytics Architect | Salt Lake City, UT | https://job-boards.greenhouse.io/addepar1/jobs/8576364002
 - **addepar1** | Portfolio Analytics Architect | Pune, India | https://job-boards.greenhouse.io/addepar1/jobs/8906935002
+- **addepar1** | Portfolio Analytics Architect | Salt Lake City, UT | https://job-boards.greenhouse.io/addepar1/jobs/8576364002
 - **addepar1** | Portfolio Analytics Architect (Investment Management) | Salt Lake City, UT | https://job-boards.greenhouse.io/addepar1/jobs/8722300002
 - **addepar1** | Portfolio Data Analyst Intern - Summer 2027 | Edinburgh, UK | https://job-boards.greenhouse.io/addepar1/jobs/8910310002
 - **addepar1** | Software Engineer - Customer Facing Applied AI  | Remote, USA | https://job-boards.greenhouse.io/addepar1/jobs/8879308002
 - **addepar1** | Software Engineer - Trading  | Pune, India | https://job-boards.greenhouse.io/addepar1/jobs/8972729002
-- **addepar1** | Software Engineering Intern - Summer 2027 | New York, NY | https://job-boards.greenhouse.io/addepar1/jobs/8927531002
 - **addepar1** | Software Engineering Intern - Summer 2027 | Edinburgh, UK | https://job-boards.greenhouse.io/addepar1/jobs/8927507002
+- **addepar1** | Software Engineering Intern - Summer 2027 | New York, NY | https://job-boards.greenhouse.io/addepar1/jobs/8927531002
 - **addepar1** | Staff Backend Software Engineer - Platform Integration | New York, NY | https://job-boards.greenhouse.io/addepar1/jobs/8569217002
 - **addepar1** | Staff Full-Stack Software Engineer - Advisor Experience | New York, NY | https://job-boards.greenhouse.io/addepar1/jobs/8816121002
 - **addepar1** | Staff Infrastructure Engineer | Poland | https://job-boards.greenhouse.io/addepar1/jobs/8895825002
@@ -30,16 +29,16 @@
 - **affirm** | Software Engineer I, Backend | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8222697003
 - **affirm** | Software Engineer I, Backend  | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8222698003
 - **affirm** | Software Engineer I, Backend (Edge Traffic)    | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8208526003
-- **affirm** | Software Engineer II - CIAM | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8040753003
 - **affirm** | Software Engineer II - CIAM | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8040751003
+- **affirm** | Software Engineer II - CIAM | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8040753003
 - **affirm** | Software Engineer II - Enterprise IAM | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8016932003
+- **affirm** | Software Engineer II, Backend | Remote Poland | https://job-boards.greenhouse.io/affirm/jobs/8197315003
+- **affirm** | Software Engineer II, Backend | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8196112003
 - **affirm** | Software Engineer II, Backend | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8207671003
 - **affirm** | Software Engineer II, Backend | Remote Spain | https://job-boards.greenhouse.io/affirm/jobs/8197317003
 - **affirm** | Software Engineer II, Backend | Remote UK | https://job-boards.greenhouse.io/affirm/jobs/8201566003
-- **affirm** | Software Engineer II, Backend | Remote Poland | https://job-boards.greenhouse.io/affirm/jobs/8197315003
-- **affirm** | Software Engineer II, Backend | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8196112003
-- **affirm** | Software Engineer II, Full Stack (Card Acquisition) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8032175003
 - **affirm** | Software Engineer II, Full Stack (Card Acquisition) | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8032173003
+- **affirm** | Software Engineer II, Full Stack (Card Acquisition) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8032175003
 - **affirm** | Software Engineer II, Full Stack (Card Pre-Swipe Experience) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8042399003
 - **affirm** | Software Engineer II, Full stack (Open Banking) | Remote UK | https://job-boards.greenhouse.io/affirm/jobs/8197543003
 - **affirm** | Software Engineer II, Fullstack (App Experience) | Remote US | https://job-boards.greenhouse.io/affirm/jobs/7819445003
@@ -49,20 +48,21 @@
 - **affirm** | Software Engineer II, Fullstack (Contact Channels) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8042371003
 - **affirm** | Software Engineer II, Fullstack (Repayment UX) | Remote Poland | https://job-boards.greenhouse.io/affirm/jobs/8040392003
 - **affirm** | Software Engineer II, Fullstack (Repayment UX) | Remote Spain | https://job-boards.greenhouse.io/affirm/jobs/8040394003
-- **affirm** | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8207833003
 - **affirm** | Software Engineer II, Fullstack (Zero to One Labs) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8207835003
+- **affirm** | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8207833003
 - **affirm** | Software Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | https://job-boards.greenhouse.io/affirm/jobs/8011590003
 - **affirm** | Software Engineer, Early Career (NYC) | New York, New York, United States | https://job-boards.greenhouse.io/affirm/jobs/8008649003
 - **affirm** | Software Engineer, Early Career (SF) | San Francisco, California, United States | https://job-boards.greenhouse.io/affirm/jobs/8010617003
-- **affirm** | Staff Security Engineer, Enterprise AI | Remote US | https://job-boards.greenhouse.io/affirm/jobs/7994553003
 - **affirm** | Staff Security Engineer, Enterprise AI | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/7994555003
+- **affirm** | Staff Security Engineer, Enterprise AI | Remote US | https://job-boards.greenhouse.io/affirm/jobs/7994553003
 - **agave [ashby]** | Customer Solutions Engineer (CSE) | San Francisco | https://jobs.ashbyhq.com/Agave/a8b424c2-ccef-4b16-8614-6973e79581a4
 - **agave [ashby]** | Software Engineer | San Francisco | https://jobs.ashbyhq.com/Agave/986e328a-7d38-4092-a3ac-e54dcafe1287
 - **agentdynamics [ashby]** | Forward Deployed Software Engineer (Early Career) | San Francisco Bay Area | https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346
-- **airbnb** | Machine Learning Engineer, Assistance Engineering | Remote-USA | https://careers.airbnb.com/positions/7826337?gh_jid=7826337
+- **airbnb** | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | https://careers.airbnb.com/positions/8506861?gh_jid=8506861
 - **airbnb** | Machine Learning Engineer, Assistance Engineering | Beijing, China | https://careers.airbnb.com/positions/7716341?gh_jid=7716341
+- **airbnb** | Machine Learning Engineer, Assistance Engineering | Remote-USA | https://careers.airbnb.com/positions/7826337?gh_jid=7826337
 - **airbnb** | Software Engineer, Tech Foundations | Brazil | https://careers.airbnb.com/positions/8263303?gh_jid=8263303
-- **airbnb** | Staff Advanced Analytics, Community Blueprint Quality | United States | https://careers.airbnb.com/positions/8207095?gh_jid=8207095
+- **airbnb** | Staff Advanced Analytics, Community Blueprint Quality | San Francisco, California | https://careers.airbnb.com/positions/8207095?gh_jid=8207095
 - **airbnb** | Staff Client Platform Engineer, Tech Foundations | San Francisco, CA | https://careers.airbnb.com/positions/8469738?gh_jid=8469738
 - **airbnb** | Staff Data Scientist - Martech Platform (ML/Algos) | San Francisco, CA | https://careers.airbnb.com/positions/8350696?gh_jid=8350696
 - **airbnb** | Staff Data Scientist, Marketplace Intelligence and Forecasting | San Francisco, CA | https://careers.airbnb.com/positions/8470346?gh_jid=8470346
@@ -117,6 +117,7 @@
 - **Amazon** | Applied Scientist, Center for Quantum Computing | Pasadena, California, USA | https://www.amazon.jobs/en/jobs/10632475/applied-scientist-center-for-quantum-computing
 - **Amazon** | Applied Scientist, Center for Quantum Computing | Pasadena, California, USA | https://www.amazon.jobs/en/jobs/10632165/applied-scientist-center-for-quantum-computing
 - **Amazon** | Applied Scientist, European International Technology, Selection Circularity | Clichy, Ile-de-France, FRA | https://www.amazon.jobs/en/jobs/10630807/applied-scientist-european-international-technology-selection-circularity
+- **Amazon** | Applied Scientist, Last Mile Science | Bellevue, Washington, USA | https://www.amazon.jobs/en/jobs/10634531/applied-scientist-last-mile-science
 - **Amazon** | Applied Scientist, Manipulation, Fauna | Bellevue, Washington, USA | https://www.amazon.jobs/en/jobs/10633441/applied-scientist-manipulation-fauna
 - **Amazon** | Applied Scientist, Numerical & Floating-Point Verification, Annapurna Neuron ARG | Seattle, Washington, USA | https://www.amazon.jobs/en/jobs/10633939/applied-scientist-numerical-floating-point-verification-annapurna-neuron-arg
 - **Amazon** | Applied Scientist, Personalization, Personalization Strategic Initiatives Science | Tel Aviv-Yafo, Tel Aviv, ISR | https://www.amazon.jobs/en/jobs/10628124/applied-scientist-personalization-personalization-strategic-initiatives-science
@@ -155,7 +156,6 @@
 - **Amazon** | Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services | Taipei City, TWN | https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services
 - **Amazon** | Software Dev Engineer Internship, Amazon Linux | Dresden, Saxony, DEU | https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux
 - **Amazon** | Software Dev Engineer Internship, Database,  DBS Redshift | Berlin, Berlin, DEU | https://www.amazon.jobs/en/jobs/10631867/software-dev-engineer-internship-database-dbs-redshift
-- **Amazon** | Software Development Engineer | Sunnyvale, California, USA | https://www.amazon.jobs/en/jobs/10630479/software-development-engineer
 - **Amazon** | Software Development Engineer | New York, New York, USA | https://www.amazon.jobs/en/jobs/10631606/software-development-engineer
 - **Amazon** | Software Development Engineer | New York, New York, USA | https://www.amazon.jobs/en/jobs/10631604/software-development-engineer
 - **Amazon** | Software Development Engineer II, Business Data Technologies - Huron | Detroit, Michigan, USA | https://www.amazon.jobs/en/jobs/10633461/software-development-engineer-ii-business-data-technologies-huron
@@ -219,13 +219,13 @@
 - **andurilindustries** | Avionics Systems Engineer, Space  | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5300687007?gh_jid=5300687007
 - **andurilindustries** | Battery Systems Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5290158007?gh_jid=5290158007
 - **andurilindustries** | Chief Software Engineer, Space Ground Systems  | Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5145121007?gh_jid=5145121007
-- **andurilindustries** | Classified Cloud & Platform Engineer | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007
 - **andurilindustries** | Classified Cloud & Platform Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5269017007?gh_jid=5269017007
+- **andurilindustries** | Classified Cloud & Platform Engineer | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5271233007?gh_jid=5271233007
 - **andurilindustries** | Classified Systems Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5267122007?gh_jid=5267122007
 - **andurilindustries** | Compute Systems Architect - Expeditionary AI/HPC Data Centers | Mountain View, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5285298007?gh_jid=5285298007
 - **andurilindustries** | Compute Systems Architect - Expeditionary AI/HPC Data Centers | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5183431007?gh_jid=5183431007
-- **andurilindustries** | Computer Vision Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007
 - **andurilindustries** | Computer Vision Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5016334007?gh_jid=5016334007
+- **andurilindustries** | Computer Vision Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5016001007?gh_jid=5016001007
 - **andurilindustries** | Computer Vision Engineer, Space Special Programs | Chantilly, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5320698007?gh_jid=5320698007
 - **andurilindustries** | Deployed Site Reliability Engineer | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5328926007?gh_jid=5328926007
 - **andurilindustries** | DevOps Engineer | Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5030386007?gh_jid=5030386007
@@ -253,11 +253,11 @@
 - **andurilindustries** | Fluids Systems Engineer, Space Emerging Talent | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5317205007?gh_jid=5317205007
 - **andurilindustries** | Forward Deployed Engineer, Air Defense (FDE) | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5057206007?gh_jid=5057206007
 - **andurilindustries** | Forward Deployed Engineer, Production Technology | Raleigh, North Carolina, United States | https://boards.greenhouse.io/andurilindustries/jobs/5309459007?gh_jid=5309459007
+- **andurilindustries** | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Seattle, Washington, United States | https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007
 - **andurilindustries** | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5304081007?gh_jid=5304081007
+- **andurilindustries** | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Anchorage, Alaska, United States | https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007
 - **andurilindustries** | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Colorado Springs, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5283460007?gh_jid=5283460007
 - **andurilindustries** | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Honolulu, Hawaii, United States | https://boards.greenhouse.io/andurilindustries/jobs/5155536007?gh_jid=5155536007
-- **andurilindustries** | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Anchorage, Alaska, United States | https://boards.greenhouse.io/andurilindustries/jobs/5311846007?gh_jid=5311846007
-- **andurilindustries** | Forward Deployed Software Engineer, Connected Warfare (Active Clearance) | Seattle, Washington, United States | https://boards.greenhouse.io/andurilindustries/jobs/4263030007?gh_jid=4263030007
 - **andurilindustries** | Forward Deployed Software Engineer, JBLM (Active Clearance) | Tacoma, Washington, United States | https://boards.greenhouse.io/andurilindustries/jobs/5286149007?gh_jid=5286149007
 - **andurilindustries** | Frontend Software Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5147775007?gh_jid=5147775007
 - **andurilindustries** | Fuel Systems Engineer, Aircraft | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5311800007?gh_jid=5311800007
@@ -265,11 +265,11 @@
 - **andurilindustries** | Full Stack Software Engineer | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5089044007?gh_jid=5089044007
 - **andurilindustries** | Full Stack Software Engineer - Core Infrastructure | Atlanta, Georgia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5271092007?gh_jid=5271092007
 - **andurilindustries** | Fullstack Software Engineer, ArsenalOS | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5186859007?gh_jid=5186859007
-- **andurilindustries** | Ground Software Engineer, Space | Colorado Springs, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007
-- **andurilindustries** | Ground Software Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007
-- **andurilindustries** | Ground Software Engineer, Space | Chantilly, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5199990007?gh_jid=5199990007
 - **andurilindustries** | Ground Software Engineer, Space | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4767772007?gh_jid=4767772007
+- **andurilindustries** | Ground Software Engineer, Space | Chantilly, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5199990007?gh_jid=5199990007
 - **andurilindustries** | Ground Software Engineer, Space | Chantilly, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5197127007?gh_jid=5197127007
+- **andurilindustries** | Ground Software Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4497427007?gh_jid=4497427007
+- **andurilindustries** | Ground Software Engineer, Space | Colorado Springs, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5143734007?gh_jid=5143734007
 - **andurilindustries** | HPC Systems Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5278381007?gh_jid=5278381007
 - **andurilindustries** | Information System Security Engineer | Huntsville, Alabama, United States; Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5287701007?gh_jid=5287701007
 - **andurilindustries** | Infra Software Engineer, Agentic Runtime | Costa Mesa, California, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5211164007?gh_jid=5211164007
@@ -283,15 +283,15 @@
 - **andurilindustries** | Machine Learning Tracking Engineer | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007
 - **andurilindustries** | Manufacturing Engineer II, Barracuda | Ashville, Ohio, United States | https://boards.greenhouse.io/andurilindustries/jobs/5261764007?gh_jid=5261764007
 - **andurilindustries** | Manufacturing Engineer, 2nd Shift Barracuda | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5290325007?gh_jid=5290325007
-- **andurilindustries** | Manufacturing Engineer, Barracuda | Ashville, Ohio, United States | https://boards.greenhouse.io/andurilindustries/jobs/5261749007?gh_jid=5261749007
 - **andurilindustries** | Manufacturing Engineer, Barracuda | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5138275007?gh_jid=5138275007
+- **andurilindustries** | Manufacturing Engineer, Barracuda | Ashville, Ohio, United States | https://boards.greenhouse.io/andurilindustries/jobs/5261749007?gh_jid=5261749007
 - **andurilindustries** | Manufacturing Engineer, Barracuda Energetics Integration | Dallas, Texas, United States | https://boards.greenhouse.io/andurilindustries/jobs/5318920007?gh_jid=5318920007
 - **andurilindustries** | Manufacturing Software Engineer, Secure Communications | Ashville, Ohio, United States | https://boards.greenhouse.io/andurilindustries/jobs/5080387007?gh_jid=5080387007
 - **andurilindustries** | Manufacturing Test Engineer, Software/Electrical | Quonset, Rhode Island, United States | https://boards.greenhouse.io/andurilindustries/jobs/5174864007?gh_jid=5174864007
 - **andurilindustries** | Manufacturing Test Engineering, Software | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5271177007?gh_jid=5271177007
 - **andurilindustries** | Mechanical Design Engineer, Hardware Platform, 2+ years of experience | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5232438007?gh_jid=5232438007
-- **andurilindustries** | Mission Software Engineer | Reston, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5214858007?gh_jid=5214858007
 - **andurilindustries** | Mission Software Engineer | Amsterdam, North Holland, Netherlands | https://boards.greenhouse.io/andurilindustries/jobs/5102993007?gh_jid=5102993007
+- **andurilindustries** | Mission Software Engineer | Reston, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5214858007?gh_jid=5214858007
 - **andurilindustries** | Mission Software Engineer - Undersea Reconnaissance & Strike | Boston, Massachusetts, United States; Quincy, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5226471007?gh_jid=5226471007
 - **andurilindustries** | Mission Software Engineer - Vehicle Software | Melbourne, Victoria, Australia | https://boards.greenhouse.io/andurilindustries/jobs/5295391007?gh_jid=5295391007
 - **andurilindustries** | Mission Software Engineer, Air Vehicle Autonomy, C++ | Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4673932007?gh_jid=4673932007
@@ -314,25 +314,25 @@
 - **andurilindustries** | Mission Systems Firmware Engineer, Clearance Eligible | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007
 - **andurilindustries** | Mission Systems Software Engineer, Clearance Eligible | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007
 - **andurilindustries** | MSE, Vehicle Software, RUST | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5218934007?gh_jid=5218934007
-- **andurilindustries** | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Seattle, Washington, United States | https://boards.greenhouse.io/andurilindustries/jobs/5134069007?gh_jid=5134069007
+- **andurilindustries** | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Quonset, Rhode Island, United States | https://boards.greenhouse.io/andurilindustries/jobs/5134065007?gh_jid=5134065007
 - **andurilindustries** | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5050511007?gh_jid=5050511007
 - **andurilindustries** | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5127000007?gh_jid=5127000007
-- **andurilindustries** | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Quonset, Rhode Island, United States | https://boards.greenhouse.io/andurilindustries/jobs/5134065007?gh_jid=5134065007
 - **andurilindustries** | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Boston, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5311861007?gh_jid=5311861007
+- **andurilindustries** | Multinational Digital Infrastructure - Full Stack SW Eng. (US) | Seattle, Washington, United States | https://boards.greenhouse.io/andurilindustries/jobs/5134069007?gh_jid=5134069007
 - **andurilindustries** | Open Architecture Systems Engineer, Ground Systems | Costa Mesa, California, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5173109007?gh_jid=5173109007
 - **andurilindustries** | Open Architecture Systems Engineer, Mission Systems | Costa Mesa, California, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5173074007?gh_jid=5173074007
 - **andurilindustries** | Open Architecture Systems Engineer, UCI Command & Control | Costa Mesa, California, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4657146007?gh_jid=4657146007
 - **andurilindustries** | Operations Analyst, Hardware Platform Operations | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5286764007?gh_jid=5286764007
 - **andurilindustries** | Orbital Software Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4872480007?gh_jid=4872480007
-- **andurilindustries** | Platform Engineer | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5295936007?gh_jid=5295936007
 - **andurilindustries** | Platform Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5295246007?gh_jid=5295246007
+- **andurilindustries** | Platform Engineer | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5295936007?gh_jid=5295936007
 - **andurilindustries** | Platform Engineer, Radar | Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5256305007?gh_jid=5256305007
 - **andurilindustries** | Power Systems Architect,  Expeditionary AI/HPC Data Center Infrastructure | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5225307007?gh_jid=5225307007
-- **andurilindustries** | Product Quality Engineer - Barracuda | Santa Ana, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5203832007?gh_jid=5203832007
 - **andurilindustries** | Product Quality Engineer - Barracuda | Santa Ana, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5271320007?gh_jid=5271320007
+- **andurilindustries** | Product Quality Engineer - Barracuda | Santa Ana, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5203832007?gh_jid=5203832007
+- **andurilindustries** | Product Security Engineer, Programs | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007
 - **andurilindustries** | Product Security Engineer, Programs | Quincy, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5183808007?gh_jid=5183808007
 - **andurilindustries** | Product Security Engineer, Programs | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5041620007?gh_jid=5041620007
-- **andurilindustries** | Product Security Engineer, Programs | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5042718007?gh_jid=5042718007
 - **andurilindustries** | Production Software Engineer, DevOps | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5329850007?gh_jid=5329850007
 - **andurilindustries** | Production Software Engineer, Radar Systems | Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007
 - **andurilindustries** | Production Test Specialist, Barracuda | Santa Ana, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5205902007?gh_jid=5205902007
@@ -346,8 +346,8 @@
 - **andurilindustries** | Research Scientist | Huntsville, Alabama, United States | https://boards.greenhouse.io/andurilindustries/jobs/5240170007?gh_jid=5240170007
 - **andurilindustries** | Research Scientist, Battlespace Awareness | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5281204007?gh_jid=5281204007
 - **andurilindustries** | Research Scientist, Battlespace Awareness  | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5281205007?gh_jid=5281205007
-- **andurilindustries** | Research Scientist, Path Planning  | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5326542007?gh_jid=5326542007
 - **andurilindustries** | Research Scientist, Path Planning  | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5323757007?gh_jid=5323757007
+- **andurilindustries** | Research Scientist, Path Planning  | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5326542007?gh_jid=5326542007
 - **andurilindustries** | RF Integration Systems Engineer, Early Career | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5303550007?gh_jid=5303550007
 - **andurilindustries** | RF Mission Systems Engineer, Air Dominance & Strike, Active Clearance | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5181436007?gh_jid=5181436007
 - **andurilindustries** | Robotic Software Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5183145007?gh_jid=5183145007
@@ -355,8 +355,8 @@
 - **andurilindustries** | Robotics Engineer | Melbourne, Victoria, Australia | https://boards.greenhouse.io/andurilindustries/jobs/4972426007?gh_jid=4972426007
 - **andurilindustries** | Robotics Engineer, Manufacturing Automation  | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5234661007?gh_jid=5234661007
 - **andurilindustries** | Robotics Software Engineer | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007
-- **andurilindustries** | Robotics Software Engineer  | Atlanta, Georgia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007
 - **andurilindustries** | Robotics Software Engineer  | Atlanta, Georgia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5078772007?gh_jid=5078772007
+- **andurilindustries** | Robotics Software Engineer  | Atlanta, Georgia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4968127007?gh_jid=4968127007
 - **andurilindustries** | Robotics Software Engineer - Undersea Dominance  | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5196757007?gh_jid=5196757007
 - **andurilindustries** | Robotics Software Engineer, Air Vehicle Autonomy | Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4673939007?gh_jid=4673939007
 - **andurilindustries** | Robotics Software Engineer, Maneuver Dominance | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5113527007?gh_jid=5113527007
@@ -364,12 +364,12 @@
 - **andurilindustries** | Robotics Software Engineer, Sensor Integration  | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5096506007?gh_jid=5096506007
 - **andurilindustries** | Robotics Software Engineer, Vehicle Software | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4672892007?gh_jid=4672892007
 - **andurilindustries** | Rust Software Engineer, Secure Communications | Reston, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5322036007?gh_jid=5322036007
-- **andurilindustries** | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5226942007?gh_jid=5226942007
 - **andurilindustries** | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5275462007?gh_jid=5275462007
+- **andurilindustries** | Scientific Software Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5226942007?gh_jid=5226942007
 - **andurilindustries** | Site Reliability Engineer | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5328927007?gh_jid=5328927007
-- **andurilindustries** | Site Reliability Engineer - Deployed, Connected Warfare | Seattle, Washington, United States | https://boards.greenhouse.io/andurilindustries/jobs/5050317007?gh_jid=5050317007
 - **andurilindustries** | Site Reliability Engineer - Deployed, Connected Warfare | Colorado Springs, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5321775007?gh_jid=5321775007
 - **andurilindustries** | Site Reliability Engineer - Deployed, Connected Warfare | Honolulu, Hawaii, United States | https://boards.greenhouse.io/andurilindustries/jobs/5321772007?gh_jid=5321772007
+- **andurilindustries** | Site Reliability Engineer - Deployed, Connected Warfare | Seattle, Washington, United States | https://boards.greenhouse.io/andurilindustries/jobs/5050317007?gh_jid=5050317007
 - **andurilindustries** | Site Reliability Engineer, Strategic Defense | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5272039007?gh_jid=5272039007
 - **andurilindustries** | Software Development Engineer in Test | Dublin, Dublin, Ireland | https://boards.greenhouse.io/andurilindustries/jobs/5277965007?gh_jid=5277965007
 - **andurilindustries** | Software Engineer | Melbourne, Victoria, Australia | https://boards.greenhouse.io/andurilindustries/jobs/4948330007?gh_jid=4948330007
@@ -387,16 +387,15 @@
 - **andurilindustries** | Software Engineer - Underseas Recon & Strike | Boston, Massachusetts, United States; Quincy, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5239515007?gh_jid=5239515007
 - **andurilindustries** | Software Engineer, Active Clearance, Air Defense | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4939543007?gh_jid=4939543007
 - **andurilindustries** | Software Engineer, Agent Platform | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5174717007?gh_jid=5174717007
-- **andurilindustries** | Software Engineer, AI | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5293883007?gh_jid=5293883007
 - **andurilindustries** | Software Engineer, Air & Missile Defense | Huntsville, Alabama, United States | https://boards.greenhouse.io/andurilindustries/jobs/5240173007?gh_jid=5240173007
 - **andurilindustries** | Software Engineer, Air Defense | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5134169007?gh_jid=5134169007
 - **andurilindustries** | Software Engineer, Air Defense | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5151652007?gh_jid=5151652007
 - **andurilindustries** | Software Engineer, Anvil | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4932828007?gh_jid=4932828007
 - **andurilindustries** | Software Engineer, Battlespace Awareness | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5240165007?gh_jid=5240165007
-- **andurilindustries** | Software Engineer, Battlespace Awareness  | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5281214007?gh_jid=5281214007
 - **andurilindustries** | Software Engineer, Battlespace Awareness  | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5281215007?gh_jid=5281215007
-- **andurilindustries** | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007
+- **andurilindustries** | Software Engineer, Battlespace Awareness  | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5281214007?gh_jid=5281214007
 - **andurilindustries** | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5226943007?gh_jid=5226943007
+- **andurilindustries** | Software Engineer, C++ | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5275463007?gh_jid=5275463007
 - **andurilindustries** | Software Engineer, Connected Warfare | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4596297007?gh_jid=4596297007
 - **andurilindustries** | Software Engineer, Full Stack | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4836302007?gh_jid=4836302007
 - **andurilindustries** | Software Engineer, Ghost | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4932891007?gh_jid=4932891007
@@ -409,8 +408,8 @@
 - **andurilindustries** | Software Engineer, Radar | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5327747007?gh_jid=5327747007
 - **andurilindustries** | Software Engineer, Robotics Tracking and Fusion | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007
 - **andurilindustries** | Software Engineer, Robotics Tracking and Fusion | Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5323632007?gh_jid=5323632007
-- **andurilindustries** | Software Engineer, Rust  | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007
 - **andurilindustries** | Software Engineer, Rust  | Broomfield, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5324107007?gh_jid=5324107007
+- **andurilindustries** | Software Engineer, Rust  | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5324105007?gh_jid=5324105007
 - **andurilindustries** | Software Engineer, Satellite Command and Control | Colorado Springs, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5225303007?gh_jid=5225303007
 - **andurilindustries** | Software Engineer, Satellite Command and Control | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5179761007?gh_jid=5179761007
 - **andurilindustries** | Software Engineer, Sensor Fusion | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5240169007?gh_jid=5240169007
@@ -462,19 +461,19 @@
 - **andurilindustries** | Supplier Quality Data Analytics Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5244483007?gh_jid=5244483007
 - **andurilindustries** | System Security Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5275224007?gh_jid=5275224007
 - **andurilindustries** | Systems Engineer | London, England, United Kingdom | https://boards.greenhouse.io/andurilindustries/jobs/5306537007?gh_jid=5306537007
-- **andurilindustries** | Systems Engineer | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5043205007?gh_jid=5043205007
-- **andurilindustries** | Systems Engineer | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4929997007?gh_jid=4929997007
-- **andurilindustries** | Systems Engineer | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4843948007?gh_jid=4843948007
-- **andurilindustries** | Systems Engineer | Huntsville, Alabama, United States | https://boards.greenhouse.io/andurilindustries/jobs/5223625007?gh_jid=5223625007
 - **andurilindustries** | Systems Engineer | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4931248007?gh_jid=4931248007
+- **andurilindustries** | Systems Engineer | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4929997007?gh_jid=4929997007
 - **andurilindustries** | Systems Engineer | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5151191007?gh_jid=5151191007
+- **andurilindustries** | Systems Engineer | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4843948007?gh_jid=4843948007
+- **andurilindustries** | Systems Engineer | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5043205007?gh_jid=5043205007
+- **andurilindustries** | Systems Engineer | Huntsville, Alabama, United States | https://boards.greenhouse.io/andurilindustries/jobs/5223625007?gh_jid=5223625007
 - **andurilindustries** | Systems Engineer (Integration & Test), Intelligence Systems  | Reston, Virginia, United States | https://boards.greenhouse.io/andurilindustries/jobs/5232215007?gh_jid=5232215007
 - **andurilindustries** | Systems Engineer - Machine Learning | Colorado Springs, Colorado, United States; Huntsville, Alabama, United States | https://boards.greenhouse.io/andurilindustries/jobs/5272037007?gh_jid=5272037007
 - **andurilindustries** | Systems Engineer - Missile Defense | Colorado Springs, Colorado, United States; Huntsville, Alabama, United States | https://boards.greenhouse.io/andurilindustries/jobs/5272035007?gh_jid=5272035007
 - **andurilindustries** | Systems Engineer, Advanced Concepts | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5311807007?gh_jid=5311807007
 - **andurilindustries** | Systems Engineer, Advanced Effects, Active Clearance | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4657118007?gh_jid=4657118007
-- **andurilindustries** | Systems Engineer, Air Defense | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4843950007?gh_jid=4843950007
 - **andurilindustries** | Systems Engineer, Air Defense | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5242751007?gh_jid=5242751007
+- **andurilindustries** | Systems Engineer, Air Defense | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4843950007?gh_jid=4843950007
 - **andurilindustries** | Systems Engineer, Air Defense  | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5242787007?gh_jid=5242787007
 - **andurilindustries** | Systems Engineer, Air Vehicle Systems | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5173154007?gh_jid=5173154007
 - **andurilindustries** | Systems Engineer, C2 Integration, Active Clearance | Ashville, Ohio, United States; Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5233972007?gh_jid=5233972007
@@ -487,8 +486,8 @@
 - **andurilindustries** | Systems Engineer, Mission Autonomy, Active Clearance | Costa Mesa, California, United States; Washington, District of Columbia, United States | https://boards.greenhouse.io/andurilindustries/jobs/4653705007?gh_jid=4653705007
 - **andurilindustries** | Systems Engineer, Quality | Irvine, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5291271007?gh_jid=5291271007
 - **andurilindustries** | Systems Engineer, Space | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4922336007?gh_jid=4922336007
-- **andurilindustries** | Systems Engineer, Space Imaging | Boulder, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007
 - **andurilindustries** | Systems Engineer, Space Imaging | Waltham, Massachusetts, United States | https://boards.greenhouse.io/andurilindustries/jobs/5309779007?gh_jid=5309779007
+- **andurilindustries** | Systems Engineer, Space Imaging | Boulder, Colorado, United States | https://boards.greenhouse.io/andurilindustries/jobs/5309791007?gh_jid=5309791007
 - **andurilindustries** | Systems Security Engineer, Anti-Tamper | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5044386007?gh_jid=5044386007
 - **andurilindustries** | Systems Security Engineer, Programs | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/4961987007?gh_jid=4961987007
 - **andurilindustries** | Technical Operations Engineer - Barracuda | Costa Mesa, California, United States | https://boards.greenhouse.io/andurilindustries/jobs/5298680007?gh_jid=5298680007
@@ -514,42 +513,44 @@
 - **anthropic** | Applied AI Architect | Sydney, Australia | https://job-boards.greenhouse.io/anthropic/jobs/5450798008
 - **anthropic** | Applied AI Architect | Mumbai, India | https://job-boards.greenhouse.io/anthropic/jobs/5424310008
 - **anthropic** | Applied AI Architect ( Global Customers) | Bangalore, India | https://job-boards.greenhouse.io/anthropic/jobs/5461252008
-- **anthropic** | Applied AI Architect, Beneficial Deployment | Sydney, Australia | https://job-boards.greenhouse.io/anthropic/jobs/5486780008
 - **anthropic** | Applied AI Architect, Beneficial Deployment | Bangalore, India | https://job-boards.greenhouse.io/anthropic/jobs/5486776008
+- **anthropic** | Applied AI Architect, Beneficial Deployment | Sydney, Australia | https://job-boards.greenhouse.io/anthropic/jobs/5486780008
 - **anthropic** | Applied AI Architect, Beneficial Deployments (Global & Public Health) | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5471361008
 - **anthropic** | Applied AI Architect, Beneficial Deployments (Global Education) | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5502942008
 - **anthropic** | Applied AI Architect, Beneficial Deployments (Non-Profits) | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5484035008
 - **anthropic** | Applied AI Architect, Commercial | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5192805008
-- **anthropic** | Applied AI Architect, Cyber | Tokyo, Japan | https://job-boards.greenhouse.io/anthropic/jobs/5507447008
 - **anthropic** | Applied AI Architect, Cyber | Seoul, South Korea | https://job-boards.greenhouse.io/anthropic/jobs/5507449008
+- **anthropic** | Applied AI Architect, Cyber | Tokyo, Japan | https://job-boards.greenhouse.io/anthropic/jobs/5507447008
 - **anthropic** | Applied AI Architect, Cyber Partnerships | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5515203008
 - **anthropic** | Applied AI Architect, Cyber Specialist  | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5445806008
 - **anthropic** | Applied AI Architect, Cybersecurity | Bangalore, India | https://job-boards.greenhouse.io/anthropic/jobs/5507935008
 - **anthropic** | Applied AI Architect, Democratic Partnerships  | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5473198008
 - **anthropic** | Applied AI Architect, Digital Natives Business  | Munich, Germany | https://job-boards.greenhouse.io/anthropic/jobs/5226862008
 - **anthropic** | Applied AI Architect, Enterprise Tech | San Francisco, CA | New York City, NY | Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/5383335008
-- **anthropic** | Applied AI Architect, Industries | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5502013008
+- **anthropic** | Applied AI Architect, Healthcare & Life Sciences | Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5345085008
 - **anthropic** | Applied AI Architect, Industries | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5390765008
-- **anthropic** | Applied AI Architect, Industries | New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/4461444008
-- **anthropic** | Applied AI Architect, Industries | Paris, France | https://job-boards.greenhouse.io/anthropic/jobs/5482967008
 - **anthropic** | Applied AI Architect, Industries | Zürich, CH | https://job-boards.greenhouse.io/anthropic/jobs/5466640008
-- **anthropic** | Applied AI Architect, Industries  | Milan, Italy | https://job-boards.greenhouse.io/anthropic/jobs/5390770008
+- **anthropic** | Applied AI Architect, Industries | Paris, France | https://job-boards.greenhouse.io/anthropic/jobs/5482967008
+- **anthropic** | Applied AI Architect, Industries | New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/4461444008
+- **anthropic** | Applied AI Architect, Industries | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5502013008
 - **anthropic** | Applied AI Architect, Industries  | Munich, Germany | https://job-boards.greenhouse.io/anthropic/jobs/5390778008
+- **anthropic** | Applied AI Architect, Industries  | Milan, Italy | https://job-boards.greenhouse.io/anthropic/jobs/5390770008
 - **anthropic** | Applied AI Architect, Partnerships | Sydney, Australia | https://job-boards.greenhouse.io/anthropic/jobs/5472677008
-- **anthropic** | Applied AI Architect, Partnerships | Bangalore, India | https://job-boards.greenhouse.io/anthropic/jobs/5447368008
-- **anthropic** | Applied AI Architect, Partnerships | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5432583008
 - **anthropic** | Applied AI Architect, Partnerships | Munich, Germany | https://job-boards.greenhouse.io/anthropic/jobs/5426933008
+- **anthropic** | Applied AI Architect, Partnerships | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5432583008
+- **anthropic** | Applied AI Architect, Partnerships | Bangalore, India | https://job-boards.greenhouse.io/anthropic/jobs/5447368008
 - **anthropic** | Applied AI Architect, Partnerships  | San Francisco, CA | New York City, NY | Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/5300430008
 - **anthropic** | Applied AI Architect, Public Sector  | Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5382518008
-- **anthropic** | Applied AI Architect, Public Sector (Federal Civilan) | New York City, NY; San Francisco, CA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5455627008
+- **anthropic** | Applied AI Architect, Public Sector (Federal Civilian) | New York City, NY; San Francisco, CA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5455627008
 - **anthropic** | Applied AI Architect, Public Sector (GovTech) | Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5460211008
+- **anthropic** | Applied AI Architect, Public Sector (National Laboratories) | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5515594008
 - **anthropic** | Applied AI Architect, Public Sector (State & Local Government) | Boston, MA; New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5455618008
-- **anthropic** | Applied AI Architect, Startups | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5406982008
 - **anthropic** | Applied AI Architect, Startups | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5432573008
+- **anthropic** | Applied AI Architect, Startups | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5406982008
 - **anthropic** | Applied AI Architect, Strategic Enterprise Tech | San Francisco, CA | New York City, NY | Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/5409008008
 - **anthropic** | Applied AI Architect, Technology Partnerships | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5491480008
-- **anthropic** | Applied AI Architect,Cybersecurity | Sydney, Australia | https://job-boards.greenhouse.io/anthropic/jobs/5507949008
 - **anthropic** | Applied AI Architect,Cybersecurity | Singapore | https://job-boards.greenhouse.io/anthropic/jobs/5507943008
+- **anthropic** | Applied AI Architect,Cybersecurity | Sydney, Australia | https://job-boards.greenhouse.io/anthropic/jobs/5507949008
 - **anthropic** | Applied AI Architects, Partner | Seoul, South Korea | https://job-boards.greenhouse.io/anthropic/jobs/5432554008
 - **anthropic** | Applied AI Architects, Partner  | Tokyo, Japan | https://job-boards.greenhouse.io/anthropic/jobs/5439499008
 - **anthropic** | Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design) | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5437172008
@@ -564,16 +565,17 @@
 - **anthropic** | Autonomous Systems Security Engineer | Remote-Friendly (Travel Required) | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5462972008
 - **anthropic** | AV Engineer, Platform & Automation | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5383714008
 - **anthropic** | Commercial Legal Specialist, Technical AI Implementation | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5432000008
+- **anthropic** | Community Platform & Analytics Architect | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5517700008
 - **anthropic** | Compute & Infrastructure Counsel, Networks & Datacenter Operations | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5501579008
 - **anthropic** | Compute & Infrastructure Counsel, Regulatory Compliance | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/5504676008
 - **anthropic** | Developer Relations, Platform | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5206870008
 - **anthropic** | DevOps / AgentOps Engineer, GTM Systems | New York City, NY; San Francisco, CA; Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/5392856008
 - **anthropic** | Finance & Strategy Compute, Infrastructure | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5443875008
 - **anthropic** | Forward Deployed  Engineer | Tokyo, Japan | https://job-boards.greenhouse.io/anthropic/jobs/5497409008
+- **anthropic** | Forward Deployed Engineer | Munich, Germany | https://job-boards.greenhouse.io/anthropic/jobs/5391016008
 - **anthropic** | Forward Deployed Engineer | New York City, NY; San Francisco, CA; Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/5302966008
 - **anthropic** | Forward Deployed Engineer | Paris, France | https://job-boards.greenhouse.io/anthropic/jobs/5391021008
 - **anthropic** | Forward Deployed Engineer | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5423029008
-- **anthropic** | Forward Deployed Engineer | Munich, Germany | https://job-boards.greenhouse.io/anthropic/jobs/5391016008
 - **anthropic** | Front End Engineer, Marketing | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5386971008
 - **anthropic** | Frontend Chip Design Engineer | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5500970008
 - **anthropic** | Growth Account Executive, AI Native | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/4423394008
@@ -609,16 +611,16 @@
 - **anthropic** | Research Engineer, Beneficial Deployments | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5485188008
 - **anthropic** | Research Engineer, Code RL (Reinforcement Learning) | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5254364008
 - **anthropic** | Research Engineer, Cybersecurity RL | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5459191008
-- **anthropic** | Research Engineer, Cybersecurity RL (Reinforcement Learning) | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5463598008
 - **anthropic** | Research Engineer, Cybersecurity RL (Reinforcement Learning) | Zürich, CH | https://job-boards.greenhouse.io/anthropic/jobs/5412334008
+- **anthropic** | Research Engineer, Cybersecurity RL (Reinforcement Learning) | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5463598008
 - **anthropic** | Research Engineer, Discovery | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/4669581008
 - **anthropic** | Research Engineer, Interpretability | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/4980430008
 - **anthropic** | Research Engineer, Knowledge Team | Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/4017331008
 - **anthropic** | Research Engineer, Life Sciences | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5265365008
 - **anthropic** | Research Engineer, Machine Learning (Reinforcement Learning) | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5115935008
 - **anthropic** | Research Engineer, Machine Learning (Reinforcement Learning)  | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/4613568008
-- **anthropic** | Research Engineer, Machine Learning (RL Velocity) | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5198074008
 - **anthropic** | Research Engineer, Machine Learning (RL Velocity) | Remote-Friendly (Travel-Required) | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5198108008
+- **anthropic** | Research Engineer, Machine Learning (RL Velocity) | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5198074008
 - **anthropic** | Research Engineer, Post-Training Model Evaluations | San Francisco, CA | Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/5198255008
 - **anthropic** | Research Engineer, Pretraining | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5119713008
 - **anthropic** | Research Engineer, Pretraining Scaling | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/4938432008
@@ -651,8 +653,8 @@
 - **anthropic** | Security Software Engineer, Claude Code | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5501749008
 - **anthropic** | Security Software Engineer, Detection & Response Platform | New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | Seattle, WA; Washington, DC | https://job-boards.greenhouse.io/anthropic/jobs/4595463008
 - **anthropic** | Software Engineer, Beneficial Deployments  | San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/4942024008
-- **anthropic** | Software Engineer, Business Technology | New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5400153008
 - **anthropic** | Software Engineer, Business Technology | London, UK | https://job-boards.greenhouse.io/anthropic/jobs/5400160008
+- **anthropic** | Software Engineer, Business Technology | New York City, NY | Seattle, WA; San Francisco, CA | New York City, NY | https://job-boards.greenhouse.io/anthropic/jobs/5400153008
 - **anthropic** | Software Engineer, Education | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5389305008
 - **anthropic** | Software Engineer, Labs | San Francisco, CA | New York City, NY | Seattle, WA | https://job-boards.greenhouse.io/anthropic/jobs/5017202008
 - **anthropic** | Software Engineer, Model-to-Product Behavior Engineering | San Francisco, CA | https://job-boards.greenhouse.io/anthropic/jobs/5487188008
@@ -912,6 +914,7 @@
 - **austinsensing [ashby]** | Software Test Engineer Intern | Austin, TX | https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d
 - **authenticinsurance** | New Grad Software Engineer | New York, New York, United States | https://job-boards.greenhouse.io/authenticinsurance/jobs/4114318009
 - **authenticinsurance** | Software Engineer - Platform | New York, New York, United States | https://job-boards.greenhouse.io/authenticinsurance/jobs/4114312009
+- **axontalentcommunity** | 2027 US Software Engineering Internship  | Seattle, Washington, United States | https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003
 - **backbone [ashby]** | Founding Engineer, Backend & Infra | San Francisco | https://jobs.ashbyhq.com/backbone/ba8c05b9-5553-4b47-bf89-ff841ba0d163
 - **backbone [ashby]** | Founding Engineer, Forward Deployed | San Francisco | https://jobs.ashbyhq.com/backbone/6900ff42-1dde-4fa5-9695-a7ecad7402eb
 - **bagsfm [ashby]** | Junior Full Stack Engineer | New York | https://jobs.ashbyhq.com/bagsfm/012239d1-0c6c-4e87-9cfa-22d8ba4e5cb4
@@ -987,10 +990,10 @@
 - **benchling [ashby]** | Software Engineer, Tools and Automation | San Francisco, CA | https://jobs.ashbyhq.com/benchling/ba0bcb25-d2e9-4ef6-ada0-dc5f7ea5424e
 - **benchling [ashby]** | Strategic AI Partnerships  | San Francisco, CA | https://jobs.ashbyhq.com/benchling/3c6c6e91-8ff6-49b7-8c16-a752f5a10495
 - **biohub** | AI Research Scientist Intern | New York, NY (Hybrid); Redwood City, CA (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/8400682
-- **biohub** | Machine Learning Engineer, AI | New York, NY (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7747522
 - **biohub** | Machine Learning Engineer, AI | Redwood City, CA (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7793658
-- **biohub** | Research Engineer, AI | New York, NY (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7747517
+- **biohub** | Machine Learning Engineer, AI | New York, NY (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7747522
 - **biohub** | Research Engineer, AI | Redwood City, CA (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7793665
+- **biohub** | Research Engineer, AI | New York, NY (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7747517
 - **biohub** | Research Scientist, AI | Redwood City, CA (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7793644
 - **biohub** | Research Scientist, AI | New York, NY (Hybrid) | https://job-boards.greenhouse.io/biohub/jobs/7747518
 - **bis [lever]** | Junior Data Analyst | Sherwood Park, Alberta | https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b
@@ -1025,15 +1028,18 @@
 - **brex** | Data Scientist II, Applied ML | São Paulo, São Paulo, Brazil | https://www.brex.com/careers/8735070002?gh_jid=8735070002
 - **brex** | Data Scientist II, Applied ML | San Francisco, California, United States | https://www.brex.com/careers/8783482002?gh_jid=8783482002
 - **brex** | Embedded Implementation Consultant | New York, New York, United States | https://www.brex.com/careers/8958834002?gh_jid=8958834002
-- **brex** | Software Engineer II, Backend | New York, New York, United States | https://www.brex.com/careers/8815443002?gh_jid=8815443002
+- **brex** | Product Counsel, Spend Software | San Francisco, California, United States | https://www.brex.com/careers/8995875002?gh_jid=8995875002
+- **brex** | Product Counsel, Spend Software | New York, New York, United States | https://www.brex.com/careers/8996111002?gh_jid=8996111002
+- **brex** | Product Counsel, Spend Software | Seattle, Washington, United States | https://www.brex.com/careers/8996112002?gh_jid=8996112002
 - **brex** | Software Engineer II, Backend | San Francisco, California, United States | https://www.brex.com/careers/8815438002?gh_jid=8815438002
+- **brex** | Software Engineer II, Backend | New York, New York, United States | https://www.brex.com/careers/8815443002?gh_jid=8815443002
 - **brex** | Software Engineer II, Backend | Vancouver, British Columbia, Canada | https://www.brex.com/careers/8815512002?gh_jid=8815512002
-- **brex** | Software Engineer II, Data Enablement Platform | San Francisco, California, United States | https://www.brex.com/careers/8605070002?gh_jid=8605070002
 - **brex** | Software Engineer II, Data Enablement Platform | New York, New York, United States | https://www.brex.com/careers/8605062002?gh_jid=8605062002
 - **brex** | Software Engineer II, Data Enablement Platform | Seattle, Washington, United States | https://www.brex.com/careers/8605074002?gh_jid=8605074002
+- **brex** | Software Engineer II, Data Enablement Platform | San Francisco, California, United States | https://www.brex.com/careers/8605070002?gh_jid=8605070002
+- **brex** | Software Engineer II, Frontend (Banking) | New York, New York, United States | https://www.brex.com/careers/8928935002?gh_jid=8928935002
 - **brex** | Software Engineer II, Frontend (Banking) | Seattle, Washington, United States | https://www.brex.com/careers/8939939002?gh_jid=8939939002
 - **brex** | Software Engineer II, Frontend (Banking) | San Francisco, California, United States | https://www.brex.com/careers/8939938002?gh_jid=8939938002
-- **brex** | Software Engineer II, Frontend (Banking) | New York, New York, United States | https://www.brex.com/careers/8928935002?gh_jid=8928935002
 - **brex** | Software Engineer II, Identity and Access Management | São Paulo, São Paulo, Brazil | https://www.brex.com/careers/8860822002?gh_jid=8860822002
 - **brex** | Software Engineer II, Product | São Paulo, São Paulo, Brazil | https://www.brex.com/careers/8815246002?gh_jid=8815246002
 - **brex** | Software Engineer, Internship - 2027 | São Paulo, São Paulo, Brazil | https://www.brex.com/careers/8935242002?gh_jid=8935242002
@@ -1048,7 +1054,6 @@
 - **capitalone [workday]** | AI Engineer 4 (Gen AI Platform Services: Agentic Systems) | 5 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/AI-Engineer-4--Gen-AI-Platform-Services--Agentic-Systems-_R1004590-1
 - **capitalone [workday]** | AI Engineer 4 (MLX, Agentic AI, Gen AI workflows) | 5 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-4--MLX--Agentic-AI--Gen-AI-workflows--GraphRAG-_R1004621-1
 - **capitalone [workday]** | AI Engineer 5 (AI Foundations) | 3 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--AI-Foundations-_R1007059
-- **capitalone [workday]** | AI Engineer 5 (AI Foundations, Agentic Systems and Personalization) | 4 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--AI-Foundations--Agentic-Systems-and-Personalization-_R1007158-1
 - **capitalone [workday]** | AI Engineer 5 (FM Hosting, LLM Inference) | 5 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/AI-Engineer-5--FM-Hosting--LLM-Inference-_R1007467-1
 - **capitalone [workday]** | AI Engineer 5 (FM Hosting, LLM inference) | 5 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1
 - **capitalone [workday]** | AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services) | 5 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/AI-Engineer-5--MLX--Agentic-AI--Gen-AI-platform-Services-_R1001094-1
@@ -1064,6 +1069,7 @@
 - **capitalone [workday]** | Data Engineer 4 - Intelligent Foundations and Experiences (IFX) | 2 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Data-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1003010-1
 - **capitalone [workday]** | Data Engineer 4, Auto Data Platforms | Plano, TX | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1
 - **capitalone [workday]** | Data Engineer 4, Real-time Data Platform | Plano, TX | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Data-Engineer-4--Real-time-Data-Platform_R1005590-2
+- **capitalone [workday]** | Data Engineer 5 | 2 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer-5_R1001237-2
 - **capitalone [workday]** | Data Engineer 5 | 4 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer-5_R1007256-1
 - **capitalone [workday]** | Data Engineer 5, Global Payment Network | McLean, VA | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1
 - **capitalone [workday]** | Data Scientist - Model Developer | Nottingham,  Eng | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Data-Scientist---Model-Developer_R1005524-1
@@ -1082,6 +1088,7 @@
 - **capitalone [workday]** | Full-stack Engineer 4 | 3 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007828-1
 - **capitalone [workday]** | Full-stack Engineer 4 | 3 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007831-1
 - **capitalone [workday]** | Full-stack Engineer 4 | McLean, VA | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007606-2
+- **capitalone [workday]** | Full-stack Engineer 4 (Java & Go) | Plano, TX | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1
 - **capitalone [workday]** | Full-stack Engineer 4 (Python, Java) | Richmond, VA | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1
 - **capitalone [workday]** | Full-stack Engineer 4 (React, TypeScript, AWS) | McLean, VA | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--React--TypeScript--AWS-_R1001273-1
 - **capitalone [workday]** | Full-Stack Engineer 4 (Risk Tech) | 4 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Risk-Tech-_R1007121-1
@@ -1097,7 +1104,6 @@
 - **capitalone [workday]** | Full-stack Engineer 5 (Risk Tech) | 4 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Risk-Tech-_R1007258-1
 - **capitalone [workday]** | Full-Stack Engineer 5 (Risk Tech) | 4 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-5--Risk-Tech-_R1007080-1
 - **capitalone [workday]** | Full-stack Engineer 5 - People Tech | 3 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-5---Intelligent-Foundations-and-Experiences--IFX-_R1005018-1
-- **capitalone [workday]** | Full-stack Engineer 5, Marketing and Messaging | Plano, TX | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-5--Marketing-and-Messaging-Experimentation_R1002180-1
 - **capitalone [workday]** | Full-stack Engineer 5, Shopping Tech | 2 Locations | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Shopping-Tech_R1007390-1
 - **capitalone [workday]** | Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201
 - **capitalone [workday]** | Intern, Data Scientist - Summer 2027 | Toronto, ON | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1
@@ -1202,19 +1208,19 @@
 - **chaosindustries** | Effector Embedded Software Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5223337007
 - **chaosindustries** | Embedded SW/Firmware Design Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5257576007
 - **chaosindustries** | Flight Controls & Guidance Software Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5254820007
-- **chaosindustries** | Forward Deployed Engineer - Software | London, England, United Kingdom | https://job-boards.greenhouse.io/chaosindustries/jobs/5253701007
 - **chaosindustries** | Forward Deployed Engineer - Software | London, England, United Kingdom | https://job-boards.greenhouse.io/chaosindustries/jobs/5253700007
+- **chaosindustries** | Forward Deployed Engineer - Software | London, England, United Kingdom | https://job-boards.greenhouse.io/chaosindustries/jobs/5253701007
 - **chaosindustries** | GNC Software Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5254818007
 - **chaosindustries** | GNC Software Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5254821007
 - **chaosindustries** | GNC Software Engineer | El Segundo, CA | https://job-boards.greenhouse.io/chaosindustries/jobs/5254819007
 - **chaosindustries** | Guidance Software Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5265657007
 - **chaosindustries** | Hardware Systems Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5203477007
-- **chaosindustries** | Mid-Career Software Engineer | El Segundo, CA | https://job-boards.greenhouse.io/chaosindustries/jobs/5315958007
 - **chaosindustries** | Mid-Career Software Engineer | El Segundo, CA | https://job-boards.greenhouse.io/chaosindustries/jobs/5292628007
+- **chaosindustries** | Mid-Career Software Engineer | El Segundo, CA | https://job-boards.greenhouse.io/chaosindustries/jobs/5315958007
 - **chaosindustries** | Product Security Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5270684007
 - **chaosindustries** | Production Software Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5257703007
-- **chaosindustries** | Software Engineer, Numerical Computing | Washington, District of Columbia, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5260586007
 - **chaosindustries** | Software Engineer, Numerical Computing | Washington, District of Columbia, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5311607007
+- **chaosindustries** | Software Engineer, Numerical Computing | Washington, District of Columbia, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5260586007
 - **chaosindustries** | Software Engineer, Sensing Systems | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5269079007
 - **chaosindustries** | Staff Hardware Systems Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5226285007
 - **chaosindustries** | Systems Engineer, Integration & Test | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5223416007
@@ -1227,6 +1233,7 @@
 - **chime** | Software Engineer, Lending | San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8657011002?gh_jid=8657011002
 - **chime** | Software Engineer, Trust & Safety | Chicago, IL, USA; San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002
 - **chime** | Staff Data Scientist, Marketing Analytics | San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002
+- **chime** | Staff Data Scientist, Product Marketing | San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8941673002?gh_jid=8941673002
 - **claylabs [ashby]** | Data Scientist | San Francisco | https://jobs.ashbyhq.com/claylabs/f257525f-dfe1-4a88-9bb5-f14891dc37e5
 - **claylabs [ashby]** | Growth Strategist, Enterprise (Deployment Strategist) | San Francisco | https://jobs.ashbyhq.com/claylabs/c605042d-1bd4-4e0d-aa82-d92a2abecb59
 - **claylabs [ashby]** | Growth Strategist, Enterprise (Deployment Strategist) | New York | https://jobs.ashbyhq.com/claylabs/c78e8cfd-51f2-4450-be13-bfa02f6d9259
@@ -1353,7 +1360,6 @@
 - **Cohere** | Software Engineer, Product Infrastructure — Performance and Scalability | Canada | https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91
 - **Cohere** | Software Engineer, Product Infrastructure — Reliability & Observability | Toronto | https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c
 - **Cohere** | Software Engineer, Security | Toronto | https://jobs.ashbyhq.com/cohere/a10a96b5-f772-466d-9297-f021f78ca9c0
-- **coinbase** | Analytics Engineer Intern | Hybrid - New York, NY | https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471
 - **coinbase** | Data Analytics Engineer | Remote - USA | https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396
 - **coinbase** | Embedded Engineer [Office of the CTO] | Remote - USA | https://www.coinbase.com/careers/positions/8099099?gh_jid=8099099
 - **coinbase** | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510
@@ -1381,9 +1387,10 @@
 - **coreweave** |  Software Engineer, Kubernetes Core Interfaces | Livingston, NJ / New York, NY  | https://coreweave.com/careers/job?4656273006&board=coreweave&gh_jid=4656273006
 - **coreweave** | Associate AI Operations Engineer | Sunnyvale, CA | https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006
 - **coreweave** | Business Systems Engineer  | Dallas, TX | https://coreweave.com/careers/job?4718797006&board=coreweave&gh_jid=4718797006
+- **coreweave** | Business Systems Engineer, PLM | Sunnyvale, CA | https://coreweave.com/careers/job?4737649006&board=coreweave&gh_jid=4737649006
 - **coreweave** | Cloud Infrastructure Engineer | Dallas, TX / Bellevue, WA / Sunnyvale, CA | https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006
 - **coreweave** | Datacenter Infrastructure Supply Chain Planning & Enablement | Sunnyvale, CA / San Francisco, CA | https://coreweave.com/careers/job?4732151006&board=coreweave&gh_jid=4732151006
-- **coreweave** | Firmware Engineer | New York, NY / Sunnyvale, CA / Bellevue, WA | https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006
+- **coreweave** | Firmware Engineer, FW Testing (FW Horizontal Workstream) | New York, NY / Sunnyvale, CA / Bellevue, WA | https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006
 - **coreweave** | Software and AI Engineer | Sunnyvale, CA / Bellevue, WA | https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006
 - **coreweave** | Software Engineer, Gateway & Networking Infrastructure | New York, NY | https://coreweave.com/careers/job?4696332006&board=coreweave&gh_jid=4696332006
 - **coreweave** | Software Engineer, Infrastructure Execute | New York, NY / San Francisco, CA / Bellevue, WA | https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006
@@ -1435,15 +1442,15 @@
 - **cssmerge** | Cloud Platform - ML Robotics Infra Engineer | Pittsburgh, PA | https://job-boards.greenhouse.io/cssmerge/jobs/8948543002
 - **cssmerge** | Embedded Software QA Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8980433002
 - **cssmerge** | Frontend Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8583309002
-- **cssmerge** | Full Stack Engineer | Belo Horizonte, BRA | https://job-boards.greenhouse.io/cssmerge/jobs/8982027002
 - **cssmerge** | Full Stack Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8982048002
+- **cssmerge** | Full Stack Engineer | Belo Horizonte, BRA | https://job-boards.greenhouse.io/cssmerge/jobs/8982027002
 - **cssmerge** | Full-Stack Engineer - Fleet Management | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8980602002
 - **cssmerge** | Member of Technical Staff - AI Research | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8982079002
 - **cssmerge** | Member of Technical Staff - Applied AI | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8982077002
 - **cssmerge** | ML PhD Software Engineer Intern | Multiple Locations Available | https://job-boards.greenhouse.io/cssmerge/jobs/8693034002
 - **cssmerge** | Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics | Nova Lima, BRA | https://job-boards.greenhouse.io/cssmerge/jobs/8982040002
-- **cssmerge** | Robotics Application Engineer | Nova Lima, BRA | https://job-boards.greenhouse.io/cssmerge/jobs/8982033002
 - **cssmerge** | Robotics Application Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8982031002
+- **cssmerge** | Robotics Application Engineer | Nova Lima, BRA | https://job-boards.greenhouse.io/cssmerge/jobs/8982033002
 - **cssmerge** | Robotics Controls Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8980473002
 - **cssmerge** | Robotics Electro/Mechanical Technician | Pittsburgh, PA | https://job-boards.greenhouse.io/cssmerge/jobs/8959241002
 - **cssmerge** | Robotics Engineer | Madrid, ESP | https://job-boards.greenhouse.io/cssmerge/jobs/8982052002
@@ -1482,11 +1489,11 @@
 - **databricks** | Data Science Intern (2027 Start) | Mountain View, California; San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002
 - **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002
 - **databricks** | Deployment Strategist | Remote - India | https://databricks.com/company/careers/open-positions/job?gh_jid=8637736002
-- **databricks** | Deployment Strategist | India | https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002
-- **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002
-- **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002
 - **databricks** | Deployment Strategist | Sydney, Australia | https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002
+- **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002
 - **databricks** | Deployment Strategist | Munich, Germany | https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002
+- **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002
+- **databricks** | Deployment Strategist | India | https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002
 - **databricks** | Deployment Strategist - AMER Enterprise | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002
 - **databricks** | Deployment Strategist - AMER Industries | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002
 - **databricks** | Deployment Strategist, FDE | Tokyo, Japan | https://databricks.com/company/careers/open-positions/job?gh_jid=8922947002
@@ -1504,8 +1511,8 @@
 - **databricks** | Forward Deployed Engineer- Toronto, CA | Toronto, Canada | https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002
 - **databricks** | PhD GenAI Research Scientist Intern | San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002
 - **databricks** | Software Engineer (Infrastructure) | Bengaluru, India | https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002
-- **databricks** | Software Engineer - Backend | Aarhus, Denmark | https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002
 - **databricks** | Software Engineer - Backend | Belgrade, Serbia | https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002
+- **databricks** | Software Engineer - Backend | Aarhus, Denmark | https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002
 - **databricks** | Software Engineer - Database Engine Internals | Belgrade, Serbia | https://databricks.com/company/careers/open-positions/job?gh_jid=8012658002
 - **databricks** | Software Engineer - Distributed Data Systems | Belgrade, Serbia | https://databricks.com/company/careers/open-positions/job?gh_jid=8012691002
 - **databricks** | Software Engineer - New Grad (2027 Start) - Aarhus | Aarhus, Denmark | https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002
@@ -1526,15 +1533,15 @@
 - **databricks** | Specialist Solutions Architect - Data Engineering (Digital Native Business) | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002
 - **databricks** | Staff Backend Software Engineer- (AI Platform) | San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=8367021002
 - **databricks** | Staff Backline Engineer – ML/AI | Bellevue, Washington; San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=7872746002
-- **databricks** | Staff Deployment Strategist | Amsterdam, Netherlands | https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002
 - **databricks** | Staff Deployment Strategist | Paris, France | https://databricks.com/company/careers/open-positions/job?gh_jid=8960967002
+- **databricks** | Staff Deployment Strategist | Amsterdam, Netherlands | https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002
 - **databricks** | Staff Developer Advocate, AI and Machine Learning | San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002
-- **databricks** | Staff Forward Deployed Engineer | USCA | https://databricks.com/company/careers/open-positions/job?gh_jid=8893780002
 - **databricks** | Staff Forward Deployed Engineer | Berlin, Germany; Munich, Germany | https://databricks.com/company/careers/open-positions/job?gh_jid=8653264002
+- **databricks** | Staff Forward Deployed Engineer | USCA | https://databricks.com/company/careers/open-positions/job?gh_jid=8893780002
 - **databricks** | Staff Forward Deployed Engineer | Remote - India | https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002
 - **databricks** | Staff Fullstack Engineer | San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=6704975002
-- **databricks** | Staff Fullstack Engineer, Agentic Applications | Mountain View, California | https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002
 - **databricks** | Staff Fullstack Engineer, Agentic Applications | Mountain View, California | https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002
+- **databricks** | Staff Fullstack Engineer, Agentic Applications | Mountain View, California | https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002
 - **databricks** | Staff Product Designer, AI Products  | New York City, New York | https://databricks.com/company/careers/open-positions/job?gh_jid=8584704002
 - **databricks** | Staff Security Engineer, Enterprise Security | Remote - California; United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002
 - **databricks** | Staff Security Engineer, Incident Response | Belgium; Croatia; Finland; Ireland; Israel; Norway; Portugal; Remote - Denmark; Remote - France; Remote - Germany; Remote - Italy; Remote - Netherlands; Remote - Spain; Remote - Sweden; Remote - United Kingdom; Saudi Arabia; Serbia; Sweden; Switzerland | https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002
@@ -1567,8 +1574,8 @@
 - **densityai** | AI Core DV Engineer | Mountain View, CA;  Austin, TX | https://job-boards.greenhouse.io/densityai/jobs/4264629009
 - **densityai** | Firmware Engineer  | Mountain View, CA | https://job-boards.greenhouse.io/densityai/jobs/4303667009
 - **densityai** | Member of Technical Staff, Software | Mountain View, CA | https://job-boards.greenhouse.io/densityai/jobs/4371933009
-- **dept** | AI Consultant | Netherlands, United Kingdom | https://job-boards.greenhouse.io/dept/jobs/8414554
 - **dept** | AI Consultant | Budapest, Zagreb, Skopje | https://job-boards.greenhouse.io/dept/jobs/7825924
+- **dept** | AI Consultant | Netherlands, United Kingdom | https://job-boards.greenhouse.io/dept/jobs/8414554
 - **dept** | AI Consultant (German Speaking) | Berlin, Hamburg, Budapest, Zagreb, Skopje | https://job-boards.greenhouse.io/dept/jobs/8429140
 - **dept** | AI Engineer | Budapest, Zagreb, Split, Skopje | https://job-boards.greenhouse.io/dept/jobs/8232711
 - **dept** | AI Engineer Traineeship | Netherlands, United Kingdom | https://job-boards.greenhouse.io/dept/jobs/8414501
@@ -1626,8 +1633,8 @@
 - **doordashusa** | Machine Learning Intern (Masters) - Summer 2027 | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | https://job-boards.greenhouse.io/doordashusa/jobs/8204111
 - **doordashusa** | Machine Learning Intern (PhD) - Summer 2027 | San Francisco, CA;  Sunnyvale, CA ; New York City, NY; Seattle, WA | https://job-boards.greenhouse.io/doordashusa/jobs/8233953
 - **doordashusa** | Member of Technical Staff - Applied AI | San Francisco, CA; Sunnyvale, CA | https://job-boards.greenhouse.io/doordashusa/jobs/8105894
-- **doordashusa** | Operations Research Scientist | San Francisco, CA; Sunnyvale, CA | https://job-boards.greenhouse.io/doordashusa/jobs/7749114
 - **doordashusa** | Operations Research Scientist | Sunnyvale, CA | https://job-boards.greenhouse.io/doordashusa/jobs/8430275
+- **doordashusa** | Operations Research Scientist | San Francisco, CA; Sunnyvale, CA | https://job-boards.greenhouse.io/doordashusa/jobs/7749114
 - **doordashusa** | Perception & State Estimation Engineer - DoorDash Air | San Francisco, CA | https://job-boards.greenhouse.io/doordashusa/jobs/8348870
 - **doordashusa** | Robotics Software Engineer - Labs, DoorDash Air | San Francisco, CA | https://job-boards.greenhouse.io/doordashusa/jobs/6682078
 - **doordashusa** | Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US | Los Angeles, CA; New York, NY; San Francisco, CA; Sunnyvale, CA; Seattle, WA | https://job-boards.greenhouse.io/doordashusa/jobs/8163709
@@ -1657,19 +1664,19 @@
 - **doordashusa** | Staff Systems Engineer, DoorDash Air | San Francisco, CA; Oakland, CA | https://job-boards.greenhouse.io/doordashusa/jobs/7983537
 - **doordashusa** | Strategic Account Development Executive - Platform Innovation | Chicago, IL; New York, NY; San Diego, CA; Los Angeles, CA; San Francisco, CA; Sacramento, CA | https://job-boards.greenhouse.io/doordashusa/jobs/8465245
 - **drivewealth [ashby]** | Staff Data Engineer, Options | Hyderabad | https://jobs.ashbyhq.com/drivewealth/33dcbc97-4d4e-4cf2-b3da-7e7f47ce4682
-- **dropbox** | Application Security Engineer | Remote - Mexico | https://jobs.dropbox.com/listing/8328516?gh_jid=8328516
 - **dropbox** | Application Security Engineer | Remote - US: Select locations | https://jobs.dropbox.com/listing/8328511?gh_jid=8328511
+- **dropbox** | Application Security Engineer | Remote - Mexico | https://jobs.dropbox.com/listing/8328516?gh_jid=8328516
 - **dropbox** | Backend Product Software Engineer | Remote - Mexico | https://jobs.dropbox.com/listing/7752226?gh_jid=7752226
 - **dropbox** | Backend Product Software Engineer | Remote - Mexico | https://jobs.dropbox.com/listing/7172701?gh_jid=7172701
 - **dropbox** | Backend Product Software Engineer, Product Trust | Remote - US: Select locations | https://jobs.dropbox.com/listing/8415561?gh_jid=8415561
-- **dropbox** | Security Engineer, Offensive Security | Remote - US: Select locations | https://jobs.dropbox.com/listing/8328568?gh_jid=8328568
 - **dropbox** | Security Engineer, Offensive Security | Remote - Mexico | https://jobs.dropbox.com/listing/8328573?gh_jid=8328573
-- **dropbox** | Software Asset Management Analyst | Remote - Poland | https://jobs.dropbox.com/listing/8328497?gh_jid=8328497
+- **dropbox** | Security Engineer, Offensive Security | Remote - US: Select locations | https://jobs.dropbox.com/listing/8328568?gh_jid=8328568
 - **dropbox** | Software Asset Management Analyst | Remote - Mexico | https://jobs.dropbox.com/listing/8328496?gh_jid=8328496
+- **dropbox** | Software Asset Management Analyst | Remote - Poland | https://jobs.dropbox.com/listing/8328497?gh_jid=8328497
 - **dropbox** | Staff Backend Product Software Engineer, Tigris Agent Cloud | Remote - US: All locations | https://jobs.dropbox.com/listing/8443107?gh_jid=8443107
 - **dropbox** | Staff Backend Product Software Engineer, Tigris Agent Cloud | Remote - Canada: Select locations | https://jobs.dropbox.com/listing/8443111?gh_jid=8443111
-- **dropbox** | Staff Infrastructure Software Engineer, Tigris Agent Cloud | Remote - US: All locations | https://jobs.dropbox.com/listing/8469714?gh_jid=8469714
 - **dropbox** | Staff Infrastructure Software Engineer, Tigris Agent Cloud | Remote - Canada: Select locations | https://jobs.dropbox.com/listing/8469718?gh_jid=8469718
+- **dropbox** | Staff Infrastructure Software Engineer, Tigris Agent Cloud | Remote - US: All locations | https://jobs.dropbox.com/listing/8469714?gh_jid=8469714
 - **duetti [lever]** | Backend Engineer | New York, NY | https://jobs.lever.co/duetti/b5b16ef5-5da0-4ff7-8336-3e74a35c25a9
 - **duolingo** | AI Research Engineer, New PhD Graduate  | New York, NY; Pittsburgh, PA | https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002
 - **duolingo** | AI Research Intern (PhD) | New York, NY; Pittsburgh, PA | https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002
@@ -1696,27 +1703,27 @@
 - **ekimetrics [lever]** | Partner - Data Science & Marketing Effectiveness, London | London | https://jobs.lever.co/ekimetrics/653c0235-d1f5-4490-a839-1ddf68624ea8
 - **ekimetrics [lever]** | Stage 2027  Business Data Scientist - Marketing effectivness | Paris | https://jobs.lever.co/ekimetrics/8f0d6bb4-903a-4deb-8689-2f72e8b3e171
 - **ekimetrics [lever]** | Strategy & Data Science Internship - Shanghai | Shanghai | https://jobs.lever.co/ekimetrics/41495c5a-ce21-48b9-8afc-70c968822b42
-- **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Spain | https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942
 - **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Greece | https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881
 - **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Portugal | https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880
+- **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Spain | https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942
 - **elastic** | Full Stack Technical Developer | Costa Rica | https://jobs.elastic.co/jobs?gh_jid=8281841&gh_jid=8281841
 - **elastic** | Regional Vice President - AI Natives | San Francisco, CA | https://jobs.elastic.co/jobs?gh_jid=8114222&gh_jid=8114222
-- **elastic** | Site Reliability Engineer - Platform Reliability | Greece | https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033
-- **elastic** | Site Reliability Engineer - Platform Reliability | Ireland | https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037
 - **elastic** | Site Reliability Engineer - Platform Reliability | Portugal | https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032
 - **elastic** | Site Reliability Engineer - Platform Reliability | Spain | https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967
+- **elastic** | Site Reliability Engineer - Platform Reliability | Greece | https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033
+- **elastic** | Site Reliability Engineer - Platform Reliability | Ireland | https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037
 - **elastic** | Site Reliability Engineer - Platform Reliability | United Kingdom | https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039
 - **elastic** | Site Reliability Engineer - Platform Reliability | Poland | https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131
-- **elastic** | Software Engineer II (Go) - Observability - Integrations | Spain | https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112
-- **elastic** | Software Engineer II (Go) - Observability - Integrations | Greece | https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115
 - **elastic** | Software Engineer II (Go) - Observability - Integrations | Portugal | https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116
-- **elastic** | Software Engineer II - AI Observability  | Spain | https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198
+- **elastic** | Software Engineer II (Go) - Observability - Integrations | Greece | https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115
+- **elastic** | Software Engineer II (Go) - Observability - Integrations | Spain | https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112
 - **elastic** | Software Engineer II - AI Observability  | Portugal | https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124
 - **elastic** | Software Engineer II - AI Observability  | Greece | https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123
+- **elastic** | Software Engineer II - AI Observability  | Spain | https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198
 - **elastic** | Software Engineer II - Kibana Platform Security | United Kingdom | https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891
-- **elastic** | Software Engineer II - Kibana Platform Security | Greece | https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890
-- **elastic** | Software Engineer II - Kibana Platform Security | Portugal | https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889
 - **elastic** | Software Engineer II - Kibana Platform Security | Spain | https://jobs.elastic.co/jobs?gh_jid=8493938&gh_jid=8493938
+- **elastic** | Software Engineer II - Kibana Platform Security | Portugal | https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889
+- **elastic** | Software Engineer II - Kibana Platform Security | Greece | https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890
 - **emersoncollective [lever]** | Summer Intern, Technology: CRM AI Enablement | New York, NY | https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9
 - **emersoncollective [lever]** | Summer Intern, Technology: Enterprise Platforms and Data | New York, NY | https://jobs.lever.co/emersoncollective/9fec917d-229f-4d2d-9148-3856840da8d2
 - **engelhart** | Treasury and Trading Operations Analyst | 東京都, Tokyo Prefecture, Japan | https://job-boards.greenhouse.io/engelhart/jobs/8505965
@@ -1779,6 +1786,8 @@
 - **eulerity** | Forward Deployed Engineer Intern | New York, New York | https://job-boards.greenhouse.io/eulerity/jobs/4737533006
 - **eulerity** | Product Marketing Intern - AI & Automation | New York, NY | https://job-boards.greenhouse.io/eulerity/jobs/4733509006
 - **eulerity** | Recruiting Intern - AI & Automation  | New York, NY | https://job-boards.greenhouse.io/eulerity/jobs/4728431006
+- **evr [lever]** | Mobile Maintenance Electrician | Sparwood, BC | https://jobs.lever.co/evr/cd98567c-e5cb-454f-b41a-501ba9f7b7f1
+- **evr [lever]** | Red Seal Mobile Crane Operator | Elkford, BC | https://jobs.lever.co/evr/a82f47d5-7012-43e6-8c88-9a07ca5b5fb3
 - **exoduspoint** | Investment - ExodusPoint Jobs Page | Anywhere | https://job-boards.greenhouse.io/exoduspoint/jobs/7460797002
 - **exoduspoint** | Non-Investment - Referral  | Anywhere | https://job-boards.greenhouse.io/exoduspoint/jobs/6160836002
 - **exoduspoint** | Rates Internship – Hong Kong | Hong Kong | https://job-boards.greenhouse.io/exoduspoint/jobs/8938482002
@@ -1828,7 +1837,6 @@
 - **expedia [workday]** | Software Development Engineer III | UK - London | https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Software-Development-Engineer-III_R-104524-1
 - **expedia [workday]** | Software Development Engineer III - Full Stack | China - Shenzhen | https://expedia.wd108.myworkdayjobs.com/search/job/China---Shenzhen/Software-Development-Engineer-III---Full-Stack_R-111396
 - **expedia [workday]** | Software Development Engineering Intern - 2027 - Austin, San Jose, Seattle | 3 Locations | https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311
-- **expedia [workday]** | Technical & AI Solutions Engineer II | 2 Locations | https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Technical---AI-Solutions-Engineer-II_R-111739
 - **faire** | Design Engineer, Design Platform | New York City, NY; San Francisco, CA | https://boards.greenhouse.io/faire/jobs/8970110002?gh_jid=8970110002
 - **faire** | Solutions Engineer | New York City, NY; San Francisco, CA | https://boards.greenhouse.io/faire/jobs/8872787002?gh_jid=8872787002
 - **faire** | Staff Applied AI/ML Scientist | San Francisco, CA | https://boards.greenhouse.io/faire/jobs/8747498002?gh_jid=8747498002
@@ -1836,8 +1844,8 @@
 - **faire** | Staff Applied Scientist, LTV Modeling | New York City, NY; San Francisco, CA | https://boards.greenhouse.io/faire/jobs/8801834002?gh_jid=8801834002
 - **faire** | Staff Designer, Design Platform | New York City, NY; San Francisco, CA | https://boards.greenhouse.io/faire/jobs/8970093002?gh_jid=8970093002
 - **faire** | Staff IT Infrastructure & AI Platform Engineer | San Francisco, CA | https://boards.greenhouse.io/faire/jobs/8989192002?gh_jid=8989192002
-- **faire** | Staff Security Engineer - Application Security | Toronto, ON | https://boards.greenhouse.io/faire/jobs/8974215002?gh_jid=8974215002
 - **faire** | Staff Security Engineer - Application Security | San Francisco, CA | https://boards.greenhouse.io/faire/jobs/8974216002?gh_jid=8974216002
+- **faire** | Staff Security Engineer - Application Security | Toronto, ON | https://boards.greenhouse.io/faire/jobs/8974215002?gh_jid=8974215002
 - **fanaticscollectibles** | Concept Artist - Trading Card Game | Seattle, WA, United States | https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4309487009
 - **fanaticscollectibles** | Data Engineer II | Ciudad de México, Mexico | https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4414214009
 - **fanaticscollectibles** | Frontend Software Engineer, Collector Engagement | Ciudad de México, Mexico | https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4456683009
@@ -1925,6 +1933,7 @@
 - **figma** | Support Engineer, AI & Automations | San Francisco, CA • New York, NY • United States | https://boards.greenhouse.io/figma/jobs/5802956004?gh_jid=5802956004
 - **figureai** | AI Electrical Engineer | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4736906006
 - **figureai** | Embedded Software Engineering Intern [Summer 2027] | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4736969006
+- **figureai** | Firmware Engineer | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4737891006
 - **figureai** | Firmware Engineering Intern [Winter 2027] | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4601309006
 - **figureai** | Firmware Integration Engineer, Asia | Asia | https://job-boards.greenhouse.io/figureai/jobs/4698860006
 - **figureai** | Helix AI Engineer, Backend  | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4685172006
@@ -1957,8 +1966,8 @@
 - **flexport** | Product Data Analyst  | Shanghai, China | https://job-boards.greenhouse.io/flexport/jobs/8040985
 - **flexport** | Security Engineer, Corporate Security | Bellevue, Washington, United States | https://job-boards.greenhouse.io/flexport/jobs/8489274
 - **flexport** | Security Engineer, Product Security | Bellevue, Washington, United States | https://job-boards.greenhouse.io/flexport/jobs/8490141
-- **flexport** | Software Engineer II | Shanghai, China | https://job-boards.greenhouse.io/flexport/jobs/5745289
 - **flexport** | Software Engineer II | Shenzhen, China | https://job-boards.greenhouse.io/flexport/jobs/7906161
+- **flexport** | Software Engineer II | Shanghai, China | https://job-boards.greenhouse.io/flexport/jobs/5745289
 - **flexport** | Software Engineer II, Autonomous Freight Technology | Bellevue, Washington, United States | https://job-boards.greenhouse.io/flexport/jobs/8326088
 - **flexport** | Software Engineer II, Warehouse Management Systems | Bellevue, Washington, United States | https://job-boards.greenhouse.io/flexport/jobs/8448613
 - **flexport** | Software Engineer II: Autonomous Supply Chains | Amsterdam, Netherlands | https://job-boards.greenhouse.io/flexport/jobs/8393237
@@ -2100,9 +2109,9 @@
 - **gitlab** | Enterprise Applications Developer, Enterprise AI | Bangalore, India | https://job-boards.greenhouse.io/gitlab/jobs/8940982002
 - **gitlab** | Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK | Remote, Canada | https://job-boards.greenhouse.io/gitlab/jobs/8698330002
 - **gitlab** | Intermediate Backend Engineer | Remote, United Kingdom | https://job-boards.greenhouse.io/gitlab/jobs/8955470002
+- **gitlab** | Intermediate Backend Engineer | Remote, Poland | https://job-boards.greenhouse.io/gitlab/jobs/8955478002
 - **gitlab** | Intermediate Backend Engineer | Remote, Canada; Remote, United States | https://job-boards.greenhouse.io/gitlab/jobs/8952867002
 - **gitlab** | Intermediate Backend Engineer | Remote, Israel | https://job-boards.greenhouse.io/gitlab/jobs/8973111002
-- **gitlab** | Intermediate Backend Engineer | Remote, Poland | https://job-boards.greenhouse.io/gitlab/jobs/8955478002
 - **gitlab** | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States | https://job-boards.greenhouse.io/gitlab/jobs/8973357002
 - **gitlab** | Intermediate Backend Engineer, Abuse Engineering | Remote, Canada | https://job-boards.greenhouse.io/gitlab/jobs/8950620002
 - **gitlab** | Intermediate Backend Engineer, Pipeline Authoring | Remote, Poland | https://job-boards.greenhouse.io/gitlab/jobs/8773028002
@@ -2169,8 +2178,8 @@
 - **graymatter-robotics [ashby]** | Robotics Engineering Intern: Systems & Applications - Winter '27 - January Start | Los Angeles - HQ | https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b
 - **graymatter-robotics [ashby]** | Robotics Software Engineer: Government Projects | Los Angeles - HQ | https://jobs.ashbyhq.com/graymatter-robotics/ecd65f40-c30b-4ad3-afc4-7f12a5ef10d5
 - **graymatter-robotics [ashby]** | Robotics Solutions Engineer | Los Angeles - HQ | https://jobs.ashbyhq.com/graymatter-robotics/3a6a2fed-b942-489e-b3da-c3b7be102565
-- **grvty** | AI/ML Engineer | McLean, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4551351009
 - **grvty** | AI/ML Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4418312009
+- **grvty** | AI/ML Engineer | McLean, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4551351009
 - **grvty** | Android Developer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4472306009
 - **grvty** | Android-Savvy CNO Developer | Fort Meade, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4371889009
 - **grvty** | Apple iOS Developer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4472316009
@@ -2178,15 +2187,16 @@
 - **grvty** | Backend Developer | McLean, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4528894009
 - **grvty** | Big Data Analyst | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4529274009
 - **grvty** | Data Analyst - Mid | Falls Church, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4300707009
-- **grvty** | Data Scientist | Chantilly, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4523730009
+- **grvty** | Data Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4562071009
 - **grvty** | Data Scientist | Fort Meade, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4463680009
+- **grvty** | Data Scientist | Chantilly, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4523730009
 - **grvty** | Data Scientist - Expert | Falls Church, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4300597009
 - **grvty** | Data Scientist - Mid | Springfield, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4459450009
 - **grvty** | Data Scientist 2 | Annapolis Junction, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4449801009
 - **grvty** | Data Scientist 2 | Hawaii | https://job-boards.greenhouse.io/grvty/jobs/4477506009
+- **grvty** | Data Scientist 3 | Hawaii | https://job-boards.greenhouse.io/grvty/jobs/4477492009
 - **grvty** | Data Scientist 3 | Annapolis Junction, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4449817009
 - **grvty** | Data Scientist 3 | San Antonio, Texas, United States | https://job-boards.greenhouse.io/grvty/jobs/4449825009
-- **grvty** | Data Scientist 3 | Hawaii | https://job-boards.greenhouse.io/grvty/jobs/4477492009
 - **grvty** | Data Scientist 3  | San Antonio, Texas, United States | https://job-boards.greenhouse.io/grvty/jobs/4477657009
 - **grvty** | Data Scientist – Mid | Springfield, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4246191009
 - **grvty** | DevOps Engineer | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4529318009
@@ -2197,16 +2207,16 @@
 - **grvty** | Frontend Software Engineer  | Laurel, Maryland, United States; San Antonio, Texas, United States | https://job-boards.greenhouse.io/grvty/jobs/4508719009
 - **grvty** | Full Stack Developer | McLean, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4528938009
 - **grvty** | Full Stack Developer | McLean, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4528994009
-- **grvty** | Full Stack Developer | Aurora, Colorado, United States; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4519859009
 - **grvty** | Full Stack Developer | Aurora, Colorado, United States; Sarasota, FL; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4332722009
-- **grvty** | Full Stack Software Engineer | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4529358009
+- **grvty** | Full Stack Developer | Aurora, Colorado, United States; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4519859009
 - **grvty** | Full Stack Software Engineer | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4529348009
 - **grvty** | Full Stack Software Engineer | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4529363009
+- **grvty** | Full Stack Software Engineer | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4529358009
 - **grvty** | Information Systems Security Engineer Level 1 | Fort Meade, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4274019009
 - **grvty** | Infrastructure Engineer | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4394435009
 - **grvty** | iOS-Savvy CNO Developer | Fort Meade, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4371868009
-- **grvty** | Junior Software Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540874009
 - **grvty** | Junior Software Engineer | Denver, CO; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540894009
+- **grvty** | Junior Software Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540874009
 - **grvty** | Junior Software Engineer  | Aurora, Colorado, United States; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4401839009
 - **grvty** | Junior Systems Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540736009
 - **grvty** | Mid-Level Systems Engineer | Tysons, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4115677009
@@ -2215,25 +2225,25 @@
 - **grvty** | Platform Engineer  | Laurel, Maryland, United States; San Antonio, Texas, United States | https://job-boards.greenhouse.io/grvty/jobs/4463756009
 - **grvty** | SIGINT Systems Engineer - Junior | Denver, CO; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540683009
 - **grvty** | SIGINT Systems Engineer - Mid Level | Denver, CO; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540762009
-- **grvty** | Software Developer (Systems Software) | Chantilly, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4551198009
 - **grvty** | Software Developer (Systems Software) | Chantilly, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4482298009
+- **grvty** | Software Developer (Systems Software) | Chantilly, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4551198009
 - **grvty** | Software Development Engineer | Herndon, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4394424009
-- **grvty** | Software Engineer | Aurora, Colorado, United States; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4402196009
 - **grvty** | Software Engineer | Chantilly, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4488736009
-- **grvty** | Software Engineer | Reston, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4505149009
-- **grvty** | Software Engineer | Laurel, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4508786009
 - **grvty** | Software Engineer | Laurel, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4508801009
+- **grvty** | Software Engineer | Laurel, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4508786009
+- **grvty** | Software Engineer | Reston, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4505149009
+- **grvty** | Software Engineer | Aurora, Colorado, United States; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4402196009
 - **grvty** | Software Engineer  | Fort Belvoir, Virginia, United States; Fort Meade, Maryland, United States; Laurel, Maryland, United States; San Antonio, Texas, United States | https://job-boards.greenhouse.io/grvty/jobs/4463989009
 - **grvty** | Software Engineer - Directed Energy  | Albuquerque, New Mexico, United States | https://job-boards.greenhouse.io/grvty/jobs/4482808009
 - **grvty** | Software Engineer - Mid Level | Denver, CO; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540911009
 - **grvty** | Software Engineer 2 | Fort Meade, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4402321009
 - **grvty** | Software Integration Engineer Level 2  | Fort Meade, Maryland, United States | https://job-boards.greenhouse.io/grvty/jobs/4382214009
-- **grvty** | Systems Engineer | Dulles, VA | https://job-boards.greenhouse.io/grvty/jobs/4523733009
-- **grvty** | Systems Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540753009
 - **grvty** | Systems Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4541001009
+- **grvty** | Systems Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4540753009
+- **grvty** | Systems Engineer | Dulles, VA | https://job-boards.greenhouse.io/grvty/jobs/4523733009
 - **grvty** | Systems Engineer | Ventura, California, United States | https://job-boards.greenhouse.io/grvty/jobs/4556485009
-- **grvty** | Systems Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4561897009
 - **grvty** | Systems Engineer | Albuquerque, New Mexico, United States | https://job-boards.greenhouse.io/grvty/jobs/4384176009
+- **grvty** | Systems Engineer | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4561897009
 - **grvty** | Systems Engineer  | Aurora, Colorado, United States; Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4401877009
 - **grvty** | Systems/Software Engineer — Human Systems Integration & System Safety | Sterling, Virginia, United States | https://job-boards.greenhouse.io/grvty/jobs/4561762009
 - **gusto** | Client Platform Engineer | Denver, CO - Hybrid | https://job-boards.greenhouse.io/gusto/jobs/8193619
@@ -2418,10 +2428,10 @@
 - **ibotta [ashby]** | Staff Decision Scientist, Product Analytics | Hybrid - Denver | https://jobs.ashbyhq.com/ibotta/d75324f2-8695-44b1-afb7-67884fcb66a5
 - **ibotta [ashby]** | Vice President, Client Analytics | Hybrid - Denver | https://jobs.ashbyhq.com/ibotta/af7face1-aea4-4ddb-935d-18140daa8d7d
 - **icapitalnetwork** |  AI Engineer- Assistant Vice President | New York, New York, United States | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8750491002
-- **icapitalnetwork** | Actuarial Software Engineer II - Associate | IN - Jaipur | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944310002
-- **icapitalnetwork** | Actuarial Software Engineer II - Associate | Colorado Springs, Colorado, United States | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8920562002
 - **icapitalnetwork** | Actuarial Software Engineer II - Associate | Salt Lake City, Utah, United States | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8936222002
+- **icapitalnetwork** | Actuarial Software Engineer II - Associate | IN - Jaipur | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944310002
 - **icapitalnetwork** | Actuarial Software Engineer II - Associate | Toronto, Ontario, Canada | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8936227002
+- **icapitalnetwork** | Actuarial Software Engineer II - Associate | Colorado Springs, Colorado, United States | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8920562002
 - **icapitalnetwork** | Agentic AI Engineer - Assistant Vice President / Vice President  | IN - Jaipur | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8559595002
 - **icapitalnetwork** | AI - Summer 2027 Intern | New York, New York, United States | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002
 - **icapitalnetwork** | AI Engineer - Vice President | New York, New York, United States | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8750444002
@@ -2796,8 +2806,8 @@
 - **langanengineeringandenvironmentalservicesllc** | DevOps Engineer | Panama | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4305681009
 - **langanengineeringandenvironmentalservicesllc** | Geospatial Software Developer | Panama; Panama City, PM, Panama | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4476256009
 - **langanengineeringandenvironmentalservicesllc** | Geospatial Systems Engineer  | Panama; Panama City, PM, Panama | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4507614009
-- **langanengineeringandenvironmentalservicesllc** | Software Developer | Panama City, PM, Panama | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4305674009
 - **langanengineeringandenvironmentalservicesllc** | Software Developer | Panama City, PM, Panama | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4313729009
+- **langanengineeringandenvironmentalservicesllc** | Software Developer | Panama City, PM, Panama | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4305674009
 - **langanengineeringandenvironmentalservicesllc** | Software Developer | Panama City, PM, Panama | https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4316050009
 - **lightmatter** |  Machine Learning Infrastructure Researcher | Toronto, ON | https://boards.greenhouse.io/lightmatter/jobs/5148543008?gh_jid=5148543008
 - **lightmatter** | Data & AI Platform, Intern - Summer 2027 | Boston, MA | https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008
@@ -2829,6 +2839,8 @@
 - **linear [ashby]** | Mobile Product Designer | North America | https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110
 - **linear [ashby]** | Solutions Engineer | North America | https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8
 - **linear [ashby]** | Solutions Engineer, APAC | Singapore | https://jobs.ashbyhq.com/linear/d8890a6d-ce76-4c3d-aacc-34c1ed150d91
+- **loftorbital [lever]** | Backend Engineer - Execution & Insights | Golden, CO | https://jobs.lever.co/loftorbital/48f12e1f-52a2-4036-a635-71c776b8891c
+- **loftorbital [lever]** | Backend Engineer - Execution & Insights | San Francisco, CA | https://jobs.lever.co/loftorbital/4be1a9f6-127b-4369-9e87-2a4631adc51d
 - **loftorbital [lever]** | Backend Engineer - Execution & Insights | Toulouse, Occitanie | https://jobs.lever.co/loftorbital/6e9bde06-9994-43a1-bc8d-01cb5d82855e
 - **loftorbital [lever]** | Backend Engineer - Mission Experiences | Toulouse, Occitanie | https://jobs.lever.co/loftorbital/32d8cdf4-b549-45d0-932d-ced14021f5dd
 - **loftorbital [lever]** | Backend Engineer - Mission Experiences | Golden, CO | https://jobs.lever.co/loftorbital/3eab73f0-6db9-48ef-ae55-962c3b88840e
@@ -2845,6 +2857,7 @@
 - **loftorbital [lever]** | Image Processing Intern: AI-Assisted Tools for CalVal | Toulouse, Occitanie | https://jobs.lever.co/loftorbital/fc7d15c8-5055-48d7-8569-fd7668ed8ee2
 - **loftorbital [lever]** | Information Systems Data Engineer | Golden, CO | https://jobs.lever.co/loftorbital/7755a71b-9e11-4c1b-9748-1771bf6f28d3
 - **loftorbital [lever]** | IT Platform Engineer | Golden, CO | https://jobs.lever.co/loftorbital/5febb779-717c-40d6-9a4d-a261fe2fca09
+- **loftorbital [lever]** | Manufacturing Software Engineer | Abu Dhabi | https://jobs.lever.co/loftorbital/200bdc0a-274a-49ef-89a5-0cd6bdc6fcdb
 - **loftorbital [lever]** | ML Runtime Engineer | Toulouse, Occitanie | https://jobs.lever.co/loftorbital/7bf12750-6b1f-4bac-a1ab-6709d13c60fa
 - **loftorbital [lever]** | Onboard Software Engineer - Core Services | Golden, CO | https://jobs.lever.co/loftorbital/02e2833e-3810-4eca-8694-b31fa4300b2b
 - **loftorbital [lever]** | Onboard Software Engineer - Core Services | San Francisco, CA | https://jobs.lever.co/loftorbital/fcc29575-a827-4cc2-b7d0-a81672ebebf4
@@ -2864,12 +2877,12 @@
 - **lyft** | Applied Scientist Intern, PhD (Summer 2027) | San Francisco, CA | https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002
 - **lyft** | Business Systems Engineer Intern, Finance Technology (Summer 2027) | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002
 - **lyft** | Business Systems Engineer, Intelligent Automation | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8790623002?gh_jid=8790623002
-- **lyft** | Data Engineer | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002
 - **lyft** | Data Engineer | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002
+- **lyft** | Data Engineer | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002
 - **lyft** | Data Engineer - Corporate Data, Analytics & AI  | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002
 - **lyft** | Data Engineer, Safety & Customer Care | Mexico City, Mexico | https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002
-- **lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002
 - **lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY | https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002
+- **lyft** | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002
 - **lyft** | Data Science Intern, Algorithms (Summer 2027 - Toronto) | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002
 - **lyft** | Data Science, Metrics | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8811738002?gh_jid=8811738002
 - **lyft** | Data Scientist - Algorithms, Mapping | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8733597002?gh_jid=8733597002
@@ -2885,8 +2898,8 @@
 - **lyft** | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002
 - **lyft** | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002
 - **lyft** | Software Engineer, Risk - Accident Reporting | Toronto, Canada | https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002
-- **lyft** | Staff Data Scientist, Rider Experience | San Francisco, CA | https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002
 - **lyft** | Staff Data Scientist, Rider Experience | New York, NY | https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002
+- **lyft** | Staff Data Scientist, Rider Experience | San Francisco, CA | https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002
 - **mach9 [ashby]** | Head of ML | San Francisco | https://jobs.ashbyhq.com/mach9/de1621e9-58e1-4d62-977d-71c9b855270f
 - **mach9 [ashby]** | ML Research Engineer | San Francisco | https://jobs.ashbyhq.com/mach9/51061973-9726-4e8e-bba4-4bfa9e3ef004
 - **mach9 [ashby]** | Perception Engineer | San Francisco | https://jobs.ashbyhq.com/mach9/622a014b-ff77-45bd-9caa-61a6506884ed
@@ -2914,8 +2927,8 @@
 - **machindustries** | Robotics Engineer - Mechatronics  | Huntington Beach, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4416961009
 - **machindustries** | Security Engineer | Huntington Beach, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4507989009
 - **machindustries** | Software Engineer | Huntington Beach, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4385411009
-- **machindustries** | Software Engineer - Vehicle Autonomy, Localization | San Francisco, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4536752009
 - **machindustries** | Software Engineer - Vehicle Autonomy, Localization | Huntington Beach, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4387919009
+- **machindustries** | Software Engineer - Vehicle Autonomy, Localization | San Francisco, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4536752009
 - **machindustries** | Software Engineer, Controls | Huntington Beach, California, United States; San Francisco, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4543460009
 - **machindustries** | Software Engineer, Deployment Systems | Huntington Beach, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4385550009
 - **machindustries** | Software Engineer, Interfaces | Huntington Beach, California, United States; San Francisco, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4543482009
@@ -2939,8 +2952,8 @@
 - **matchgroup [lever]** | Software Engineer II, Backend | Los Angeles, California | https://jobs.lever.co/matchgroup/990882fc-4d03-4a49-b16c-4af72b8a2094
 - **matchgroup [lever]** | Staff, Machine Learning Research Scientist (Azar) | Seoul, South Korea | https://jobs.lever.co/matchgroup/78fa5852-c5ae-42f2-b72a-9c791fcfdd1d
 - **menasha [workday]** | Supply Chain Analytics Intern | Neenah, Wisconsin | https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Supply-Chain-Analytics-Intern_R16455-1
-- **meow [ashby]** | Software Engineer  | New York City | https://jobs.ashbyhq.com/meow/09ed72a6-32f0-4215-bd13-c23ac18c87e1
-- **meow [ashby]** | Software Engineer - December 2026 Graduates | New York City | https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218
+- **meow [ashby]** | Software Engineer  | New York City | https://jobs.ashbyhq.com/meow/4f310bc4-fc16-4c3c-9c80-1225a0a1dc6c
+- **meow [ashby]** | Software Engineer - December 2026 Graduates | New York City | https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f
 - **mercury** | Revenue Strategy Associate - AI Solutions Consulting | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | https://job-boards.greenhouse.io/mercury/jobs/5806201004
 - **mercury** | Software Engineer - AI Experiences | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | https://job-boards.greenhouse.io/mercury/jobs/6233238004
 - **mercury** | Software Engineer - Product | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | https://job-boards.greenhouse.io/mercury/jobs/6101145004
@@ -2989,22 +3002,22 @@
 - **mongodb** | 2027 - Summer Software Engineer Intern, Dublin | Dublin | https://www.mongodb.com/careers/job/?gh_jid=8267099
 - **mongodb** | EAE AI Sales Specialist - DACH | Berlin; Frankfurt; Munich | https://www.mongodb.com/careers/job/?gh_jid=8406025
 - **mongodb** | EAE AI Sales Specialist - UKI | London | https://www.mongodb.com/careers/job/?gh_jid=8406014
+- **mongodb** | Enterprise Account Executive, AI Natives | Stockholm | https://www.mongodb.com/careers/job/?gh_jid=8148004
 - **mongodb** | Enterprise Account Executive, AI Natives | London | https://www.mongodb.com/careers/job/?gh_jid=8147938
 - **mongodb** | Enterprise Account Executive, AI Natives | Berlin; Frankfurt; Munich | https://www.mongodb.com/careers/job/?gh_jid=8147945
-- **mongodb** | Enterprise Account Executive, AI Natives | Stockholm | https://www.mongodb.com/careers/job/?gh_jid=8148004
 - **mongodb** | Forward Deployed Architect, Industry Solutions | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8153131
-- **mongodb** | Forward Deployed Engineer, Industry Solutions | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8153125
 - **mongodb** | Forward Deployed Engineer, Industry Solutions | Toronto | https://www.mongodb.com/careers/job/?gh_jid=8153137
+- **mongodb** | Forward Deployed Engineer, Industry Solutions | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8153125
 - **mongodb** | Site Reliability Engineer 3 | New York City | https://www.mongodb.com/careers/job/?gh_jid=7821316
 - **mongodb** | Software Engineer 2 | Dublin | https://www.mongodb.com/careers/job/?gh_jid=7613695
 - **mongodb** | Software Engineer 2, Atlas Growth Partner Integrations | New York City | https://www.mongodb.com/careers/job/?gh_jid=8383896
-- **mongodb** | Software Engineer 3 | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8415284
 - **mongodb** | Software Engineer 3 | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8208074
+- **mongodb** | Software Engineer 3 | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8415284
 - **mongodb** | Software Engineer 3 , Cloud Payments | Cork, Ireland; Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8403312
 - **mongodb** | Software Engineer 3 - Enterprise Architecture | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8221290
+- **mongodb** | Software Engineer 3, Agentic Integrations | United States | https://www.mongodb.com/careers/job/?gh_jid=8406812
 - **mongodb** | Software Engineer 3, Agentic Integrations | Ontario | https://www.mongodb.com/careers/job/?gh_jid=8406857
 - **mongodb** | Software Engineer 3, Agentic Integrations | New York City | https://www.mongodb.com/careers/job/?gh_jid=8348102
-- **mongodb** | Software Engineer 3, Agentic Integrations | United States | https://www.mongodb.com/careers/job/?gh_jid=8406812
 - **mongodb** | Software Engineer 3, Atlas Agent Engine | New York City | https://www.mongodb.com/careers/job/?gh_jid=8366703
 - **mongodb** | Software Engineer 3, Atlas Clusters Platform | New York City | https://www.mongodb.com/careers/job/?gh_jid=8089859
 - **mongodb** | Software Engineer 3, Atlas Clusters Platform | New York City | https://www.mongodb.com/careers/job/?gh_jid=8351199
@@ -3237,6 +3250,7 @@
 - **nwis [workday]** | Software Engineer 3 | Annapolis Junction, MD | https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Software-Engineer-3_JR100767
 - **nwis [workday]** | Software Engineer – Scalable Systems | Annapolis Junction, MD | https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Software-Engineer---Scalable-Systems_JR101395
 - **nwis [workday]** | Systems Engineer 1 | Annapolis Junction, MD | https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Systems-Engineer-1_JR100157
+- **nwis [workday]** | Systems Engineer 2 | Annapolis Junction, MD | https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Systems-Engineer-2_JR101496
 - **nwis [workday]** | Systems Engineer 3 | Annapolis Junction, MD | https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Systems-Engineer-3_JR102142
 - **nwis [workday]** | Systems Engineer 4 | Annapolis Junction, MD | https://nwis.wd12.myworkdayjobs.com/NW/job/Annapolis-Junction-MD/Systems-Engineer-4_JR102152
 - **observeai** | AI Agent Engineer, Client Facing | Redwood City, CA (Hybrid) | https://www.observe.ai/position?gh_jid=5254531008
@@ -3264,9 +3278,9 @@
 - **okta** | Staff Product Security Engineer, PSIRT | Dublin | https://www.okta.com/company/careers/job-listing/?gh_jid=8087739
 - **okta** | Staff Product Security Engineer, Reviews | Toronto, Ontario, Canada | https://www.okta.com/company/careers/job-listing/?gh_jid=8156825
 - **okta** | Staff Site Reliability Engineer | Maryland Remote | https://www.okta.com/company/careers/job-listing/?gh_jid=8458121
-- **okta** | Staff Site Reliability Engineer | Bengaluru, India | https://www.okta.com/company/careers/job-listing/?gh_jid=8242975
-- **okta** | Staff Site Reliability Engineer | Bellevue, WA, United States | https://www.okta.com/company/careers/job-listing/?gh_jid=8385706
 - **okta** | Staff Site Reliability Engineer | Washington D.C. | https://www.okta.com/company/careers/job-listing/?gh_jid=8464418
+- **okta** | Staff Site Reliability Engineer | Bellevue, WA, United States | https://www.okta.com/company/careers/job-listing/?gh_jid=8385706
+- **okta** | Staff Site Reliability Engineer | Bengaluru, India | https://www.okta.com/company/careers/job-listing/?gh_jid=8242975
 - **okta** | Staff Site Reliability Engineer - IDaaS | Toronto, ON, Canada | https://www.okta.com/company/careers/job-listing/?gh_jid=8071442
 - **okta** | Staff Site Reliability Engineer, Federal (TS/SCI) | Maryland; Washington, DC | https://www.okta.com/company/careers/job-listing/?gh_jid=8097489
 - **okta** | Staff Site Reliability Engineer, Security- GCP | Bengaluru, India | https://www.okta.com/company/careers/job-listing/?gh_jid=6671260
@@ -3663,8 +3677,8 @@
 - **opensesame** | AI Product Builder Intern | Austin, Texas, United States | https://boards.greenhouse.io/opensesame/jobs/8313424?gh_jid=8313424
 - **opensesame** | Applied AI Engineer, Internal Automation | Remote | https://boards.greenhouse.io/opensesame/jobs/8435728?gh_jid=8435728
 - **opensesame** | Software Engineering Internship - Summer 2027 | Remote | https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272
-- **pagerduty** | Forward Deployed Engineer (SDEV) | London | https://job-boards.greenhouse.io/pagerduty/jobs/6217049004
 - **pagerduty** | Forward Deployed Engineer (SDEV) | Remote (USA - New York City, NY) | https://job-boards.greenhouse.io/pagerduty/jobs/6216870004
+- **pagerduty** | Forward Deployed Engineer (SDEV) | London | https://job-boards.greenhouse.io/pagerduty/jobs/6217049004
 - **Palantir** | Backend Software Engineer - Application Development | London, United Kingdom | https://jobs.lever.co/palantir/10dfc8bc-99ad-4ca2-ab76-853cb90a92c2
 - **Palantir** | Backend Software Engineer - Application Development | New York, NY | https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb
 - **Palantir** | Backend Software Engineer - Data Connectors | New York, NY | https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0
@@ -3898,9 +3912,10 @@
 - **pdtpartners** | Trading Operations Analyst (Asia Market Hours) | New York, NY | https://job-boards.greenhouse.io/pdtpartners/jobs/4452703
 - **peloton** | Data Scientist | New York, New York | https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399965
 - **peloton** | Machine Learning Engineer III | New York, New York | https://careers.onepeloton.com/en/all-jobs/?gh_jid=8154261
+- **peloton** | Machine Learning Engineer, CV | New York, New York | https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629
 - **peloton** | Marketing Data Scientist | New York, New York | https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414015
-- **peloton** | Security Engineer III | New York, New York | https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399979
 - **peloton** | Security Engineer, Incident Response | New York, New York | https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399961
+- **peloton** | Security Software Engineer, Application Security | New York, New York | https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399979
 - **perpay** | Analytics Internship, Summer 2027 | Philadelphia, Pennsylvania, United States | https://job-boards.greenhouse.io/perpay/jobs/4076934007
 - **perpay** | Data Engineer | Philadelphia, Pennsylvania, United States | https://job-boards.greenhouse.io/perpay/jobs/4089104007
 - **perpay** | Mid-Level Software Engineer | Philadelphia, Pennsylvania, United States | https://job-boards.greenhouse.io/perpay/jobs/4034545007
@@ -3977,7 +3992,6 @@
 - **pinecone [ashby]** | Full-Stack Software Engineer, Experience | New York City | https://jobs.ashbyhq.com/pinecone/08760530-e6c3-4167-9272-923d85a2388d
 - **pinecone [ashby]** | Solutions Engineer | San Francisco | https://jobs.ashbyhq.com/pinecone/a50c376a-0216-40b2-9525-da89d47ef190
 - **pinterest** |  Data Analytics Engineer II | San Francisco, CA, US; Remote, US | https://www.pinterestcareers.com/jobs/?gh_jid=8213988
-- **pinterest** | Business Development, AI Product Partnerships | San Francisco, CA, US; Remote, US | https://www.pinterestcareers.com/jobs/?gh_jid=8319154
 - **pinterest** | Machine Learning Engineer II, Core Engineering  | Toronto, ON, CA | https://www.pinterestcareers.com/jobs/?gh_jid=7473497
 - **pinterest** | Machine Learning Engineer II, Responsible AI | San Francisco, CA, US; Remote, US | https://www.pinterestcareers.com/jobs/?gh_jid=7697137
 - **pinterest** | Machine Learning Engineer, Core Engineering | San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US | https://www.pinterestcareers.com/jobs/?gh_jid=6121450
@@ -4027,11 +4041,11 @@
 - **planetlabs** | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | https://job-boards.greenhouse.io/planetlabs/jobs/8496900
 - **planetlabs** | Intern, Software Engineer - Enterprise AI | San Francisco, CA | https://job-boards.greenhouse.io/planetlabs/jobs/8448489
 - **planetlabs** | Software Architect, Professional Services | Arlington, VA | https://job-boards.greenhouse.io/planetlabs/jobs/8418043
-- **planetlabs** | Software Engineer | Berlin, Germany | https://job-boards.greenhouse.io/planetlabs/jobs/8190766
-- **planetlabs** | Software Engineer | Ljubljana, Slovenia | https://job-boards.greenhouse.io/planetlabs/jobs/8233193
 - **planetlabs** | Software Engineer | Haarlem, Netherlands | https://job-boards.greenhouse.io/planetlabs/jobs/8233192
-- **planetlabs** | Software Engineer, Platform Operations (Kubernetes) | United States, Remote | https://job-boards.greenhouse.io/planetlabs/jobs/7555019
+- **planetlabs** | Software Engineer | Ljubljana, Slovenia | https://job-boards.greenhouse.io/planetlabs/jobs/8233193
+- **planetlabs** | Software Engineer | Berlin, Germany | https://job-boards.greenhouse.io/planetlabs/jobs/8190766
 - **planetlabs** | Software Engineer, Platform Operations (Kubernetes) | Canada, Remote | https://job-boards.greenhouse.io/planetlabs/jobs/7593419
+- **planetlabs** | Software Engineer, Platform Operations (Kubernetes) | United States, Remote | https://job-boards.greenhouse.io/planetlabs/jobs/7555019
 - **planetlabs** | Solutions Architect Deployment Strategist | Abu Dhabi, UAE | https://job-boards.greenhouse.io/planetlabs/jobs/7377994
 - **planetlabs** | Space Systems Engineer | San Francisco, CA | https://job-boards.greenhouse.io/planetlabs/jobs/8302165
 - **planetlabs** | Space Systems Engineer, Space Operations | Berlin, Germany | https://job-boards.greenhouse.io/planetlabs/jobs/8204493
@@ -4085,12 +4099,12 @@
 - **point72** | Credit Research Analyst, Global Macro | New York | https://boards.greenhouse.io/point72/jobs/7605647002?gh_jid=7605647002
 - **point72** | Cubist Data Scientist | New York | https://boards.greenhouse.io/point72/jobs/7045938002?gh_jid=7045938002
 - **point72** | Cubist Data Scientist | Singapore | https://boards.greenhouse.io/point72/jobs/7001158002?gh_jid=7001158002
-- **point72** | Cubist Quantitative Researcher | Dubai, London, Paris, Hong Kong, Sydney, Toronto, Tokyo | https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002
-- **point72** | Cubist Quantitative Researcher | New York | https://boards.greenhouse.io/point72/jobs/7318005002?gh_jid=7318005002
-- **point72** | Cubist Quantitative Researcher | Dubai, London, Paris, Hong Kong, Sydney, Toronto | https://boards.greenhouse.io/point72/jobs/7318012002?gh_jid=7318012002
 - **point72** | Cubist Quantitative Researcher | Chicago, New York, Seattle  | https://boards.greenhouse.io/point72/jobs/7045987002?gh_jid=7045987002
 - **point72** | Cubist Quantitative Researcher | Singapore | https://boards.greenhouse.io/point72/jobs/7045980002?gh_jid=7045980002
 - **point72** | Cubist Quantitative Researcher | Hong Kong | https://boards.greenhouse.io/point72/jobs/7666631002?gh_jid=7666631002
+- **point72** | Cubist Quantitative Researcher | Dubai, London, Paris, Hong Kong, Sydney, Toronto, Tokyo | https://boards.greenhouse.io/point72/jobs/7045936002?gh_jid=7045936002
+- **point72** | Cubist Quantitative Researcher | Dubai, London, Paris, Hong Kong, Sydney, Toronto | https://boards.greenhouse.io/point72/jobs/7318012002?gh_jid=7318012002
+- **point72** | Cubist Quantitative Researcher | New York | https://boards.greenhouse.io/point72/jobs/7318005002?gh_jid=7318005002
 - **point72** | Data Engineer | New York | https://boards.greenhouse.io/point72/jobs/7829230002?gh_jid=7829230002
 - **point72** | Data Engineer, Knowledge Graph    | New York, NY | https://boards.greenhouse.io/point72/jobs/8701705002?gh_jid=8701705002
 - **point72** | Data Engineer, Proprietary Research  | New York, NY | https://boards.greenhouse.io/point72/jobs/7667745002?gh_jid=7667745002
@@ -4116,16 +4130,15 @@
 - **point72** | Global Technology Services Engineer     | London, UK | https://boards.greenhouse.io/point72/jobs/8555522002?gh_jid=8555522002
 - **point72** | HR Business Partner | New York, NY and Stamford, CT | https://boards.greenhouse.io/point72/jobs/8580591002?gh_jid=8580591002
 - **point72** | Identity Security Engineer | India | https://boards.greenhouse.io/point72/jobs/8932970002?gh_jid=8932970002
-- **point72** | International Trade Support Analyst | Warsaw | https://boards.greenhouse.io/point72/jobs/8960110002?gh_jid=8960110002
 - **point72** | International Trade Support Analyst | Hong Kong | https://boards.greenhouse.io/point72/jobs/8780025002?gh_jid=8780025002
+- **point72** | International Trade Support Analyst | Warsaw | https://boards.greenhouse.io/point72/jobs/8960110002?gh_jid=8960110002
 - **point72** | Investment Services Emerging Talent Network | Stamford, CT and New York, NY | https://boards.greenhouse.io/point72/jobs/6732930002?gh_jid=6732930002
 - **point72** | IS Administrative Assistant | Hong Kong  | https://boards.greenhouse.io/point72/jobs/8750591002?gh_jid=8750591002
 - **point72** | It Operations Engineer, Application Support | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8236937002?gh_jid=8236937002
-- **point72** | IT Operations Engineer, Application Support | London, UK | https://boards.greenhouse.io/point72/jobs/8923861002?gh_jid=8923861002
 - **point72** | IT Operations Engineer, Application Support | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8244769002?gh_jid=8244769002
-- **point72** | It Operations Engineer, End User Computing | New York, NY; Stamford, CT | https://boards.greenhouse.io/point72/jobs/8773512002?gh_jid=8773512002
+- **point72** | IT Operations Engineer, Application Support | London, UK | https://boards.greenhouse.io/point72/jobs/8923861002?gh_jid=8923861002
 - **point72** | It Operations Engineer, End User Computing | New York, NY | https://boards.greenhouse.io/point72/jobs/8574616002?gh_jid=8574616002
-- **point72** | IT Operations Engineer, End User Computing | San Francisco | https://boards.greenhouse.io/point72/jobs/8773518002?gh_jid=8773518002
+- **point72** | It Operations Engineer, End User Computing | New York, NY; Stamford, CT | https://boards.greenhouse.io/point72/jobs/8773512002?gh_jid=8773512002
 - **point72** | Linux Support Engineer | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8881651002?gh_jid=8881651002
 - **point72** | Long/Short Equity Support Research Intern, Hong Kong   | Hong Kong | https://boards.greenhouse.io/point72/jobs/8899750002?gh_jid=8899750002
 - **point72** | Machine Learning Engineer, GenAI Technology | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8487494002?gh_jid=8487494002
@@ -4134,8 +4147,8 @@
 - **point72** | Machine Learning Researcher - Intern | New York | https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002
 - **point72** | Macro Analyst, Market Intelligence, Europe | London, UK | https://boards.greenhouse.io/point72/jobs/8782933002?gh_jid=8782933002
 - **point72** | Macro Analyst, Market Intelligence, US | New York, NY | https://boards.greenhouse.io/point72/jobs/8785996002?gh_jid=8785996002
-- **point72** | Macro And Alternatives Trade Support Analyst | Stamford, CT | https://boards.greenhouse.io/point72/jobs/8845109002?gh_jid=8845109002
 - **point72** | Macro And Alternatives Trade Support Analyst | Stamford, CT | https://boards.greenhouse.io/point72/jobs/8845107002?gh_jid=8845107002
+- **point72** | Macro And Alternatives Trade Support Analyst | Stamford, CT | https://boards.greenhouse.io/point72/jobs/8845109002?gh_jid=8845109002
 - **point72** | Macro And Alternatives Trade Support Associate | Stamford, CT | https://boards.greenhouse.io/point72/jobs/8959743002?gh_jid=8959743002
 - **point72** | Macro Compliance Associate | New York | Stamford | West Palm Beach / Miami | https://boards.greenhouse.io/point72/jobs/8614187002?gh_jid=8614187002
 - **point72** | Macro Data Analyst Internship | London, UK | https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002
@@ -4150,8 +4163,8 @@
 - **point72** | Network Engineer, Systematic Trading Infrastructure | New York, NY | https://boards.greenhouse.io/point72/jobs/8919989002?gh_jid=8919989002
 - **point72** | Network Security  Engineer | United States | https://boards.greenhouse.io/point72/jobs/8773509002?gh_jid=8773509002
 - **point72** | Network Security Engineer | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8100112002?gh_jid=8100112002
-- **point72** | Network Support Engineer | India | https://boards.greenhouse.io/point72/jobs/8556046002?gh_jid=8556046002
 - **point72** | Network Support Engineer | New York, NY; Stamford, CT | https://boards.greenhouse.io/point72/jobs/8576951002?gh_jid=8576951002
+- **point72** | Network Support Engineer | India | https://boards.greenhouse.io/point72/jobs/8556046002?gh_jid=8556046002
 - **point72** | Observability Engineer | Bengaluru, India | https://boards.greenhouse.io/point72/jobs/8541455002?gh_jid=8541455002
 - **point72** | P&L Reconciliation and Analysis Associate | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8755418002?gh_jid=8755418002
 - **point72** | PM Administrative Assistant  | New York, NY | https://boards.greenhouse.io/point72/jobs/8770359002?gh_jid=8770359002
@@ -4159,8 +4172,8 @@
 - **point72** | Point72 Academy Investment Analyst Program for Experienced Professionals — Greater China | Hong Kong | https://boards.greenhouse.io/point72/jobs/8875470002?gh_jid=8875470002
 - **point72** | Post-Training Research Scientist - Forecasting and Reasoning | New York | https://boards.greenhouse.io/point72/jobs/8939660002?gh_jid=8939660002
 - **point72** | Procurement Specialist | New York, NY or Stamford, CT | https://boards.greenhouse.io/point72/jobs/8755415002?gh_jid=8755415002
-- **point72** | Product Strategist, Fundamental Equities | New York, New York | https://boards.greenhouse.io/point72/jobs/8981360002?gh_jid=8981360002
 - **point72** | Product Strategist, Fundamental Equities | London | https://boards.greenhouse.io/point72/jobs/8530258002?gh_jid=8530258002
+- **point72** | Product Strategist, Fundamental Equities | New York, New York | https://boards.greenhouse.io/point72/jobs/8981360002?gh_jid=8981360002
 - **point72** | Product Strategy Associate | New York, New York | https://boards.greenhouse.io/point72/jobs/8981328002?gh_jid=8981328002
 - **point72** | QA Engineer | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8551296002?gh_jid=8551296002
 - **point72** | Quant Library Developer, Macro Technology | United States | https://boards.greenhouse.io/point72/jobs/8782787002?gh_jid=8782787002
@@ -4170,10 +4183,10 @@
 - **point72** | Quantitative Analyst, PCAT | Hong Kong | https://boards.greenhouse.io/point72/jobs/8946758002?gh_jid=8946758002
 - **point72** | Quantitative Analyst, Private Credit | New York, NY | https://boards.greenhouse.io/point72/jobs/8917054002?gh_jid=8917054002
 - **point72** | Quantitative Analyst, Structured Products Investment Team | New York, NY | https://boards.greenhouse.io/point72/jobs/8745810002?gh_jid=8745810002
-- **point72** | Quantitative Developer | Hong Kong | https://boards.greenhouse.io/point72/jobs/8870196002?gh_jid=8870196002
-- **point72** | Quantitative Developer | United Kingdom | https://boards.greenhouse.io/point72/jobs/8875666002?gh_jid=8875666002
 - **point72** | Quantitative Developer | Hong Kong | https://boards.greenhouse.io/point72/jobs/8870206002?gh_jid=8870206002
 - **point72** | Quantitative Developer | Chicago | https://boards.greenhouse.io/point72/jobs/7297511002?gh_jid=7297511002
+- **point72** | Quantitative Developer | Hong Kong | https://boards.greenhouse.io/point72/jobs/8870196002?gh_jid=8870196002
+- **point72** | Quantitative Developer | United Kingdom | https://boards.greenhouse.io/point72/jobs/8875666002?gh_jid=8875666002
 - **point72** | Quantitative Developer - CIO Office | New York | https://boards.greenhouse.io/point72/jobs/7297653002?gh_jid=7297653002
 - **point72** | Quantitative Developer, Risk Technology | Bengaluru, India  | https://boards.greenhouse.io/point72/jobs/8929684002?gh_jid=8929684002
 - **point72** | Quantitative Finance Researcher | Taiwan | https://boards.greenhouse.io/point72/jobs/7046014002?gh_jid=7046014002
@@ -4187,9 +4200,9 @@
 - **point72** | Quantitative Researcher - Systematic Credit | Chicago, New York | https://boards.greenhouse.io/point72/jobs/7297625002?gh_jid=7297625002
 - **point72** | Quantitative Researcher Intern | New York | https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002
 - **point72** | Quantitative Researcher, Trading Research  | New York | https://boards.greenhouse.io/point72/jobs/7297643002?gh_jid=7297643002
+- **point72** | Quantitative Software Developer | Taiwan | https://boards.greenhouse.io/point72/jobs/8604288002?gh_jid=8604288002
 - **point72** | Quantitative Software Developer | New York | https://boards.greenhouse.io/point72/jobs/7825863002?gh_jid=7825863002
 - **point72** | Quantitative Software Developer | New York | https://boards.greenhouse.io/point72/jobs/8032153002?gh_jid=8032153002
-- **point72** | Quantitative Software Developer | Taiwan | https://boards.greenhouse.io/point72/jobs/8604288002?gh_jid=8604288002
 - **point72** | Quantitative Software Developer Intern | New York | https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002
 - **point72** | Reference Data Engineer | Bengaluru, India | https://boards.greenhouse.io/point72/jobs/8239406002?gh_jid=8239406002
 - **point72** | Regulatory Reporting Associate | Warsaw | https://boards.greenhouse.io/point72/jobs/8602058002?gh_jid=8602058002
@@ -4234,10 +4247,9 @@
 - **point72** | Vulnerability Management Engineer, Technology | India | https://boards.greenhouse.io/point72/jobs/8749943002?gh_jid=8749943002
 - **point72** | Windows Support Engineer | New York, NY  | https://boards.greenhouse.io/point72/jobs/8987317002?gh_jid=8987317002
 - **Preference-Model [ashby]** | Member of Technical Staff - Machine Learning Capabilities, New Graduates | San Francisco | https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6
-- **Preference-Model [ashby]** | Member of Technical Staff - ML Infrastructure Engineer, RL Post-training | San Francisco | https://jobs.ashbyhq.com/Preference-Model/9822e369-8936-4baa-adf4-87dd6f9059ac
 - **Preference-Model [ashby]** | Member of Technical Staff - ML Platform Engineer | San Francisco | https://jobs.ashbyhq.com/Preference-Model/d9bd60aa-3bb4-4088-8c99-6ce677aac4bf
+- **Preference-Model [ashby]** | Member of Technical Staff - Research Engineer, Evals | San Francisco | https://jobs.ashbyhq.com/Preference-Model/abd8ec1e-9c30-404a-9045-b6114b508507
 - **Preference-Model [ashby]** | Member of Technical Staff - Research Engineer, Post-training | San Francisco | https://jobs.ashbyhq.com/Preference-Model/2563c640-1933-4b18-a2d3-17cb0f5c6ccd
-- **Preference-Model [ashby]** | Member of Technical Staff - Research Engineer, RL Environments | San Francisco | https://jobs.ashbyhq.com/Preference-Model/6bd9eb84-0824-4afd-b00d-c16fc7feb79d
 - **profluent** | Machine Learning Scientist, Pretraining | Emeryville, California, United States; Hybrid (2-3 days on-site) | https://job-boards.greenhouse.io/profluent/jobs/5375801008
 - **profluent** | Machine Learning Scientist, Reinforcement Learning | Emeryville, California, United States; Hybrid (2-3 days on-site) | https://job-boards.greenhouse.io/profluent/jobs/5238462008
 - **purestorage** |  Linux Kernel Software Engineer - Systems Engineering | Santa Clara, California | https://job-boards.greenhouse.io/purestorage/jobs/6676814
@@ -4270,7 +4282,6 @@
 - **purestorage** | Member of Technical Staff, Platform Architect  | Bangalore, India | https://job-boards.greenhouse.io/purestorage/jobs/8280658
 - **purestorage** | Member of Technical Staff- Firmware Engineer | Bangalore, India | https://job-boards.greenhouse.io/purestorage/jobs/8312377
 - **purestorage** | MFG Test Development Software Engineer | Santa Clara, California | https://job-boards.greenhouse.io/purestorage/jobs/8244460
-- **purestorage** | Platform Services Engineer, Advanced Services (Professional Services) | Lehi, Utah | https://job-boards.greenhouse.io/purestorage/jobs/8191524
 - **purestorage** | Pre-Sales Systems Engineer, Commercial - AL/TN/GA | Atlanta, Georgia; Memphis, Tennessee; Remote, Alabama | https://job-boards.greenhouse.io/purestorage/jobs/8415181
 - **purestorage** | Pre-Sales Systems Engineer, Commercial - Columbus | Columbus, Ohio | https://job-boards.greenhouse.io/purestorage/jobs/8415344
 - **purestorage** | Pre-Sales Systems Engineer, Commercial - CT/NY | New York, New York; Newark, New Jersey; Remote, Connecticut | https://job-boards.greenhouse.io/purestorage/jobs/8316067
@@ -4279,8 +4290,8 @@
 - **purestorage** | Python Software Engineer - Infrastructure & Platform | Prague, Czech Republic | https://job-boards.greenhouse.io/purestorage/jobs/8383657
 - **purestorage** | Quality Systems Engineer - FlashBlade and FlashArray | Santa Clara, California | https://job-boards.greenhouse.io/purestorage/jobs/8210922
 - **purestorage** | Security Engineer | Prague, Czech Republic | https://job-boards.greenhouse.io/purestorage/jobs/8191920
-- **purestorage** | ServiceNow Platform Support | Bangalore, India | https://job-boards.greenhouse.io/purestorage/jobs/8330275
 - **purestorage** | ServiceNow Platform Support | Bangalore, India | https://job-boards.greenhouse.io/purestorage/jobs/8330285
+- **purestorage** | ServiceNow Platform Support | Bangalore, India | https://job-boards.greenhouse.io/purestorage/jobs/8330275
 - **purestorage** | Site Reliability Engineer | Prague, Czech Republic | https://job-boards.greenhouse.io/purestorage/jobs/8383601
 - **purestorage** | Software Engineer | Santa Clara, California | https://job-boards.greenhouse.io/purestorage/jobs/8350702
 - **purestorage** | Software Engineer - Forensics | Santa Clara, California | https://job-boards.greenhouse.io/purestorage/jobs/8018603
@@ -4504,16 +4515,16 @@
 - **reddit** | Full-Stack Software Engineer, Signals | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/8415139
 - **reddit** | Learning Architect, AI Readiness | London, United Kingdom | https://job-boards.greenhouse.io/reddit/jobs/8495460
 - **reddit** | Learning Architect, AI Readiness | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | https://job-boards.greenhouse.io/reddit/jobs/8414951
-- **reddit** | Machine Learning Engineer | Remote - Ontario, Canada | https://job-boards.greenhouse.io/reddit/jobs/7131934
 - **reddit** | Machine Learning Engineer | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/7131932
+- **reddit** | Machine Learning Engineer | Remote - Ontario, Canada | https://job-boards.greenhouse.io/reddit/jobs/7131934
 - **reddit** | Machine Learning Platform Engineer | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/8486997
-- **reddit** | Software Engineer, Ads | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/6469397
 - **reddit** | Software Engineer, Ads | Remote - Ontario, Canada | https://job-boards.greenhouse.io/reddit/jobs/6512458
+- **reddit** | Software Engineer, Ads | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/6469397
 - **reddit** | Software Engineer, Consumer Engineering | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/8172457
 - **reddit** | Software Engineer, Infrastructure Engineering | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/8337444
 - **reddit** | Staff Backend Engineer, User Safety | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/8204924
-- **reddit** | Staff Data Scientist - Ads Measurement, Signals, Privacy  | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/8072076
 - **reddit** | Staff Data Scientist - Ads Measurement, Signals, Privacy  | Remote - Ontario, Canada | https://job-boards.greenhouse.io/reddit/jobs/8103609
+- **reddit** | Staff Data Scientist - Ads Measurement, Signals, Privacy  | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/8072076
 - **reddit** | Staff Data Scientist, Ads | Remote - Ontario, Canada | https://job-boards.greenhouse.io/reddit/jobs/7721851
 - **reddit** | Staff Data Scientist, Ads | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/7721787
 - **reddit** | Staff iOS Engineer, Media Foundation | Remote - United States | https://job-boards.greenhouse.io/reddit/jobs/7895156
@@ -4540,6 +4551,7 @@
 - **relativity** | Software Systems Integration Engineer II | Long Beach, California, United States | https://boards.greenhouse.io/relativity/jobs/8959063002?gh_jid=8959063002
 - **relativity** | Staff Data Scientist & Robotics Engineer | Long Beach, California, United States | https://boards.greenhouse.io/relativity/jobs/8961568002?gh_jid=8961568002
 - **relativity** | Staff RF Systems Engineer | Long Beach, California, United States | https://boards.greenhouse.io/relativity/jobs/8917854002?gh_jid=8917854002
+- **relativity** | Staff Systems Engineer, Payload Engineering | Colorado, USA | https://boards.greenhouse.io/relativity/jobs/8995729002?gh_jid=8995729002
 - **relativity** | Technical Recruiter, Software/Hardware | Long Beach, California, United States | https://boards.greenhouse.io/relativity/jobs/8957656002?gh_jid=8957656002
 - **relativity** | Vehicle Fluid Systems Engineer II | Long Beach, California, United States | https://boards.greenhouse.io/relativity/jobs/8734508002?gh_jid=8734508002
 - **reliable-robotics [ashby]** | Build Software Engineer | Remote | https://jobs.ashbyhq.com/reliable-robotics/2d5a10d4-0644-41fa-91ed-4abde2e13bf9
@@ -4588,6 +4600,7 @@
 - **rivet [ashby]** | Software Engineer, Location & Motion (Inertial Navigation / GNSS) | San Jose, CA | https://jobs.ashbyhq.com/rivet/1952ddd8-7a00-48ee-a1bb-5a7a97df8183
 - **rivet [ashby]** | Software Engineer, Sensor Fusion | San Jose, CA | https://jobs.ashbyhq.com/rivet/2fbe4713-3474-4b1e-87e9-1a84c9c49cb0
 - **rivet [ashby]** | Software Engineer, XR Team (New Grads)  | Bellevue, WA | https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df
+- **robinhood** | Analytics Engineer, Finance & Strategy | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636
 - **robinhood** | Android Engineer II, Government Products | New York, NY | https://boards.greenhouse.io/robinhood/jobs/8486131?t=gh_src=&gh_jid=8486131
 - **robinhood** | Android Engineer II, Money Experience | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8477799?t=gh_src=&gh_jid=8477799
 - **robinhood** | Android Engineer II, Social | Menlo Park, CA; New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477801?t=gh_src=&gh_jid=8477801
@@ -4599,11 +4612,11 @@
 - **robinhood** | Overnight Customer Experience Representative, Active Trader  | Chicago, IL; Denver, CO; Westlake, TX | https://boards.greenhouse.io/robinhood/jobs/8224751?t=gh_src=&gh_jid=8224751
 - **robinhood** | Software Developer, Compute | Toronto, Canada | https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628
 - **robinhood** | Software Developer, Data Engineering | Toronto, Canada | https://boards.greenhouse.io/robinhood/jobs/5616144?t=gh_src=&gh_jid=5616144
-- **robinhood** | Software Engineer | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132
 - **robinhood** | Software Engineer | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136
-- **robinhood** | Software Engineer | New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126
-- **robinhood** | Software Engineer | New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099
 - **robinhood** | Software Engineer | Bellevue, WA | https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412
+- **robinhood** | Software Engineer | New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099
+- **robinhood** | Software Engineer | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132
+- **robinhood** | Software Engineer | New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126
 - **robinhood** | Software Engineer  | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139
 - **robinhood** | Software Engineer  | Bellevue, WA | https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242
 - **robinhood** | Software Engineer  | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399
@@ -4661,20 +4674,21 @@
 - **roboforce** | Robotics Software Engineer | Milpitas, CA | https://job-boards.greenhouse.io/roboforce/jobs/5434733008
 - **rocketlab** | Analytics Engineer II | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8232182003
 - **rocketlab** | Avionics Systems Engineer - Electron | Auckland, NZ | https://job-boards.greenhouse.io/rocketlab/jobs/7776990003
-- **rocketlab** | Business Systems Engineer II | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8220125003
+- **rocketlab** | Business Systems Engineer II | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8240892003
 - **rocketlab** | Electric Propulsion Systems Engineer | Auckland, NZ | https://job-boards.greenhouse.io/rocketlab/jobs/8225237003
 - **rocketlab** | Flight Analysis Software Engineer | Auckland, NZ | https://job-boards.greenhouse.io/rocketlab/jobs/8234904003
 - **rocketlab** | Flight Software Engineer I | Littleton, CO | https://job-boards.greenhouse.io/rocketlab/jobs/7785980003
-- **rocketlab** | Flight Software Engineer II | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8203914003
 - **rocketlab** | Flight Software Engineer II | Littleton, CO | https://job-boards.greenhouse.io/rocketlab/jobs/8230345003
+- **rocketlab** | Flight Software Engineer II | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8203914003
 - **rocketlab** | Flight Software Intern Summer 2027 | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8232634003
+- **rocketlab** | Ground Software Engineer II | Littleton, CO | https://job-boards.greenhouse.io/rocketlab/jobs/8238774003
 - **rocketlab** | Ground Systems Engineer II - Fluids | Wallops Island, VA | https://job-boards.greenhouse.io/rocketlab/jobs/8225808003
 - **rocketlab** | Ground Systems Engineer II - Structures & Mechanisms  | Wallops Island, VA | https://job-boards.greenhouse.io/rocketlab/jobs/8225810003
 - **rocketlab** | Ground Systems Engineer II, Mechanical | Stennis Space Center, MS | https://job-boards.greenhouse.io/rocketlab/jobs/8042954003
 - **rocketlab** | Ground Systems Engineer, Automation Controls | Stennis Space Center, MS | https://job-boards.greenhouse.io/rocketlab/jobs/7703264003
 - **rocketlab** | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | https://job-boards.greenhouse.io/rocketlab/jobs/8042094003
-- **rocketlab** | Ground Systems Engineering Intern Summer 2027 | Middle River, MD | https://job-boards.greenhouse.io/rocketlab/jobs/8042092003
 - **rocketlab** | Ground Systems Engineering Intern Summer 2027 | Stennis Space Center, MS | https://job-boards.greenhouse.io/rocketlab/jobs/8007202003
+- **rocketlab** | Ground Systems Engineering Intern Summer 2027 | Middle River, MD | https://job-boards.greenhouse.io/rocketlab/jobs/8042092003
 - **rocketlab** | IT Systems Engineer | Auckland, NZ | https://job-boards.greenhouse.io/rocketlab/jobs/7790865003
 - **rocketlab** | IT Systems Engineer II | Auckland, NZ | https://job-boards.greenhouse.io/rocketlab/jobs/7790862003
 - **rocketlab** | IT Systems Engineer II  | Auckland, NZ | https://job-boards.greenhouse.io/rocketlab/jobs/7980985003
@@ -4688,9 +4702,9 @@
 - **rocketlab** | Systems Engineer I | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8054797003
 - **rocketlab** | Systems Engineer II | Long Beach, CA | https://job-boards.greenhouse.io/rocketlab/jobs/8054918003
 - **rocketlab** | Systems Engineer – Configuration and Change Management | Auckland, NZ | https://job-boards.greenhouse.io/rocketlab/jobs/8007422003
+- **rocketlab** | Systems Engineering Intern Summer 2027 | Tucson, AZ | https://job-boards.greenhouse.io/rocketlab/jobs/7990270003
 - **rocketlab** | Systems Engineering Intern Summer 2027 | Pasadena, CA | https://job-boards.greenhouse.io/rocketlab/jobs/7990138003
 - **rocketlab** | Systems Engineering Intern Summer 2027 | Chantilly, VA | https://job-boards.greenhouse.io/rocketlab/jobs/7990272003
-- **rocketlab** | Systems Engineering Intern Summer 2027 | Tucson, AZ | https://job-boards.greenhouse.io/rocketlab/jobs/7990270003
 - **rubrik** |  Software Engineer - UI Test | Bangalore, India | https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184
 - **rubrik** | EMEA Platform Solution Architect | London, UK | https://www.rubrik.com/company/careers/departments/job.8255392?gh_jid=8255392
 - **rubrik** | Legal AI Extern, Spring 2027 | Remote or Hybrid (Palo Alto, New York) | https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767
@@ -4706,16 +4720,46 @@
 - **rubrik** | Software Engineering Intern, Summer 2027 | Palo Alto, CA | https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334
 - **rubrik** | Staff AI Engineer, Enterprise Agentic Systems | Palo Alto, CA | https://www.rubrik.com/company/careers/departments/job.8429777?gh_jid=8429777
 - **ruggedrobotics** | Robotic Software Intern/Co-op (Spring or Summer 2027) | Houston, TX | https://job-boards.greenhouse.io/ruggedrobotics/jobs/4730908005
+- **salesforce [workday]** | AI Builder, Emerging Talent | 3 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1
 - **salesforce [workday]** | AI Builder, Emerging Talent | 3 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378
+- **salesforce [workday]** | AI Labs Rotational Fellowship, Emerging Talent | 3 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1
 - **salesforce [workday]** | AI Labs Rotational Fellowship, Emerging Talent | 3 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643
 - **salesforce [workday]** | AI Labs Summer Internship, Emerging Talent | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248-2
+- **salesforce [workday]** | AI Labs Summer Internship, Emerging Talent | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Summer-Internship--Emerging-Talent_JR366248
+- **salesforce [workday]** | Commerical Account Executive - Agent Infrastructure | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387
+- **salesforce [workday]** | Data Analyst Interns | France - Paris | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193
+- **salesforce [workday]** | Enterprise Account Executive - Agent Infrastructure | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Melbourne/Account-Executive---Data-Foundations_JR360698
+- **salesforce [workday]** | Expert Agent Builder, Forward Deployed Engineering | California - San Francisco | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Expert-Agent-Builder--Forward-Deployed-Engineering_JR360234
+- **salesforce [workday]** | Forward Deployed Engineer | Norway - Oslo | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Norway---Oslo/Forward-Deployed-Engineer_JR373378
+- **salesforce [workday]** | Offensive AI Security Researcher | Israel - Tel Aviv | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149
+- **salesforce [workday]** | Pre-Sales Data and AI Architect | Brazil - Sao Paulo | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Brazil---Sao-Paulo/Principal-Data-and-AI-Architect_JR331289
+- **salesforce [workday]** | Pre-Sales Data and AI Architect - Solution Engineering (United States) | 10 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Pre-Sales-Data-and-AI-Architect---Solution-Engineering--United-States-_JR333757
+- **salesforce [workday]** | Research Scientist - Salesforce AI Research | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR214107-1
+- **salesforce [workday]** | Software Engineer Junior — AI, Automation & Data | Mexico - Mexico City | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628
+- **salesforce [workday]** | Software Engineer SMTS | New York - New York | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineer-SMTS_JR365753
+- **salesforce [workday]** | Software Engineer SSR - Software Engineer — AI, Automation & Data | Mexico - Mexico City | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer---Junior---SSR---Automation---Reliability_JR364275
+- **salesforce [workday]** | Software Engineering AMTS (College Grad) | 7 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1
 - **salesforce [workday]** | Software Engineering AMTS (College Grad) | 7 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047
+- **salesforce [workday]** | Software Engineering LMTS | 3 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR371298-2
+- **salesforce [workday]** | Software Engineering LMTS | United Kingdom - London | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR373268
+- **salesforce [workday]** | Software Engineering LMTS | United Kingdom - London | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR372557
+- **salesforce [workday]** | Software Engineering SMTS – Site Reliability Engineering (Data Infrastructure) | California - San Francisco | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1
+- **salesforce [workday]** | Software Engineering, SMTS - Qualified | California - San Francisco | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering--SMTS---Qualified_JR365458
 - **salesforce [workday]** | Summer 2027 Intern - AI Research | Singapore - Singapore | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-1
 - **salesforce [workday]** | Summer 2027 Intern - AI Research | California - Palo Alto | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111
+- **salesforce [workday]** | Summer 2027 Intern - AI Research | Singapore - Singapore | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/XMLNAME-2025-PhD-Intern---AI-Research--Singapore_JR267880-2
+- **salesforce [workday]** | Summer 2027 Intern - AI Research | California - Palo Alto | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1
 - **salesforce [workday]** | Summer 2027 Intern - AI Research Incubator | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655-3
+- **salesforce [workday]** | Summer 2027 Intern - AI Research Incubator | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Foundry-Incubation_JR366655
 - **salesforce [workday]** | Summer 2027 Intern - DevOps Engineer - Security & Government | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-1
+- **salesforce [workday]** | Summer 2027 Intern - DevOps Engineer - Security & Government | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2
 - **salesforce [workday]** | Summer 2027 Intern - Software Engineer | 8 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771
+- **salesforce [workday]** | Summer 2027 Intern - Software Engineer | 8 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1
 - **salesforce [workday]** | Summer 2027 Intern - Software Engineer (Security/Government) | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911
+- **salesforce [workday]** | Summer 2027 Intern - Software Engineer (Security/Government) | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1
+- **salesforce [workday]** | Talent Advisor, AI Labs | Canada - Toronto | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Talent-Advisor--AI-Labs_JR368090
+- **salesforce [workday]** | Talent Advisor, AI Labs | California - San Francisco | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Talent-Advisor--AI-Labs_JR367295-1
+- **salesforce [workday]** | VP, Security Engineering - Slack | 7 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Director--Security-Engineering---Slack_JR361721-2
 - **samsara** | AI Engineer, Customer Success | Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle | https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110
 - **samsara** | Applied Scientist, Safety AI | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto | https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587
 - **samsara** | Applied Scientist, Safety AI | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056
@@ -4727,15 +4771,15 @@
 - **samsara** | Software Engineering Internship - London | London - UK2 | https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093
 - **samsara** | Specialist Seller - Enterprise Select - (AI Products) | Remote - CA; Remote - NY; Remote - OH; Remote - TX | https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410
 - **samsara** | Specialist Seller - Enterprise Select -(AI Products) | Remote - CA; Remote - NC | https://www.samsara.com/company/careers/roles/8325411?gh_jid=8325411
+- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX | https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413
 - **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - DC | https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336
 - **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - NY | https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331
-- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX | https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413
 - **samsara** | Specialist Seller, Enterprise Select (AI Products) | Remote - US | https://www.samsara.com/company/careers/roles/7292081?gh_jid=7292081
-- **samsara** | Staff Application Security Engineer | Remote - Seattle | https://www.samsara.com/company/careers/roles/8205118?gh_jid=8205118
 - **samsara** | Staff Application Security Engineer | Remote - Dallas | https://www.samsara.com/company/careers/roles/8205149?gh_jid=8205149
 - **samsara** | Staff Application Security Engineer | Remote - DC | https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139
-- **samsara** | Staff Application Security Engineer | Atlanta, Georgia, United States; Remote - FL; Remote - PA | https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183
 - **samsara** | Staff Application Security Engineer | United Kingdom | https://www.samsara.com/company/careers/roles/8180630?gh_jid=8180630
+- **samsara** | Staff Application Security Engineer | Atlanta, Georgia, United States; Remote - FL; Remote - PA | https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183
+- **samsara** | Staff Application Security Engineer | Remote - Seattle | https://www.samsara.com/company/careers/roles/8205118?gh_jid=8205118
 - **samsara** | Staff Application Security Engineer | Remote - NYC | https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146
 - **samsara** | Staff Applied Scientist, Safety AI | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147
 - **samsara** | Staff Applied Scientist, Safety AI | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario | https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589
@@ -4814,8 +4858,8 @@
 - **scaleai** | SWE Fellow - Human Frontier Collective | Canada; United Kingdom; United States | https://job-boards.greenhouse.io/scaleai/jobs/4689947005
 - **schonfeld** | 2027 Business Analytics Intern | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8171703
 - **schonfeld** | 2027 Compensation Accounting Intern | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8171705
-- **schonfeld** | 2027 Core Operations Intern | Miami, Florida, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8172070
 - **schonfeld** | 2027 Core Operations Intern | Singapore, Central, Singapore | https://job-boards.greenhouse.io/schonfeld/jobs/8346893
+- **schonfeld** | 2027 Core Operations Intern | Miami, Florida, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8172070
 - **schonfeld** | 2027 Cybersecurity Operations Intern | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8171696
 - **schonfeld** | 2027 Enterprise Data Intern | Singapore, Central, Singapore | https://job-boards.greenhouse.io/schonfeld/jobs/8356741
 - **schonfeld** | 2027 Equity Middle Office Intern | Hong Kong, Hong Kong | https://job-boards.greenhouse.io/schonfeld/jobs/8346895
@@ -4823,8 +4867,8 @@
 - **schonfeld** | 2027 LATAM Investment Analyst Intern | São Paulo, Brazil | https://job-boards.greenhouse.io/schonfeld/jobs/8485266
 - **schonfeld** | 2027 Quantitative C++ Developer Intern | Hong Kong, Hong Kong | https://job-boards.greenhouse.io/schonfeld/jobs/8238451
 - **schonfeld** | 2027 Quantitative Research Intern | Greenwich, Connecticut, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8498386
-- **schonfeld** | 2027 Software Engineering Intern | Greenwich, Connecticut, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8498389
 - **schonfeld** | 2027 Software Engineering Intern | Hong Kong, Hong Kong | https://job-boards.greenhouse.io/schonfeld/jobs/8346891
+- **schonfeld** | 2027 Software Engineering Intern | Greenwich, Connecticut, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8498389
 - **schonfeld** | 2027 Software Engineering Intern | Singapore, Central, Singapore | https://job-boards.greenhouse.io/schonfeld/jobs/8356747
 - **schonfeld** | 2027 Systematic COO Intern | Hong Kong, Hong Kong | https://job-boards.greenhouse.io/schonfeld/jobs/8244307
 - **schonfeld** | AI Data Scientist  | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/7589451
@@ -4832,8 +4876,8 @@
 - **schonfeld** | AI Strategy Analyst  | London, England, United Kingdom | https://job-boards.greenhouse.io/schonfeld/jobs/8031499
 - **schonfeld** | Asset Servicing Analyst | Hong Kong, Hong Kong | https://job-boards.greenhouse.io/schonfeld/jobs/8462993
 - **schonfeld** | Compliance Associate | London, England, United Kingdom | https://job-boards.greenhouse.io/schonfeld/jobs/7982695
-- **schonfeld** | Compliance Officer | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8038844
 - **schonfeld** | Compliance Officer | London, England, United Kingdom | https://job-boards.greenhouse.io/schonfeld/jobs/8239416
+- **schonfeld** | Compliance Officer | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8038844
 - **schonfeld** | Core Operations Associate | Singapore, Central, Singapore | https://job-boards.greenhouse.io/schonfeld/jobs/8185691
 - **schonfeld** | Corporate Access Associate | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8281961
 - **schonfeld** | Enterprise Risk Associate, FX & Rates | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/7535613
@@ -4854,15 +4898,14 @@
 - **schonfeld** | Recruiter, Talent Acquisition | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8083510
 - **schonfeld** | Regulatory Reporting Associate | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8226258
 - **schonfeld** | Software Engineer | New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8285213
-- **schonfeld** | Software Engineer | Miami, Florida, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8430252
 - **schonfeld** | Strategist | Hong Kong, Hong Kong | https://job-boards.greenhouse.io/schonfeld/jobs/8119484
 - **schonfeld** | Strategist - Equity Risk | London, England, United Kingdom | https://job-boards.greenhouse.io/schonfeld/jobs/7541293
 - **schonfeld** | Strategist, Risk | São Paulo, Brazil | https://job-boards.greenhouse.io/schonfeld/jobs/8239432
 - **schonfeld** | Systematic Portfolio Strategy and Risk Analyst (NYC or Miami) | Miami, Florida, United States; New York, New York, United States | https://job-boards.greenhouse.io/schonfeld/jobs/7402926
 - **schonfeld** | Talent Acquisition, Associate | London, England, United Kingdom | https://job-boards.greenhouse.io/schonfeld/jobs/8256336
 - **schonfeld** | Trader | Zurich, Switzerland | https://job-boards.greenhouse.io/schonfeld/jobs/8473439
-- **schonfeld** | Trading Assistant | London, England, United Kingdom | https://job-boards.greenhouse.io/schonfeld/jobs/8203953
 - **schonfeld** | Trading Assistant | Miami, Florida, United States | https://job-boards.greenhouse.io/schonfeld/jobs/8285215
+- **schonfeld** | Trading Assistant | London, England, United Kingdom | https://job-boards.greenhouse.io/schonfeld/jobs/8203953
 - **scout-ai [ashby]** | AI Engineer (New Grad, 2027) | Sunnyvale, CA | https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed
 - **scout-ai [ashby]** | AI Engineer Intern - Fury Team (Summer 2027) | Sunnyvale, CA | https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99
 - **scout-ai [ashby]** | Embedded Software Engineer Intern (Summer 2027) | Sunnyvale, CA | https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292
@@ -4925,7 +4968,6 @@
 - **shield [ashby]** | Engineer II, Software - Autonomous Pilot Integration - New Grad - 6127 | Arlington, VA, US | https://jobs.ashbyhq.com/shield/a97fe80e-3ff6-427c-8789-2a7480326bc3
 - **shield [ashby]** | Engineer II, Software - Autonomy Capabilities - New Grad - 6131 | Arlington, VA, US | https://jobs.ashbyhq.com/shield/24de5a65-86ce-4269-ad26-0a3e85b42eec
 - **shield [ashby]** | Engineer II, Software - Ground Control Station - Full Stack - New Grad - 6140 | Arlington, VA, US | https://jobs.ashbyhq.com/shield/e7cb113f-9656-452c-a214-40241dfc04b0
-- **shield [ashby]** | Engineer II, Software - Internal Tools | Seattle, WA, US | https://jobs.ashbyhq.com/shield/390c6f23-ad81-4969-80ce-6d5a193fd3b3
 - **shield [ashby]** | Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139 | Arlington, VA, US | https://jobs.ashbyhq.com/shield/2aa92f37-7e2f-4c12-9f2c-1316e1a743a7
 - **shield [ashby]** | Field Solutions Engineer | London, UK | https://jobs.ashbyhq.com/shield/2a6b636c-5ad9-48ab-92fb-0f2fee532ca5
 - **shield [ashby]** | Forward Deployed Engineer II | London, UK | https://jobs.ashbyhq.com/shield/877445ab-7e5e-4af1-bfef-8e15137053be
@@ -4956,6 +4998,7 @@
 - **shield [ashby]** | Staff Field Solutions Engineer (SD/TX) | Dallas, TX, US | https://jobs.ashbyhq.com/shield/90f63b07-c70a-45a2-b647-24d73bef5768
 - **shield [ashby]** | Staff Forward Deployed Engineer  | London, UK | https://jobs.ashbyhq.com/shield/0e7922b0-ffe1-4ad9-b204-8ff18f9142c0
 - **shield [ashby]** | Staff Infrastructure Engineer (R6109) | San Mateo, CA, US | https://jobs.ashbyhq.com/shield/cfb2f979-310a-4cdb-8634-19278413bf5a
+- **shield [ashby]** | Staff Linux Platform Engineer | Overland Park, KS, US | https://jobs.ashbyhq.com/shield/912c8123-4d83-48bd-94cc-098113c692b8
 - **shield [ashby]** | Staff Manufacturing Infrastructure Engineer | Seattle, WA, US | https://jobs.ashbyhq.com/shield/ad255856-141e-4cd4-97d3-cc6b2aa0a132
 - **shield [ashby]** | Staff Mission Systems Engineer - Ranger (R6405) | Seattle, WA, US | https://jobs.ashbyhq.com/shield/102d541f-9896-4b98-a927-7de88105cb61
 - **shield [ashby]** | Staff Platform Engineer | San Diego, CA, US | https://jobs.ashbyhq.com/shield/dbeca72d-c991-458b-9e6b-f1e330e7895a
@@ -5044,8 +5087,8 @@
 - **sierra [ashby]** | Software Engineer, Agent - Retail | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/c729c633-0376-436e-8f2b-1501088b85b0
 - **Sierra [ashby]** | Software Engineer, Agent - Tech, Media & Telecom | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/fd5df98a-e2c8-4d47-a803-daee5cccb36f
 - **sierra [ashby]** | Software Engineer, Agent - Tech, Media & Telecom | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/fd5df98a-e2c8-4d47-a803-daee5cccb36f
-- **Sierra [ashby]** | Software Engineer, Agent - Travel , Transportation & Hospitality | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e
-- **sierra [ashby]** | Software Engineer, Agent - Travel , Transportation & Hospitality | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e
+- **Sierra [ashby]** | Software Engineer, Agent - Travel, Transportation & Hospitality | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e
+- **sierra [ashby]** | Software Engineer, Agent - Travel, Transportation & Hospitality | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e
 - **Sierra [ashby]** | Software Engineer, Agent Builder | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/200df475-2175-45ce-9510-7d04afabd08d
 - **sierra [ashby]** | Software Engineer, Agent Builder | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/200df475-2175-45ce-9510-7d04afabd08d
 - **Sierra [ashby]** | Software Engineer, Agent Runtime | San Francisco, CA | https://jobs.ashbyhq.com/Sierra/0cb4da3e-3c67-4f14-a84d-956042669275
@@ -5083,10 +5126,10 @@
 - **sigmacomputing** | Data Engineer | San Francisco, CA | https://job-boards.greenhouse.io/sigmacomputing/jobs/7809973003
 - **sigmacomputing** | Data Engineer | New York City, NY | https://job-boards.greenhouse.io/sigmacomputing/jobs/7809974003
 - **sigmacomputing** | Software Engineer (New Grad Program) | San Francisco, CA and New York City, NY | https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003
-- **sigmacomputing** | Software Engineer - Compiler  | San Francisco, CA | https://job-boards.greenhouse.io/sigmacomputing/jobs/7767917003
 - **sigmacomputing** | Software Engineer - Compiler  | New York City, NY | https://job-boards.greenhouse.io/sigmacomputing/jobs/7767918003
-- **sigmacomputing** | Staff AI/ML Engineer | New York City, NY | https://job-boards.greenhouse.io/sigmacomputing/jobs/7767733003
+- **sigmacomputing** | Software Engineer - Compiler  | San Francisco, CA | https://job-boards.greenhouse.io/sigmacomputing/jobs/7767917003
 - **sigmacomputing** | Staff AI/ML Engineer | San Francisco, CA | https://job-boards.greenhouse.io/sigmacomputing/jobs/7767730003
+- **sigmacomputing** | Staff AI/ML Engineer | New York City, NY | https://job-boards.greenhouse.io/sigmacomputing/jobs/7767733003
 - **SimbeRobotics [lever]** | Computer Vision / Applied AI Intern — Summer 2027 | San Francisco Bay Area | https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8
 - **SimbeRobotics [lever]** | Data Analytics & Data Science Intern — Spring & Summer 2027 | San Francisco Bay Area | https://jobs.lever.co/SimbeRobotics/96ee45fb-f094-4751-a43d-3e376f32667f
 - **SimbeRobotics [lever]** | Enterprise Solutions Engineer - Retail Tech | Remote | https://jobs.lever.co/SimbeRobotics/35f0c1ea-ae03-471c-b603-c6fdb3ca415c
@@ -5158,8 +5201,6 @@
 - **skydio [ashby]** | Wireless Software Engineer | San Mateo, California, United States | https://jobs.ashbyhq.com/skydio/c0c38168-badc-4dd7-96ed-99deb22149fc
 - **skydio [ashby]** | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California, United States | https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639
 - **smartsheetjobads** | Revenue Operations Analytics Internship | Bellevue, WA, USA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8486422
-- **smartsheetjobads** | Software Engineering Internship - AI Experience Team | Bellevue, WA, USA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285
-- **smartsheetjobads** | Software Engineering Internship - Create, Onboarding & Learning Team | Bellevue, WA, USA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149
 - **snorkelai** | Forward Deployed Researcher - Data as a Service    | New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | https://job-boards.greenhouse.io/snorkelai/jobs/5811245004?gh_jid=5811245004
 - **snorkelai** | Head of Growth - AI Network | San Francisco, CA (Hybrid) | https://job-boards.greenhouse.io/snorkelai/jobs/6211057004?gh_jid=6211057004
 - **snorkelai** | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | https://job-boards.greenhouse.io/snorkelai/jobs/6275141004?gh_jid=6275141004
@@ -5237,15 +5278,15 @@
 - **spacex** | AI Tutor, Maltese - Temporary | Remote, United States | https://boards.greenhouse.io/spacex/jobs/8946178002?gh_jid=8946178002
 - **spacex** | Analytics Engineer (X) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002
 - **spacex** | Application Security Engineer, X Money | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8946183002?gh_jid=8946183002
-- **spacex** | Application Security Engineer, X Money | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002
-- **spacex** | Application Security Engineer, X Money | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8957005002?gh_jid=8957005002
 - **spacex** | Application Security Engineer, X Money | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002
-- **spacex** | Application Software Engineer | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8611118002?gh_jid=8611118002
-- **spacex** | Application Software Engineer | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002
-- **spacex** | Application Software Engineer | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8643772002?gh_jid=8643772002
+- **spacex** | Application Security Engineer, X Money | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8957005002?gh_jid=8957005002
+- **spacex** | Application Security Engineer, X Money | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8957003002?gh_jid=8957003002
 - **spacex** | Application Software Engineer | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8675909002?gh_jid=8675909002
-- **spacex** | Application Software Engineer  | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8696154002?gh_jid=8696154002
+- **spacex** | Application Software Engineer | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8643772002?gh_jid=8643772002
+- **spacex** | Application Software Engineer | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002
+- **spacex** | Application Software Engineer | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8611118002?gh_jid=8611118002
 - **spacex** | Application Software Engineer  | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8611191002?gh_jid=8611191002
+- **spacex** | Application Software Engineer  | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8696154002?gh_jid=8696154002
 - **spacex** | Application Software Engineer, Employee Experience  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8873383002?gh_jid=8873383002
 - **spacex** | Application Software Engineer, Internal Systems | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8785507002?gh_jid=8785507002
 - **spacex** | Application Software Engineer, Launch Software | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8915956002?gh_jid=8915956002
@@ -5259,10 +5300,12 @@
 - **spacex** | Avionics Systems Engineer (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8739392002?gh_jid=8739392002
 - **spacex** | Backend Software Engineer, GNC (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8753321002?gh_jid=8753321002
 - **spacex** | Boilermaker, Mobile Construction  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987259002?gh_jid=8987259002
-- **spacex** | Buyer (Compute Infrastructure) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8971794002?gh_jid=8971794002
 - **spacex** | Buyer (Compute Infrastructure) | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8971795002?gh_jid=8971795002
+- **spacex** | Buyer (Compute Infrastructure) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8971794002?gh_jid=8971794002
 - **spacex** | Buyer (Network Infrastructure) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8971793002?gh_jid=8971793002
 - **spacex** | Buyer (Network Infrastructure) | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8971796002?gh_jid=8971796002
+- **spacex** | CAD Specialist – Power & Infrastructure  | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8994647002?gh_jid=8994647002
+- **spacex** | CAD Specialist – Power & Infrastructure  | Southaven, MS | https://boards.greenhouse.io/spacex/jobs/8994649002?gh_jid=8994649002
 - **spacex** | Civil Engineer, Land Development (Starbase Infrastructure - Louisiana) | Pecan Island, LA | https://boards.greenhouse.io/spacex/jobs/8814619002?gh_jid=8814619002
 - **spacex** | Civil Engineer, Land Development (Starship Infrastructure) | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8673971002?gh_jid=8673971002
 - **spacex** | Civil Engineer, Starbase Infrastructure (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8583754002?gh_jid=8583754002
@@ -5297,8 +5340,8 @@
 - **spacex** | Embedded Software Engineer (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8706480002?gh_jid=8706480002
 - **spacex** | Embedded Software Engineer, Data Center Engineering (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8871006002?gh_jid=8871006002
 - **spacex** | Embedded Software Engineer, Laser Mesh Routing (Starlink) | Bellevue, WA | https://boards.greenhouse.io/spacex/jobs/8852118002?gh_jid=8852118002
-- **spacex** | Embedded Software Engineer, Laser Mesh Routing (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002
 - **spacex** | Embedded Software Engineer, Laser Mesh Routing (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8849599002?gh_jid=8849599002
+- **spacex** | Embedded Software Engineer, Laser Mesh Routing (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002
 - **spacex** | Embedded Software Engineer, OS/Platform  (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8752935002?gh_jid=8752935002
 - **spacex** | Embedded Software Engineer, Platform (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8880385002?gh_jid=8880385002
 - **spacex** | Embedded Software Engineer, Satellite Antenna (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8925605002?gh_jid=8925605002
@@ -5312,19 +5355,19 @@
 - **spacex** | Fluid Systems Engineer, Solar Cell Factory (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8672670002?gh_jid=8672670002
 - **spacex** | Fluid Systems Engineer, Starlink Infrastructure | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8926072002?gh_jid=8926072002
 - **spacex** | Foreman, Mobile Construction | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987177002?gh_jid=8987177002
-- **spacex** | Forward Deployed Engineer | San Francisco, CA | https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002
 - **spacex** | Forward Deployed Engineer | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002
+- **spacex** | Forward Deployed Engineer | San Francisco, CA | https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002
 - **spacex** | Forward Deployed Engineer - Public Sector | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002
-- **spacex** | Forward Deployed Strategist | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8946152002?gh_jid=8946152002
 - **spacex** | Forward Deployed Strategist | San Francisco, CA | https://boards.greenhouse.io/spacex/jobs/8952322002?gh_jid=8952322002
+- **spacex** | Forward Deployed Strategist | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8946152002?gh_jid=8946152002
 - **spacex** | Fulfillment Buyer, Infrastructure (Supercomputer) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8910445002?gh_jid=8910445002
-- **spacex** | Full Stack Analyst, Marketing | Bellevue, WA | https://boards.greenhouse.io/spacex/jobs/8989110002?gh_jid=8989110002
-- **spacex** | Full Stack Analyst, Marketing | San Francisco, CA | https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002
 - **spacex** | Full Stack Analyst, Marketing | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8989102002?gh_jid=8989102002
+- **spacex** | Full Stack Analyst, Marketing | Bellevue, WA | https://boards.greenhouse.io/spacex/jobs/8989110002?gh_jid=8989110002
 - **spacex** | Full Stack Analyst, Marketing | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8989101002?gh_jid=8989101002
-- **spacex** | Full Stack Engineer (Application Software) | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8710146002?gh_jid=8710146002
-- **spacex** | Full Stack Engineer (Application Software) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002
+- **spacex** | Full Stack Analyst, Marketing | San Francisco, CA | https://boards.greenhouse.io/spacex/jobs/8983424002?gh_jid=8983424002
 - **spacex** | Full Stack Engineer (Application Software) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002
+- **spacex** | Full Stack Engineer (Application Software) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8701392002?gh_jid=8701392002
+- **spacex** | Full Stack Engineer (Application Software) | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8710146002?gh_jid=8710146002
 - **spacex** | Full Stack Engineer (Application Software) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8681166002?gh_jid=8681166002
 - **spacex** | Full Stack Engineer, Employee Experience  | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8763492002?gh_jid=8763492002
 - **spacex** | Full Stack Software Engineer | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8784864002?gh_jid=8784864002
@@ -5344,8 +5387,8 @@
 - **spacex** | Full Stack Software Engineer, Flight Software | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8784863002?gh_jid=8784863002
 - **spacex** | Full Stack Software Engineer, Internal Platforms | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8934566002?gh_jid=8934566002
 - **spacex** | Full Stack Software Engineer, Internal Platforms | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8934563002?gh_jid=8934563002
-- **spacex** | Full Stack Software Engineer, Internal Systems | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8741940002?gh_jid=8741940002
 - **spacex** | Full Stack Software Engineer, Internal Systems | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8686286002?gh_jid=8686286002
+- **spacex** | Full Stack Software Engineer, Internal Systems | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8741940002?gh_jid=8741940002
 - **spacex** | Full Stack Software Engineer, Launch Software | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8849598002?gh_jid=8849598002
 - **spacex** | Full Stack Software Engineer, Launch Software  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8893016002?gh_jid=8893016002
 - **spacex** | Full Stack Software Engineer, Manufacturing Systems  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8848609002?gh_jid=8848609002
@@ -5363,12 +5406,12 @@
 - **spacex** | Infrastructure Engineer | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8604308002?gh_jid=8604308002
 - **spacex** | Infrastructure Engineer (Enterprise Products) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8927289002?gh_jid=8927289002
 - **spacex** | Infrastructure Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8966181002?gh_jid=8966181002
-- **spacex** | Infrastructure Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002
 - **spacex** | Infrastructure Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002
-- **spacex** | Infrastructure Security Engineer, Bare Metal & Platform | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8956991002?gh_jid=8956991002
-- **spacex** | Infrastructure Security Engineer, Bare Metal & Platform | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8946185002?gh_jid=8946185002
-- **spacex** | Infrastructure Security Engineer, Bare Metal & Platform | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8956989002?gh_jid=8956989002
+- **spacex** | Infrastructure Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8966177002?gh_jid=8966177002
 - **spacex** | Infrastructure Security Engineer, Bare Metal & Platform | Seattle, WA | https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002
+- **spacex** | Infrastructure Security Engineer, Bare Metal & Platform | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8956989002?gh_jid=8956989002
+- **spacex** | Infrastructure Security Engineer, Bare Metal & Platform | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8946185002?gh_jid=8946185002
+- **spacex** | Infrastructure Security Engineer, Bare Metal & Platform | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8956991002?gh_jid=8956991002
 - **spacex** | Instrumentation & Controls Technician, Mobile Construction  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987236002?gh_jid=8987236002
 - **spacex** | Integration & Test Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8727656002?gh_jid=8727656002
 - **spacex** | International Infrastructure Operations Specialist (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8766913002?gh_jid=8766913002
@@ -5376,8 +5419,8 @@
 - **spacex** | IT Infrastructure Engineer, Virtualization & Storage  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8875925002?gh_jid=8875925002
 - **spacex** | IT Linux Systems Engineer | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8930419002?gh_jid=8930419002
 - **spacex** | IT Network Infrastructure Engineer, Launch | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8933928002?gh_jid=8933928002
-- **spacex** | IT Network Infrastructure Engineer, Outside Plant | College Station, TX | https://boards.greenhouse.io/spacex/jobs/8932628002?gh_jid=8932628002
 - **spacex** | IT Network Infrastructure Engineer, Outside Plant | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8869044002?gh_jid=8869044002
+- **spacex** | IT Network Infrastructure Engineer, Outside Plant | College Station, TX | https://boards.greenhouse.io/spacex/jobs/8932628002?gh_jid=8932628002
 - **spacex** | IT Network Infrastructure Specialist | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8751830002?gh_jid=8751830002
 - **spacex** | IT Network Infrastructure Specialist | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8948810002?gh_jid=8948810002
 - **spacex** | IT Network Infrastructure Technician | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8827863002?gh_jid=8827863002
@@ -5392,9 +5435,9 @@
 - **spacex** | Kubernetes Platform Infrastructure Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8573281002?gh_jid=8573281002
 - **spacex** | Manufacturing Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8697063002?gh_jid=8697063002
 - **spacex** | Marketing Systems Engineer | San Francisco, CA | https://boards.greenhouse.io/spacex/jobs/8983531002?gh_jid=8983531002
+- **spacex** | Marketing Systems Engineer | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8989085002?gh_jid=8989085002
 - **spacex** | Marketing Systems Engineer | Bellevue, WA | https://boards.greenhouse.io/spacex/jobs/8989089002?gh_jid=8989089002
 - **spacex** | Marketing Systems Engineer | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8989086002?gh_jid=8989086002
-- **spacex** | Marketing Systems Engineer | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8989085002?gh_jid=8989085002
 - **spacex** | Materials Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8645074002?gh_jid=8645074002
 - **spacex** | Mechanical Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8642529002?gh_jid=8642529002
 - **spacex** | Mechanical Engineer, Data Center Infrastructure  | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8962642002?gh_jid=8962642002
@@ -5402,19 +5445,19 @@
 - **spacex** | Mechanical Engineer, Structures (Starship Infrastructure) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8617175002?gh_jid=8617175002
 - **spacex** | Millwright (Gas/Steam Turbines), Mobile Construction  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987253002?gh_jid=8987253002
 - **spacex** | Mission Integration Engineer, AI (Starshield) - Top Secret Clearance | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8569184002?gh_jid=8569184002
-- **spacex** | Mobile Android Engineer | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002
 - **spacex** | Mobile Android Engineer | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002
+- **spacex** | Mobile Android Engineer | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002
 - **spacex** | Mobile iOS Engineer | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002
 - **spacex** | Mobile iOS Engineer | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002
 - **spacex** | Model Engineer, RL Inference | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946296002?gh_jid=8946296002
-- **spacex** | Network Engineer, AI Infrastructure (Starshield) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8808182002?gh_jid=8808182002
-- **spacex** | Network Engineer, AI Infrastructure (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8808150002?gh_jid=8808150002
 - **spacex** | Network Engineer, AI Infrastructure (Starshield) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8808184002?gh_jid=8808184002
+- **spacex** | Network Engineer, AI Infrastructure (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8808150002?gh_jid=8808150002
+- **spacex** | Network Engineer, AI Infrastructure (Starshield) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8808182002?gh_jid=8808182002
 - **spacex** | Network Operations Engineer (Starlink Mobile) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8975263002?gh_jid=8975263002
 - **spacex** | Network Operations Technician (Starlink Mobile) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8987656002?gh_jid=8987656002
 - **spacex** | Network Security Engineer | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8959589002?gh_jid=8959589002
-- **spacex** | Network Security Engineer | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8959563002?gh_jid=8959563002
 - **spacex** | Network Security Engineer | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8893736002?gh_jid=8893736002
+- **spacex** | Network Security Engineer | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8959563002?gh_jid=8959563002
 - **spacex** | Network Software Integration Engineer (Starlink)    | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8962680002?gh_jid=8962680002
 - **spacex** | New Graduate Engineer, Aerospace Software (Starfall) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8939697002?gh_jid=8939697002
 - **spacex** | New Graduate Engineer, Infrastructure  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8893406002?gh_jid=8893406002
@@ -5425,10 +5468,10 @@
 - **spacex** | New Graduate Engineer, Software (Starfall) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002
 - **spacex** | New Graduate Engineer, Software (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002
 - **spacex** | New Graduate Engineer, Software (Starship) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8743362002?gh_jid=8743362002
-- **spacex** | New Graduate Engineer, Software - '26/'27 (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002
 - **spacex** | New Graduate Engineer, Software - '26/'27 (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002
-- **spacex** | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002
+- **spacex** | New Graduate Engineer, Software - '26/'27 (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002
 - **spacex** | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8724316002?gh_jid=8724316002
+- **spacex** | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8696143002?gh_jid=8696143002
 - **spacex** | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8696156002?gh_jid=8696156002
 - **spacex** | New Graduate Engineer, Software Security - '26/'27 (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8696158002?gh_jid=8696158002
 - **spacex** | New Graduate Software Engineer (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002
@@ -5441,23 +5484,24 @@
 - **spacex** | OT Systems Engineer  | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8940768002?gh_jid=8940768002
 - **spacex** | OT Systems Engineer, Mission Systems | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8679947002?gh_jid=8679947002
 - **spacex** | Pipe Welder, Mobile Construction | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987149002?gh_jid=8987149002
-- **spacex** | Pipefitter, Mobile Construction | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8977348002?gh_jid=8977348002
 - **spacex** | Pipefitter, Mobile Construction | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8981705002?gh_jid=8981705002
+- **spacex** | Pipefitter, Mobile Construction | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8977348002?gh_jid=8977348002
 - **spacex** | Platform Engineer, Flight Software (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8692268002?gh_jid=8692268002
 - **spacex** | Plumber - Level 4/5 (Mobile Construction) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8993192002?gh_jid=8993192002
 - **spacex** | Plumber, Mobile Construction | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8993188002?gh_jid=8993188002
 - **spacex** | Power Electronics Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8931110002?gh_jid=8931110002
-- **spacex** | Power Systems Engineer | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8942436002?gh_jid=8942436002
+- **spacex** | Power Electronics Research Engineer, Satellites (Starlink)  | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8994230002?gh_jid=8994230002
 - **spacex** | Power Systems Engineer | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8731134002?gh_jid=8731134002
-- **spacex** | Power Systems Engineer (Starship Avionics)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8627410002?gh_jid=8627410002
+- **spacex** | Power Systems Engineer | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8942436002?gh_jid=8942436002
 - **spacex** | Power Systems Engineer (Starship Avionics)  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8627222002?gh_jid=8627222002
+- **spacex** | Power Systems Engineer (Starship Avionics)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8627410002?gh_jid=8627410002
 - **spacex** | Power Systems Engineer, Data Center Infrastructure | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8962583002?gh_jid=8962583002
 - **spacex** | Power Systems Engineer, Launch Pad (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8916039002?gh_jid=8916039002
 - **spacex** | Process Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8954083002?gh_jid=8954083002
 - **spacex** | Procurement Specialist, Infrastructure (Supercomputer) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8986212002?gh_jid=8986212002
 - **spacex** | Product Security Engineer (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8719864002?gh_jid=8719864002
-- **spacex** | Product Security Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8719859002?gh_jid=8719859002
 - **spacex** | Product Security Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8719856002?gh_jid=8719856002
+- **spacex** | Product Security Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8719859002?gh_jid=8719859002
 - **spacex** | Product Security Engineer (Starshield) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8738708002?gh_jid=8738708002
 - **spacex** | Product Security Engineer (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8738670002?gh_jid=8738670002
 - **spacex** | Project Controls Engineer, Starship Infrastructure | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8838385002?gh_jid=8838385002
@@ -5482,37 +5526,37 @@
 - **spacex** | Security Engineer (Detection Engineering) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8650242002?gh_jid=8650242002
 - **spacex** | Security Engineer (Identity and Access Management) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8994281002?gh_jid=8994281002
 - **spacex** | Security Engineer (Infrastructure) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8893745002?gh_jid=8893745002
-- **spacex** | Security Engineer (OT) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8893744002?gh_jid=8893744002
 - **spacex** | Security Engineer (OT) | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8854691002?gh_jid=8854691002
+- **spacex** | Security Engineer (OT) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8893744002?gh_jid=8893744002
 - **spacex** | Security Engineer (Platform Security) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8972642002?gh_jid=8972642002
 - **spacex** | Security Engineer (Vulnerability Management) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8843974002?gh_jid=8843974002
-- **spacex** | Security Engineer, GRC Federal Frameworks | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8946197002?gh_jid=8946197002
-- **spacex** | Security Engineer, GRC Federal Frameworks | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002
 - **spacex** | Security Engineer, GRC Federal Frameworks | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8957063002?gh_jid=8957063002
 - **spacex** | Security Engineer, GRC Federal Frameworks | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8957061002?gh_jid=8957061002
-- **spacex** | Security Engineer, GRC Fintech & Financial Services | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946179002?gh_jid=8946179002
+- **spacex** | Security Engineer, GRC Federal Frameworks | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8946197002?gh_jid=8946197002
+- **spacex** | Security Engineer, GRC Federal Frameworks | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8957056002?gh_jid=8957056002
 - **spacex** | Security Engineer, GRC Fintech & Financial Services | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8955951002?gh_jid=8955951002
+- **spacex** | Security Engineer, GRC Fintech & Financial Services | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946179002?gh_jid=8946179002
 - **spacex** | Security Engineer, GRC Fintech & Financial Services | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8955949002?gh_jid=8955949002
-- **spacex** | Security Engineer, GRC Frameworks & AI Governance | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8955942002?gh_jid=8955942002
-- **spacex** | Security Engineer, GRC Frameworks & AI Governance | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946181002?gh_jid=8946181002
 - **spacex** | Security Engineer, GRC Frameworks & AI Governance | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8955941002?gh_jid=8955941002
-- **spacex** | Security Engineer, GRC Sales | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946026002?gh_jid=8946026002
+- **spacex** | Security Engineer, GRC Frameworks & AI Governance | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946181002?gh_jid=8946181002
+- **spacex** | Security Engineer, GRC Frameworks & AI Governance | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8955942002?gh_jid=8955942002
 - **spacex** | Security Engineer, GRC Sales | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8955943002?gh_jid=8955943002
+- **spacex** | Security Engineer, GRC Sales | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946026002?gh_jid=8946026002
 - **spacex** | Security Engineer, GRC Sales | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8955945002?gh_jid=8955945002
-- **spacex** | Security Engineer, Kubernetes | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002
-- **spacex** | Security Engineer, Kubernetes | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8957280002?gh_jid=8957280002
 - **spacex** | Security Engineer, Kubernetes | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8946200002?gh_jid=8946200002
+- **spacex** | Security Engineer, Kubernetes | New York City, NY | https://boards.greenhouse.io/spacex/jobs/8957280002?gh_jid=8957280002
+- **spacex** | Security Engineer, Kubernetes | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8957282002?gh_jid=8957282002
 - **spacex** | Security Engineer, Kubernetes | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002
-- **spacex** | Security Software Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8719860002?gh_jid=8719860002
 - **spacex** | Security Software Engineer (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8719865002?gh_jid=8719865002
 - **spacex** | Security Software Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8719854002?gh_jid=8719854002
-- **spacex** | Security Software Engineer (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8795658002?gh_jid=8795658002
+- **spacex** | Security Software Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8719860002?gh_jid=8719860002
 - **spacex** | Security Software Engineer (Starshield) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8795665002?gh_jid=8795665002
+- **spacex** | Security Software Engineer (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8795658002?gh_jid=8795658002
 - **spacex** | Security Software Engineer - Top Secret Clearance | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8564158002?gh_jid=8564158002
 - **spacex** | Server Hardware Systems Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8934140002?gh_jid=8934140002
-- **spacex** | Server Hardware Systems Engineer (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8934135002?gh_jid=8934135002
 - **spacex** | Server Hardware Systems Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8934139002?gh_jid=8934139002
 - **spacex** | Server Hardware Systems Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8934113002?gh_jid=8934113002
+- **spacex** | Server Hardware Systems Engineer (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8934135002?gh_jid=8934135002
 - **spacex** | Simulation Software Engineer (Vehicle Engineering)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8829312002?gh_jid=8829312002
 - **spacex** | Site Reliability Engineer | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8930443002?gh_jid=8930443002
 - **spacex** | Site Reliability Engineer (Application Software) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8929638002?gh_jid=8929638002
@@ -5520,30 +5564,30 @@
 - **spacex** | Site Reliability Engineer (Infrastructure, Virtualization, & Compute) | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8931114002?gh_jid=8931114002
 - **spacex** | Site Reliability Engineer (Raptor)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8633999002?gh_jid=8633999002
 - **spacex** | Site Reliability Engineer (Silicon Engineering)    | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002
-- **spacex** | Site Reliability Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002
 - **spacex** | Site Reliability Engineer (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8886620002?gh_jid=8886620002
+- **spacex** | Site Reliability Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8932369002?gh_jid=8932369002
 - **spacex** | Site Reliability Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002
 - **spacex** | Site Reliability Engineer (Top Secret Clearance) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8601223002?gh_jid=8601223002
 - **spacex** | Site Reliability Engineer, AI Infrastructure (Starshield) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8807795002?gh_jid=8807795002
-- **spacex** | Site Reliability Engineer, AI Infrastructure (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8807493002?gh_jid=8807493002
 - **spacex** | Site Reliability Engineer, AI Infrastructure (Starshield) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8829681002?gh_jid=8829681002
+- **spacex** | Site Reliability Engineer, AI Infrastructure (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8807493002?gh_jid=8807493002
 - **spacex** | Site Reliability Engineer, AI Infrastructure (Starshield) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8807783002?gh_jid=8807783002
 - **spacex** | Site Reliability Engineer, Data Center Infrastructure  | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8880672002?gh_jid=8880672002
 - **spacex** | Site Reliability Engineer, GNC (Falcon) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8944232002?gh_jid=8944232002
 - **spacex** | Site Reliability Engineer, Kubernetes  | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8930994002?gh_jid=8930994002
 - **spacex** | Site Reliability Engineer, Kubernetes  | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8969912002?gh_jid=8969912002
-- **spacex** | Site Reliability Engineer, Kubernetes Platform (Starshield) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8597472002?gh_jid=8597472002
 - **spacex** | Site Reliability Engineer, Kubernetes Platform (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8597455002?gh_jid=8597455002
+- **spacex** | Site Reliability Engineer, Kubernetes Platform (Starshield) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8597472002?gh_jid=8597472002
 - **spacex** | Site Reliability Engineer, Kubernetes Platform (Top Secret Clearance) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8843951002?gh_jid=8843951002
 - **spacex** | Site Reliability Engineer, Observability (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002
-- **spacex** | Site Reliability Engineer, Observability (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002
 - **spacex** | Site Reliability Engineer, Observability (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002
+- **spacex** | Site Reliability Engineer, Observability (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002
 - **spacex** | Site Reliability Engineer, Observability (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002
 - **spacex** | Site Reliability Engineer, Platform Infrastructure  | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8776746002?gh_jid=8776746002
 - **spacex** | Software Development Test Engineer (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8675233002?gh_jid=8675233002
+- **spacex** | Software Engineer | McGregor, TX | https://boards.greenhouse.io/spacex/jobs/8563110002?gh_jid=8563110002
 - **spacex** | Software Engineer | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8726545002?gh_jid=8726545002
 - **spacex** | Software Engineer | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8763487002?gh_jid=8763487002
-- **spacex** | Software Engineer | McGregor, TX | https://boards.greenhouse.io/spacex/jobs/8563110002?gh_jid=8563110002
 - **spacex** | Software Engineer (AI Data Engineering) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8880868002?gh_jid=8880868002
 - **spacex** | Software Engineer (Application Software) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8731256002?gh_jid=8731256002
 - **spacex** | Software Engineer (Components) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8842775002?gh_jid=8842775002
@@ -5565,34 +5609,34 @@
 - **spacex** | Software Engineer (Starshield SI) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002
 - **spacex** | Software Engineer (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8605075002?gh_jid=8605075002
 - **spacex** | Software Engineer (Starshield) - Top Secret Clearance | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8621649002?gh_jid=8621649002
+- **spacex** | Software Engineer (Starship) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002
 - **spacex** | Software Engineer (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002
 - **spacex** | Software Engineer (Starship) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8937029002?gh_jid=8937029002
-- **spacex** | Software Engineer (Starship) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002
 - **spacex** | Software Engineer (Thermal & Fluid Analysis) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002
 - **spacex** | Software Engineer - Simulation & Flight Systems | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8735368002?gh_jid=8735368002
 - **spacex** | Software Engineer, Ads Product  | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002
 - **spacex** | Software Engineer, Ads Serving | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002
+- **spacex** | Software Engineer, AI Infrastructure (Starshield) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002
+- **spacex** | Software Engineer, AI Infrastructure (Starshield) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002
 - **spacex** | Software Engineer, AI Infrastructure (Starshield) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8861903002?gh_jid=8861903002
 - **spacex** | Software Engineer, AI Infrastructure (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8861900002?gh_jid=8861900002
-- **spacex** | Software Engineer, AI Infrastructure (Starshield) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8861901002?gh_jid=8861901002
-- **spacex** | Software Engineer, AI Infrastructure (Starshield) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8861902002?gh_jid=8861902002
 - **spacex** | Software Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8676015002?gh_jid=8676015002
 - **spacex** | Software Engineer, Alerts (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8948735002?gh_jid=8948735002
 - **spacex** | Software Engineer, Application Software | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8763491002?gh_jid=8763491002
 - **spacex** | Software Engineer, Backend (C/C++) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8672397002?gh_jid=8672397002
 - **spacex** | Software Engineer, Backend (Python/C++) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8845089002?gh_jid=8845089002
-- **spacex** | Software Engineer, Beam Planning (Starlink)    | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002
 - **spacex** | Software Engineer, Beam Planning (Starlink)    | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002
+- **spacex** | Software Engineer, Beam Planning (Starlink)    | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002
 - **spacex** | Software Engineer, C++ (Dragon) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8601802002?gh_jid=8601802002
 - **spacex** | Software Engineer, C++ (Raptor)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8598038002?gh_jid=8598038002
 - **spacex** | Software Engineer, C++ (Simulations)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8829309002?gh_jid=8829309002
-- **spacex** | Software Engineer, C++ (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002
 - **spacex** | Software Engineer, C++ (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8938572002?gh_jid=8938572002
+- **spacex** | Software Engineer, C++ (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002
 - **spacex** | Software Engineer, C++ - Top Secret Clearance  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002
 - **spacex** | Software Engineer, C++ Simulations (Starlink)  | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8682197002?gh_jid=8682197002
-- **spacex** | Software Engineer, CDN (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002
-- **spacex** | Software Engineer, CDN (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8632172002?gh_jid=8632172002
 - **spacex** | Software Engineer, CDN (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8756159002?gh_jid=8756159002
+- **spacex** | Software Engineer, CDN (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8632172002?gh_jid=8632172002
+- **spacex** | Software Engineer, CDN (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002
 - **spacex** | Software Engineer, Collision Avoidance (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8749208002?gh_jid=8749208002
 - **spacex** | Software Engineer, Components (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8625617002?gh_jid=8625617002
 - **spacex** | Software Engineer, Components Test (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8625615002?gh_jid=8625615002
@@ -5600,18 +5644,18 @@
 - **spacex** | Software Engineer, Data (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8631217002?gh_jid=8631217002
 - **spacex** | Software Engineer, Data - Top Secret Clearance (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8640537002?gh_jid=8640537002
 - **spacex** | Software Engineer, Data Engineering (X) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946069002?gh_jid=8946069002
-- **spacex** | Software Engineer, Design Software (Starship) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8949395002?gh_jid=8949395002
 - **spacex** | Software Engineer, Design Software (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8950626002?gh_jid=8950626002
+- **spacex** | Software Engineer, Design Software (Starship) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8949395002?gh_jid=8949395002
 - **spacex** | Software Engineer, Development Test (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8943795002?gh_jid=8943795002
 - **spacex** | Software Engineer, DevOps (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8573204002?gh_jid=8573204002
 - **spacex** | Software Engineer, Embedded Software (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8752598002?gh_jid=8752598002
 - **spacex** | Software Engineer, Evaluation Infrastructure | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002
 - **spacex** | Software Engineer, Flight Software (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8752581002?gh_jid=8752581002
-- **spacex** | Software Engineer, Flight Software (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002
 - **spacex** | Software Engineer, Flight Software (Starship) | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8933873002?gh_jid=8933873002
-- **spacex** | Software Engineer, Flight Software (Starship) | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002
-- **spacex** | Software Engineer, Flight Software (Starship) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002
 - **spacex** | Software Engineer, Flight Software (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8562284002?gh_jid=8562284002
+- **spacex** | Software Engineer, Flight Software (Starship) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002
+- **spacex** | Software Engineer, Flight Software (Starship) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002
+- **spacex** | Software Engineer, Flight Software (Starship) | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002
 - **spacex** | Software Engineer, Flight Software C++ (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8593183002?gh_jid=8593183002
 - **spacex** | Software Engineer, Full Stack (Data & Video Analysis) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8927919002?gh_jid=8927919002
 - **spacex** | Software Engineer, Ground Network (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8958880002?gh_jid=8958880002
@@ -5628,18 +5672,18 @@
 - **spacex** | Software Engineer, Internal Applications | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8812137002?gh_jid=8812137002
 - **spacex** | Software Engineer, Kernels/CUDA (C++) | Seattle, WA | https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002
 - **spacex** | Software Engineer, Kernels/CUDA (C++) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002
-- **spacex** | Software Engineer, Linux Kernel | Seattle, WA | https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002
 - **spacex** | Software Engineer, Linux Kernel | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002
+- **spacex** | Software Engineer, Linux Kernel | Seattle, WA | https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002
+- **spacex** | Software Engineer, Linux Kernel (Starlink) | Bellevue, WA | https://boards.greenhouse.io/spacex/jobs/8852121002?gh_jid=8852121002
 - **spacex** | Software Engineer, Linux Kernel (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002
 - **spacex** | Software Engineer, Linux Kernel (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8852114002?gh_jid=8852114002
-- **spacex** | Software Engineer, Linux Kernel (Starlink) | Bellevue, WA | https://boards.greenhouse.io/spacex/jobs/8852121002?gh_jid=8852121002
-- **spacex** | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002
 - **spacex** | Software Engineer, Low Latency Computing (Starlink)    | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002
+- **spacex** | Software Engineer, Low Latency Computing (Starlink)    | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002
 - **spacex** | Software Engineer, Manufacturing | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8928919002?gh_jid=8928919002
 - **spacex** | Software Engineer, Manufacturing Infrastructure | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8848613002?gh_jid=8848613002
-- **spacex** | Software Engineer, Network (C++) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8967464002?gh_jid=8967464002
 - **spacex** | Software Engineer, Network (C++) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002
 - **spacex** | Software Engineer, Network (C++) | Seattle, WA | https://boards.greenhouse.io/spacex/jobs/8955825002?gh_jid=8955825002
+- **spacex** | Software Engineer, Network (C++) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8967464002?gh_jid=8967464002
 - **spacex** | Software Engineer, Network Observability (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8577262002?gh_jid=8577262002
 - **spacex** | Software Engineer, Network Software & Services | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8966452002?gh_jid=8966452002
 - **spacex** | Software Engineer, Observability (Supercompute)  | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8962672002?gh_jid=8962672002
@@ -5652,33 +5696,33 @@
 - **spacex** | Software Engineer, Satellite Systems (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8621508002?gh_jid=8621508002
 - **spacex** | Software Engineer, Simulation | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8966378002?gh_jid=8966378002
 - **spacex** | Software Engineer, Simulations (Vehicle Engineering)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8829307002?gh_jid=8829307002
-- **spacex** | Software Engineer, Starlink Network | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002
 - **spacex** | Software Engineer, Starlink Network | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002
+- **spacex** | Software Engineer, Starlink Network | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002
 - **spacex** | Software Engineer, Super Intelligence | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002
 - **spacex** | Software Engineer, Supercomputer Network (Starlink) | Bellevue, WA | https://boards.greenhouse.io/spacex/jobs/8852123002?gh_jid=8852123002
 - **spacex** | Software Engineer, Supercomputer Network (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002
-- **spacex** | Software Engineer, Telemetry (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8631930002?gh_jid=8631930002
 - **spacex** | Software Engineer, Telemetry (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8656526002?gh_jid=8656526002
-- **spacex** | Software Engineer, Telemetry - Top Secret Clearance (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8656274002?gh_jid=8656274002
+- **spacex** | Software Engineer, Telemetry (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8631930002?gh_jid=8631930002
 - **spacex** | Software Engineer, Telemetry - Top Secret Clearance (Starlink) | Washington, DC | https://boards.greenhouse.io/spacex/jobs/8918317002?gh_jid=8918317002
+- **spacex** | Software Engineer, Telemetry - Top Secret Clearance (Starlink) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8656274002?gh_jid=8656274002
 - **spacex** | Software Engineer, Test Infrastructure (Application Software) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8585072002?gh_jid=8585072002
 - **spacex** | Software Engineer, Test Infrastructure (C/C++) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8637049002?gh_jid=8637049002
 - **spacex** | Software Engineer, Tracking (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8749199002?gh_jid=8749199002
-- **spacex** | Software Engineer, Training/Inference (C++) | Seattle, WA | https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002
 - **spacex** | Software Engineer, Training/Inference (C++) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002
+- **spacex** | Software Engineer, Training/Inference (C++) | Seattle, WA | https://boards.greenhouse.io/spacex/jobs/8955832002?gh_jid=8955832002
 - **spacex** | Software Engineer, Vehicle Operations (Starshield) | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8609228002?gh_jid=8609228002
 - **spacex** | Software Engineer, Wireless Validation (Starlink Mobile)  | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8943817002?gh_jid=8943817002
 - **spacex** | Software Engineer, X Core Product | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002
-- **spacex** | Software Infrastructure Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002
 - **spacex** | Software Infrastructure Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002
+- **spacex** | Software Infrastructure Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8573279002?gh_jid=8573279002
 - **spacex** | Software Infrastructure Engineer, Flight Software (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8692270002?gh_jid=8692270002
 - **spacex** | Software Security Engineer, Access Control and Secrets (Starlink)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8989833002?gh_jid=8989833002
 - **spacex** | Software Security Engineer, Access Control and Secrets (Starlink)  | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8989836002?gh_jid=8989836002
 - **spacex** | Software Security Engineer, Identity and Access (Starlink)  | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8969430002?gh_jid=8969430002
 - **spacex** | Software Security Engineer, Infrastructure (Starlink)  | Hawthorne, CA | https://boards.greenhouse.io/spacex/jobs/8969453002?gh_jid=8969453002
 - **spacex** | Software Security Engineer, Infrastructure (Starlink)  | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8969471002?gh_jid=8969471002
-- **spacex** | Sourcing Specialist (Compute Infrastructure) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8949110002?gh_jid=8949110002
 - **spacex** | Sourcing Specialist (Compute Infrastructure) | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8952158002?gh_jid=8952158002
+- **spacex** | Sourcing Specialist (Compute Infrastructure) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8949110002?gh_jid=8949110002
 - **spacex** | Sourcing Specialist (Network Infrastructure) | Austin, TX | https://boards.greenhouse.io/spacex/jobs/8952164002?gh_jid=8952164002
 - **spacex** | Sourcing Specialist (Network Infrastructure) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8949135002?gh_jid=8949135002
 - **spacex** | Sourcing Specialist, Infrastructure (Supercomputer) | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8910434002?gh_jid=8910434002
@@ -5693,19 +5737,19 @@
 - **spacex** | Supervisor, IT Network Infrastructure - 1st Shift | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8818961002?gh_jid=8818961002
 - **spacex** | Supervisor, IT Network Infrastructure - 2nd Shift | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8818980002?gh_jid=8818980002
 - **spacex** | Supervisor, Mobile Construction  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987242002?gh_jid=8987242002
-- **spacex** | Technician, Mobile Construction  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002
 - **spacex** | Technician, Mobile Construction  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987247002?gh_jid=8987247002
+- **spacex** | Technician, Mobile Construction  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002
 - **spacex** | Thermal Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8728358002?gh_jid=8728358002
 - **spacex** | Tooling Engineer, AI Satellites (Starmind) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8727903002?gh_jid=8727903002
 - **spacex** | Trader, Natural Gas (Supply Chain)  | Cape Canaveral, FL | https://boards.greenhouse.io/spacex/jobs/8730731002?gh_jid=8730731002
 - **spacex** | Trader, Natural Gas (Supply Chain)  | Starbase, TX | https://boards.greenhouse.io/spacex/jobs/8731013002?gh_jid=8731013002
 - **spacex** | Voice Systems Engineer | Memphis, TN | https://boards.greenhouse.io/spacex/jobs/8919948002?gh_jid=8919948002
-- **spacex** | Wi-Fi Software Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8715832002?gh_jid=8715832002
 - **spacex** | Wi-Fi Software Engineer (Starlink) | Bastrop, TX | https://boards.greenhouse.io/spacex/jobs/8715500002?gh_jid=8715500002
-- **spacex** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002
+- **spacex** | Wi-Fi Software Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8715832002?gh_jid=8715832002
 - **spacex** | Wireless Firmware Engineer (Starlink Mobile) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8965830002?gh_jid=8965830002
-- **spacex** | Wireless Software Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002
+- **spacex** | Wireless Firmware Engineer (Starlink Mobile) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002
 - **spacex** | Wireless Software Engineer (Starlink) | Redmond, WA | https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002
+- **spacex** | Wireless Software Engineer (Starlink) | Palo Alto, CA | https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002
 - **sparksoftcorporation** | BI Developer | Remote/Hybrid if local to Maryland | https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5328427007
 - **sparksoftcorporation** | Data Scientist  | Remote/Hybrid if local to Maryland | https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5282016007
 - **sparksoftcorporation** | Forward Deployed Engineer, Applied AI | Remote/Hybrid if local to Maryland | https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5326415007
@@ -5714,7 +5758,6 @@
 - **spruceid [ashby]** | Full-Stack Software Engineer (New Grad) – Remote | United States | https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e
 - **spruceid [ashby]** | Full-Stack Software Engineer – Remote | United States | https://jobs.ashbyhq.com/spruceid/491c3062-8aae-425f-bcc7-9451ff180997
 - **spruceid [ashby]** | Staff Forward Deployed Software Engineer | United States | https://jobs.ashbyhq.com/spruceid/da8bfeb0-8d43-4fa0-808b-28025ce70feb
-- **spscommerce [workday]** | Platform Engineer - Global Deployment Platform | PL Warsaw Workspace | https://spscommerce.wd108.myworkdayjobs.com/SPS/job/PL-Warsaw-Workspace/Platform-Engineer---Global-Deployment-Platform_R-001548
 - **spscommerce [workday]** | Software Engineer | 2 Locations | https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-AR-Rogers-Office/Software-Engineer_R-001541
 - **squarepointcapital** | Assistant Controller - Management Company | London, Montreal, Jersey, Warsaw | https://www.squarepoint-capital.com/open-opportunities?id=8127909&gh_jid=8127909
 - **squarepointcapital** | Assistant Controller — CLO Products | London, New York | https://www.squarepoint-capital.com/open-opportunities?id=8119061&gh_jid=8119061
@@ -5827,10 +5870,10 @@
 - **stripe** | Account Executive, Startup Platforms (Grower) | Chicago, IL | https://stripe.com/jobs/search?gh_jid=8237540
 - **stripe** | Account Executive, Startups Platforms Scaled Grower (French fluency) | Dublin | https://stripe.com/jobs/search?gh_jid=8119498
 - **stripe** | Account Executive, Strategic Accounts, Platforms | Sydney Or Melbourne | https://stripe.com/jobs/search?gh_jid=8429423
-- **stripe** | Account Executive, Velocity Platforms (Hunter) | New York, NY | https://stripe.com/jobs/search?gh_jid=8304836
 - **stripe** | Account Executive, Velocity Platforms (Hunter) | Chicago, IL; New York, NY; San Francisco, CA | https://stripe.com/jobs/search?gh_jid=8267839
-- **stripe** | Account Executive, Velocity Platforms (Hunter) | San Francisco, CA | https://stripe.com/jobs/search?gh_jid=8304841
 - **stripe** | Account Executive, Velocity Platforms (Hunter) | Chicago, IL | https://stripe.com/jobs/search?gh_jid=8267841
+- **stripe** | Account Executive, Velocity Platforms (Hunter) | New York, NY | https://stripe.com/jobs/search?gh_jid=8304836
+- **stripe** | Account Executive, Velocity Platforms (Hunter) | San Francisco, CA | https://stripe.com/jobs/search?gh_jid=8304841
 - **stripe** | AI Engineer | Chicago | https://stripe.com/jobs/search?gh_jid=8144196
 - **stripe** | Android BSP Engineer | Taipei, Taiwan | https://stripe.com/jobs/search?gh_jid=8239006
 - **stripe** | Android Engineer, Identity  | Seattle, WA; San Francisco, CA; New York City, NY | https://stripe.com/jobs/search?gh_jid=8311069
@@ -5850,8 +5893,8 @@
 - **stripe** | Business Systems Engineer, ProServ Operations | Dublin | https://stripe.com/jobs/search?gh_jid=8468513
 - **stripe** | Channel Sales Executive, SaaS Platforms | Chicago | https://stripe.com/jobs/search?gh_jid=8126984
 - **stripe** | Cloud Security Engineer | Seattle | https://stripe.com/jobs/search?gh_jid=7867389
-- **stripe** | Data Analyst | Canada | https://stripe.com/jobs/search?gh_jid=5416444
 - **stripe** | Data Analyst | US | https://stripe.com/jobs/search?gh_jid=5601881
+- **stripe** | Data Analyst | Canada | https://stripe.com/jobs/search?gh_jid=5416444
 - **stripe** | Data Scientist | Toronto | https://stripe.com/jobs/search?gh_jid=5895430
 - **stripe** | Design Engineer, Design AI | US / Canada | https://stripe.com/jobs/search?gh_jid=8464634
 - **stripe** | Designer, Web Presence & Platform | Canada | https://stripe.com/jobs/search?gh_jid=8397257
@@ -5867,8 +5910,8 @@
 - **stripe** | Full Stack Engineer, Bridge | San Francisco, NYC | https://stripe.com/jobs/search?gh_jid=8142764
 - **stripe** | Full Stack Engineer, Developer & End User Experience Platform | N/A | https://stripe.com/jobs/search?gh_jid=6567104
 - **stripe** | Full Stack Engineer, Enterprise & Ecosystem | N/A | https://stripe.com/jobs/search?gh_jid=8118929
-- **stripe** | Full Stack Engineer, Enterprise Engineering | N/A | https://stripe.com/jobs/search?gh_jid=8214618
 - **stripe** | Full Stack Engineer, Enterprise Engineering | N/A | https://stripe.com/jobs/search?gh_jid=8214616
+- **stripe** | Full Stack Engineer, Enterprise Engineering | N/A | https://stripe.com/jobs/search?gh_jid=8214618
 - **stripe** | Full Stack Engineer, Money Movement | London | https://stripe.com/jobs/search?gh_jid=8226261
 - **stripe** | Full Stack Engineer, Support Experience (Greater China Support) | US | https://stripe.com/jobs/search?gh_jid=8039548
 - **stripe** | Full Stack Engineer, Web Presence and Platform | N/A | https://stripe.com/jobs/search?gh_jid=7436086
@@ -5880,8 +5923,8 @@
 - **stripe** | Implementation Consultant Professional Services (AI Companies) | Toronto | https://stripe.com/jobs/search?gh_jid=8281536
 - **stripe** | Infrastructure Engineer, Privy | New York | https://stripe.com/jobs/search?gh_jid=7462961
 - **stripe** | iOS Engineer, Identity | Seattle, WA; San Francisco, CA; New York City, NY | https://stripe.com/jobs/search?gh_jid=8311082
-- **stripe** | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | https://stripe.com/jobs/search?gh_jid=8333074
 - **stripe** | Master's Machine Learning Engineer, Intern | Toronto | https://stripe.com/jobs/search?gh_jid=8333122
+- **stripe** | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | https://stripe.com/jobs/search?gh_jid=8333074
 - **stripe** | Offensive Security Engineer | US - Remote | https://stripe.com/jobs/search?gh_jid=8233889
 - **stripe** | Partner Solutions Engineer, Ecosystem | US-NYC; US-SF; US-Chicago; US-Atlanta; US-Seattle; US-Remote | https://stripe.com/jobs/search?gh_jid=8227563
 - **stripe** | PhD Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | https://stripe.com/jobs/search?gh_jid=8328662
@@ -5899,19 +5942,19 @@
 - **stripe** | Software Engineer, Differentiated Onboarding | Dublin | https://stripe.com/jobs/search?gh_jid=8419657
 - **stripe** | Software Engineer, Early Career — Immediate Start | Toronto | https://stripe.com/jobs/search?gh_jid=8212517
 - **stripe** | Software Engineer, Financial Business Insights | Bengaluru, India | https://stripe.com/jobs/search?gh_jid=7543868
-- **stripe** | Software Engineer, Intern | London | https://stripe.com/jobs/search?gh_jid=8130867
 - **stripe** | Software Engineer, Intern | Singapore | https://stripe.com/jobs/search?gh_jid=8130883
+- **stripe** | Software Engineer, Intern | London | https://stripe.com/jobs/search?gh_jid=8130867
 - **stripe** | Software Engineer, Intern  | Bucharest | https://stripe.com/jobs/search?gh_jid=8130807
 - **stripe** | Software Engineer, Intern (Summer or Winter) | Dublin | https://stripe.com/jobs/search?gh_jid=8097801
-- **stripe** | Software Engineer, Intern (Summer) | Toronto | https://stripe.com/jobs/search?gh_jid=8130805
 - **stripe** | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | https://stripe.com/jobs/search?gh_jid=8128745
+- **stripe** | Software Engineer, Intern (Summer) | Toronto | https://stripe.com/jobs/search?gh_jid=8130805
 - **stripe** | Software Engineer, Metronome Infrastructure | Toronto, Vancouver, Canada-Remote | https://stripe.com/jobs/search?gh_jid=8231439
 - **stripe** | Software Engineer, Money Movement  | London | https://stripe.com/jobs/search?gh_jid=7208537
-- **stripe** | Software Engineer, New Grad | Bucharest | https://stripe.com/jobs/search?gh_jid=8130922
 - **stripe** | Software Engineer, New Grad | San Francisco, Seattle, New York | https://stripe.com/jobs/search?gh_jid=8128744
-- **stripe** | Software Engineer, New Grad | Toronto | https://stripe.com/jobs/search?gh_jid=8157838
-- **stripe** | Software Engineer, New Grad | Taiwan | https://stripe.com/jobs/search?gh_jid=8202299
 - **stripe** | Software Engineer, New Grad | Dublin | https://stripe.com/jobs/search?gh_jid=8130881
+- **stripe** | Software Engineer, New Grad | Toronto | https://stripe.com/jobs/search?gh_jid=8157838
+- **stripe** | Software Engineer, New Grad | Bucharest | https://stripe.com/jobs/search?gh_jid=8130922
+- **stripe** | Software Engineer, New Grad | Taiwan | https://stripe.com/jobs/search?gh_jid=8202299
 - **stripe** | Software Engineer, New Grad - Frontend | Barcelona | https://stripe.com/jobs/search?gh_jid=8130927
 - **stripe** | Software Engineer, Payin | Bengaluru | https://stripe.com/jobs/search?gh_jid=8185012
 - **stripe** | Software Engineer, Payments | N/A | https://stripe.com/jobs/search?gh_jid=8260982
@@ -5922,8 +5965,8 @@
 - **stripe** | Software Engineer, Storage Integrations | Bucharest | https://stripe.com/jobs/search?gh_jid=8231178
 - **stripe** | Software Engineer, Stripe Data Pipeline | Bangalore | https://stripe.com/jobs/search?gh_jid=8209970
 - **stripe** | Software Engineer, Stripe Tax  | Dublin, Ireland | https://stripe.com/jobs/search?gh_jid=8076626
-- **stripe** | Software Engineer, Vulnerability Management | US - Remote | https://stripe.com/jobs/search?gh_jid=8089353
 - **stripe** | Software Engineer, Vulnerability Management | na | https://stripe.com/jobs/search?gh_jid=8384567
+- **stripe** | Software Engineer, Vulnerability Management | US - Remote | https://stripe.com/jobs/search?gh_jid=8089353
 - **stripe** | Software Quality Assurance Engineer | Taipei,Taiwan | https://stripe.com/jobs/search?gh_jid=8153331
 - **stripe** | Solution Architect, Metronome (AI Native) | Singapore | https://stripe.com/jobs/search?gh_jid=8338845
 - **stripe** | Solutions Architect, Platforms | Dublin | https://stripe.com/jobs/search?gh_jid=8396176
@@ -5935,11 +5978,11 @@
 - **stripe** | Staff Data Scientist, MaaS Risk | N/A | https://stripe.com/jobs/search?gh_jid=8443759
 - **stripe** | Staff Full Stack Software Engineer, Link - Consumer Preference | San Francisco, NYC, Seattle | https://stripe.com/jobs/search?gh_jid=8257354
 - **stripe** | Staff Offensive Security Engineer, Proactive threat | Remote - US | https://stripe.com/jobs/search?gh_jid=8399913
-- **stripe** | Staff Security Engineer, Abuse Control | Barcelona | https://stripe.com/jobs/search?gh_jid=8356917
-- **stripe** | Staff Security Engineer, Abuse Control | Berlin | https://stripe.com/jobs/search?gh_jid=8356916
 - **stripe** | Staff Security Engineer, Abuse Control | Bucharest | https://stripe.com/jobs/search?gh_jid=8356912
 - **stripe** | Staff Security Engineer, Abuse Control | Dublin | https://stripe.com/jobs/search?gh_jid=8174963
 - **stripe** | Staff Security Engineer, Abuse Control | London | https://stripe.com/jobs/search?gh_jid=8211180
+- **stripe** | Staff Security Engineer, Abuse Control | Berlin | https://stripe.com/jobs/search?gh_jid=8356916
+- **stripe** | Staff Security Engineer, Abuse Control | Barcelona | https://stripe.com/jobs/search?gh_jid=8356917
 - **stripe** | Startup Products Strategy & Operations, Insights & Analytics | Remote US | https://stripe.com/jobs/search?gh_jid=8234710
 - **stripe** | Strategic Account Executive, AI Sales | San Francisco, CA | https://stripe.com/jobs/search?gh_jid=8194397
 - **stripe** | Strategic Account Executive, AI Startups - Grower | San Francisco | https://stripe.com/jobs/search?gh_jid=8383698
@@ -5948,9 +5991,9 @@
 - **stripe** | Strategy & Operations, Infrastructure | Remote US | https://stripe.com/jobs/search?gh_jid=8171095
 - **stripe** | Strategy and Analytics Business Partner | Bengaluru | https://stripe.com/jobs/search?gh_jid=7813411
 - **stripe** | Strategy and Analytics Business Partner | Dublin, Ireland | https://stripe.com/jobs/search?gh_jid=8326579
+- **stripe** | Technical Solutions Engineer | Chicago, IL, Seattle, WA | https://stripe.com/jobs/search?gh_jid=7919030
 - **stripe** | Technical Solutions Engineer | Seattle, WA, Remote-US | https://stripe.com/jobs/search?gh_jid=7377101
 - **stripe** | Technical Solutions Engineer | Singapore | https://stripe.com/jobs/search?gh_jid=8368656
-- **stripe** | Technical Solutions Engineer | Chicago, IL, Seattle, WA | https://stripe.com/jobs/search?gh_jid=7919030
 - **stripe** | Technical Solutions Engineer | Remote - US | https://stripe.com/jobs/search?gh_jid=7917880
 - **studentinternships** | Student Internship - AI Assisted Modeling of Energy Storage | Holyoke, Massachusetts, United States | https://job-boards.greenhouse.io/studentinternships/jobs/4456494009
 - **studentinternships** | Student Internship - Market Data Analyst | Holyoke, Massachusetts, United States | https://job-boards.greenhouse.io/studentinternships/jobs/4454673009
@@ -5966,11 +6009,11 @@
 - **superapp** | Software Engineer, Full-Stack (Early Careers) | Bengaluru, India | https://job-boards.greenhouse.io/superapp/jobs/8829824002
 - **swarmaero [ashby]** | Flight Software Engineer | Oxnard | https://jobs.ashbyhq.com/swarmaero/c0e00b2f-aa0e-4e49-84e7-ec3122c47d21
 - **swarmaero [ashby]** | Forward Deployed Engineer II | Remote | https://jobs.ashbyhq.com/swarmaero/60050a43-819f-41fd-a02b-a652d7461dce
+- **swarmaero [ashby]** | Forward Deployed Engineer III | Remote | https://jobs.ashbyhq.com/swarmaero/a6a64e50-7420-4da0-838d-e6c02cc073dc
 - **swarmaero [ashby]** | Forward Deployed Engineer, Oxnard (Active Clearance) | Oxnard | https://jobs.ashbyhq.com/swarmaero/f7f62a1c-b260-4353-9126-da1d64d72548
 - **swarmaero [ashby]** | Software Engineer, Autonomy  | Remote | https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa
 - **swarmaero [ashby]** | Software Engineer, Real-Time Generalist | San Francisco | https://jobs.ashbyhq.com/swarmaero/0ab05da6-7a1b-4632-b08f-0ef663efb33f
 - **swarmaero [ashby]** | Software Engineer, Real-Time Systems (Early Career) | San Francisco | https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e
-- **swarmaero [ashby]** | Staff Forward Deployed Engineer | Remote | https://jobs.ashbyhq.com/swarmaero/a6a64e50-7420-4da0-838d-e6c02cc073dc
 - **swarmaero [ashby]** | Systems Engineer | Oxnard | https://jobs.ashbyhq.com/swarmaero/f950d9ab-8568-48b9-a0b0-b9c3559b73d3
 - **swarmaero [ashby]** | Systems Engineer, Aircraft Software | Oxnard | https://jobs.ashbyhq.com/swarmaero/1bb59ee2-b721-4491-b0d0-da577948ea20
 - **swarmaero [ashby]** | Vice President, Software | Remote | https://jobs.ashbyhq.com/swarmaero/374b154f-e922-4cb4-b508-f543199dd433
@@ -6002,8 +6045,8 @@
 - **tenstorrent** | Field Application Engineer - AI Software & Hardware  | Munich, Germany | https://job-boards.greenhouse.io/tenstorrent/jobs/5240240007
 - **tenstorrent** | Forward Deployed Engineer  | Tokyo, Japan | https://job-boards.greenhouse.io/tenstorrent/jobs/5251871007
 - **tenstorrent** | Infrastructure Automation Engineer, Metal | Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada | https://job-boards.greenhouse.io/tenstorrent/jobs/5105201007
-- **tenstorrent** | Infrastructure Operations Engineer / SRE | Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland | https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007
 - **tenstorrent** | Infrastructure Operations Engineer / SRE | Belgrade, Serbia | https://job-boards.greenhouse.io/tenstorrent/jobs/5291240007
+- **tenstorrent** | Infrastructure Operations Engineer / SRE | Gdańsk, Pomeranian Voivodeship, Poland; Warszawa, Masovian Voivodeship, Poland | https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007
 - **tenstorrent** | Lab Technician, AI Systems  | Toronto, Ontario, Canada | https://job-boards.greenhouse.io/tenstorrent/jobs/5293977007
 - **tenstorrent** | Low-Level Software Engineer, LLK | Toronto, Ontario, Canada | https://job-boards.greenhouse.io/tenstorrent/jobs/5260226007
 - **tenstorrent** | Machine Learning Engineer, AI Models | Cyprus | https://job-boards.greenhouse.io/tenstorrent/jobs/4832276007
@@ -6012,7 +6055,6 @@
 - **tenstorrent** | Server CPU Platform Architect | Austin, Texas, United States; Santa Clara, California, United States | https://job-boards.greenhouse.io/tenstorrent/jobs/5309737007
 - **tenstorrent** | Software Engineer, Acceleration Kernel Development | Santa Clara, California, United States; Toronto, Ontario, Canada | https://job-boards.greenhouse.io/tenstorrent/jobs/4155609007
 - **tenstorrent** | Staff Design Verification Engineer, AI HW | Austin, Texas, United States; Belgrade, Serbia; Toronto, Ontario, Canada; Zürich, Switzerland | https://job-boards.greenhouse.io/tenstorrent/jobs/4118635007
-- **tenstorrent** | Staff Infrastructure Engineer, IT - Contractor | Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States | https://job-boards.greenhouse.io/tenstorrent/jobs/5329018007
 - **tenstorrent** | Systems Engineer, Data Center Debug | Santa Clara, California, United States; Toronto, Ontario, Canada | https://job-boards.greenhouse.io/tenstorrent/jobs/5143663007
 - **tenstorrentuniversity** | AI Software Intern (Canada) | Toronto, Ontario, Canada | https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007
 - **tenstorrentuniversity** | AI Software Intern (USA) | Austin, Texas, United States; Santa Clara, California, United States | https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007
@@ -6066,8 +6108,8 @@
 - **thinkingmachines [ashby]** | Software Engineer, Tinker Infrastructure | San Francisco | https://jobs.ashbyhq.com/ThinkingMachines/541c2fcf-e128-4442-94ee-c8298f226756
 - **thinkingmachines [ashby]** | Software Engineer, Training Infrastructure | San Francisco | https://jobs.ashbyhq.com/ThinkingMachines/5b2ee0dc-0fe5-4c5d-806d-e171187e460e
 - **thinkingmachines [ashby]** | Software Engineer, Web Crawling | San Francisco | https://jobs.ashbyhq.com/ThinkingMachines/a5559c53-7085-45ff-8a0f-5e47b5e822bc
-- **toast** | Android Software Engineer | Dublin, Ireland | https://careers.toasttab.com/jobs?gh_jid=8333416
 - **toast** | Android Software Engineer | Dublin, Ireland | https://careers.toasttab.com/jobs?gh_jid=8038744
+- **toast** | Android Software Engineer | Dublin, Ireland | https://careers.toasttab.com/jobs?gh_jid=8333416
 - **toast** | Backend Software Engineer II, Funds Management | Dublin, Ireland | https://careers.toasttab.com/jobs?gh_jid=8472679
 - **toast** | Full Stack Software Engineer II, Fintech Intelligence & Reporting | Dublin, Ireland | https://careers.toasttab.com/jobs?gh_jid=8476643
 - **toast** | Software Engineer II - International, Payments | Dublin, Ireland | https://careers.toasttab.com/jobs?gh_jid=8429804
@@ -6093,14 +6135,13 @@
 - **toshibaglobalcommercesolutions** | AI-Native Product Engineer | Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5160985007
 - **toshibaglobalcommercesolutions** | Front-End (UI) Platform Engineer-Retail Point of Sale Systems | Bentonville, AR; Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5271004007
 - **toshibaglobalcommercesolutions** | Full-Stack Java Engineer II | Guadalajara Office | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5232521007
-- **toshibaglobalcommercesolutions** | Java Software Engineer | Guadalajara Office | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5231274007
 - **toshibaglobalcommercesolutions** | Platform Performance & Resilience (AI-Enabled) Engineer | Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5249434007
+- **toshibaglobalcommercesolutions** | Software Engineer III | Guadalajara Office | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5277762007
 - **toshibaglobalcommercesolutions** | Software Engineer III | Cincinnati, OH | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5249184007
 - **toshibaglobalcommercesolutions** | Software Engineer III | Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5249351007
-- **toshibaglobalcommercesolutions** | Software Engineer III | Guadalajara Office | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5277762007
 - **toshibaglobalcommercesolutions** | Software Engineer III | Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5296641007
-- **toshibaglobalcommercesolutions** | Software Engineer IV | Cincinnati, OH | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5249198007
 - **toshibaglobalcommercesolutions** | Software Engineer IV | Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5296678007
+- **toshibaglobalcommercesolutions** | Software Engineer IV | Cincinnati, OH | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5249198007
 - **toshibaglobalcommercesolutions** | Software Engineer IV | Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5249420007
 - **toshibaglobalcommercesolutions** | Software Engineer IV  | Guadalajara Office | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5232632007
 - **toshibaglobalcommercesolutions** | Software Engineer IV, Payment Platform | Durham, NC | https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5239917007
@@ -6214,6 +6255,7 @@
 - **tri [lever]** | Postdoctoral AI Fellow, Post-Training for Materials Discovery | Los Altos, CA | https://jobs.lever.co/tri/70d2acf0-f013-447d-bdaa-26ae1118bc98
 - **tri [lever]** | Postdoctoral Researcher, Trustworthy Learning under Uncertainty (TLU), Robotics | Los Altos, CA | https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4
 - **tri [lever]** | Research Scientist - Mobile Manipulation, Behaviors | Los Altos, CA | https://jobs.lever.co/tri/cd92d274-47d8-45e7-b0ad-d3fc2efa56ba
+- **tri [lever]** | Research Scientist, Agentic Robot Learning | Cambridge, MA | https://jobs.lever.co/tri/40cd2e02-1c1b-4f58-8504-7e167a550b85
 - **tri [lever]** | Research Scientist, Robot Dynamics & Simulation | Cambridge, MA | https://jobs.lever.co/tri/b5de260e-a136-4b17-9d92-028f08960597
 - **tri [lever]** | Research Scientist, Robot Learning | Cambridge, MA | https://jobs.lever.co/tri/6afc7585-a464-4c41-93a2-96d15962f325
 - **tri [lever]** | Research Scientist, Robot Learning - Continual Adaptation | Cambridge, MA | https://jobs.lever.co/tri/dbdce3b6-fc88-47d2-a78c-9ec34c66e6d1
@@ -6272,6 +6314,7 @@
 - **truveta** | Software Engineer – Internal Platform  | Hyderabad, India | https://job-boards.greenhouse.io/truveta/jobs/6114473004
 - **truveta** | Winter Software Engineering Intern | Seattle, WA | https://job-boards.greenhouse.io/truveta/jobs/6249810004
 - **twilio** | Architect, Software Engineering | Remote - US | https://job-boards.greenhouse.io/twilio/jobs/8448058
+- **twilio** | DevOps Engineer (Observability) | Remote - United Kingdom | https://job-boards.greenhouse.io/twilio/jobs/8507111
 - **twilio** | Forward Deployed Engineer | Remote - Japan; Remote - Singapore | https://job-boards.greenhouse.io/twilio/jobs/8494645
 - **twilio** | Machine Learning Engineer (L3) | Remote - India | https://job-boards.greenhouse.io/twilio/jobs/8258587
 - **twilio** | Machine Learning Engineer 4 | Remote - US | https://job-boards.greenhouse.io/twilio/jobs/8405831
@@ -6284,6 +6327,7 @@
 - **twilio** | Software Engineer Supernetwork | Remote - Ireland | https://job-boards.greenhouse.io/twilio/jobs/8494647
 - **twilio** | Software Engineer, (P2) | Remote - US | https://job-boards.greenhouse.io/twilio/jobs/8131089
 - **twilio** | Staff Data Engineer | Remote - Ireland | https://job-boards.greenhouse.io/twilio/jobs/8393933
+- **twilio** | Staff Platform Engineer - Agentic Engineering | Remote - US | https://job-boards.greenhouse.io/twilio/jobs/8400404
 - **twilio** | Staff, Applied Data Scientist | Remote - US | https://job-boards.greenhouse.io/twilio/jobs/8405793
 - **twilio** | Staff, Fullstack Software Engineer (P4) | Remote - US | https://job-boards.greenhouse.io/twilio/jobs/8393931
 - **twitch** | Applied Scientist | San Francisco, CA | https://job-boards.greenhouse.io/twitch/jobs/8872835002
@@ -6309,6 +6353,7 @@
 - **undercontrolroboticsinc** | Forward Deployed Engineer | Sunnyvale, CA | https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4400614009
 - **undercontrolroboticsinc** | Robotics Learning Engineer | Sunnyvale | https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4163600009
 - **undercontrolroboticsinc** | Robotics Software Engineer | Sunnyvale, CA | https://job-boards.greenhouse.io/undercontrolroboticsinc/jobs/4396196009
+- **until [lever]** | Robotics & Software Intern | Bay Area | https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c
 - **upscale-ai [lever]** | Staff ASIC Modeling Software Engineer | US - Santa Clara, CA | https://jobs.lever.co/upscale-ai/4efcf740-79ac-45be-a587-4898b28302ec
 - **upscale-ai [lever]** | Staff Systems Engineer | US - Santa Clara, CA | https://jobs.lever.co/upscale-ai/2554d2af-903a-4d32-a8af-d7d5e89c041d
 - **usafacts** | AI & Software Engineering Intern | Bellevue, WA | https://job-boards.greenhouse.io/usafacts/jobs/4472154009
@@ -6350,8 +6395,6 @@
 - **veeva [lever]** | Data Analyst - Pioneer | Israel - Kiryat Ono | https://jobs.lever.co/veeva/c36c9d3b-fa88-4f43-87f9-ec32d53fc5f9
 - **veeva [lever]** | Data Scientist - Analytics Business Consulting | United Kingdom - London | https://jobs.lever.co/veeva/0382fb4f-23fe-4ae6-90bc-7f6f3257e585
 - **veeva [lever]** | Data Scientist - Analytics Business Consulting | Spain - Barcelona | https://jobs.lever.co/veeva/ab585a9c-1126-48e2-b4c8-51e808ba5504
-- **veeva [lever]** | Head of Data Analytics - Veeva Ostro | Canada - Toronto | https://jobs.lever.co/veeva/29fabe4e-f12a-4120-aed4-ba90f057372e
-- **veeva [lever]** | Head of Data Analytics - Veeva Ostro | Massachusetts - Boston | https://jobs.lever.co/veeva/cb9d2c5b-1c93-45fb-bea1-e9d16002b878
 - **veeva [lever]** | Intern Software Engineer (Summer 2027) | Massachusetts - Boston | https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2
 - **veeva [lever]** | Intern Software Engineer (Summer 2027) | California - Pleasanton | https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7
 - **veeva [lever]** | Marketing Analytics - Client Services Associate - July 2027 Start Date - ADP | New York - New York City | https://jobs.lever.co/veeva/2d2cce21-bba9-42e7-b1b8-e5cf83ebe4c2
@@ -6498,12 +6541,12 @@
 - **voyagertechnologiesinc** | Forward Deployed Engineer – Space Electronics | Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4510109009
 - **voyagertechnologiesinc** | Full Stack Software Engineer | Pittsburgh, PA; Littleton, CO | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552758009
 - **voyagertechnologiesinc** | Machine Learning Engineer | El Segundo, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4506412009
-- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519905009
-- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Folsom, CA; Long Beach, CA; Huntsville, AL; Reno, NV | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4408506009
 - **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519914009
-- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519948009
-- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Folsom, CA, Reno, NV, Huntsville, AL or Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4471229009
+- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Folsom, CA; Long Beach, CA; Huntsville, AL; Reno, NV | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4408506009
+- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519905009
 - **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519962009
+- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Folsom, CA, Reno, NV, Huntsville, AL or Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4471229009
+- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519948009
 - **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer V | Folsom, CA, Reno, NV, Huntsville, AL or Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4471246009
 - **voyagertechnologiesinc** | Software Engineer – Agentic Computational Engineering | Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4509499009
 - **voyagertechnologiesinc** | Staff Agentic Systems Engineer | Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4511132009
@@ -6512,8 +6555,8 @@
 - **voyagertechnologiesinc** | Systems Engineer III - Test | Reno, NV or Folsom, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4407260009
 - **voyagertechnologiesinc** | Systems Engineer IV - Test | Reno, NV or Folsom, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4312842009
 - **voyagertechnologiesinc** | Systems Engineer – Project Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4391376009
-- **voyagertechnologiesinc** | Systems Engineer – Project Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4394246009
 - **voyagertechnologiesinc** | Systems Engineer – Project Engineer IV | Folsom, CA; Reno, NV; Long Beach; Huntsville, AL or Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4375538009
+- **voyagertechnologiesinc** | Systems Engineer – Project Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4394246009
 - **voyagertechnologiesinc** | Systems Engineer – Project Engineer V | Folsom, CA; Reno, NV; Long Beach, CA; Huntsville, AL; Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4516549009
 - **waabi [lever]** | 2027 Intern, PhD Research Scientist | Toronto, ON | https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e
 - **waabi [lever]** | Applied Scientist | Toronto, ON | https://jobs.lever.co/waabi/df57aa7f-9ce4-46f7-93a5-f8e06c3ae0f3
@@ -6634,7 +6677,6 @@
 - **xometry** | Staff Site Reliability Engineer (SRE) | North Bethesda, MD | https://job-boards.greenhouse.io/xometry/jobs/5263745007
 - **xometry** | Staff Site Reliability Engineer (SRE) | Waltham, MA | https://job-boards.greenhouse.io/xometry/jobs/5263747007
 - **xpengmotors** | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA | https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002
-- **xpengmotors** | Software Engineer - Computing Platform (New Graduate) | Santa Clara, CA | https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002
 - **ziprecruiter** | Software Engineer - Intern | Santa Monica, CA | https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455
 - **ziprecruiter** | Software Engineer - New Grad | Santa Monica, CA | https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108
 - **ziprecruiter** | Software Engineer, Big Data | Remote | https://job-boards.greenhouse.io/ziprecruiter/jobs/8209764
