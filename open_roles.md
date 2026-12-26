@@ -1,4 +1,4 @@
-# Currently open matching roles (6711)
+# Currently open matching roles (6752)
 
 - **abridge [ashby]** | Associate General Counsel, AI Products   | SF Office | https://jobs.ashbyhq.com/Abridge/c709786d-5d36-4c8a-b973-e4cd0c2a16cd
 - **abridge [ashby]** | Engineering Leader, GenAI | SF Office | https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d
@@ -987,6 +987,23 @@
 - **bis [lever]** | Junior Data Analyst | Sherwood Park, Alberta | https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b
 - **blenheimchalcot** | Graduate Data Engineer | London | https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802
 - **blenheimchalcot** | Junior Software Engineer | London | https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207847
+- **boseallaboutme [workday]** | Agentic AI Engineering Co-op – Active Noise Cancellation | Fall 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391
+- **boseallaboutme [workday]** | Audio AI Research Scientist — Audio Source Separation | 13 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-AI-Research-Scientist---Audio-Source-Separation_R29335
+- **boseallaboutme [workday]** | Audio AI Research Scientist — Audio Understanding | 13 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-AI-Research-Scientist---Audio-Understanding_R29333
+- **boseallaboutme [workday]** | Audio Machine Learning Co-op | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Co-op_R29274
+- **boseallaboutme [workday]** | Audio Machine Learning Research Intern | Summer 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446
+- **boseallaboutme [workday]** | Audio Machine Learning Research Intern | Summer 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455
+- **boseallaboutme [workday]** | Control Systems Engineer - Noise Cancellation | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Control-Systems-Engineer---Noise-Cancellation_R29123
+- **boseallaboutme [workday]** | Data Science Co-Op (NLP & GenAI) | 3 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251
+- **boseallaboutme [workday]** | DSP/ML Research Engineer Intern | Summer 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371
+- **boseallaboutme [workday]** | Embedded Software Application Engineer | Korea, Seoul | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/Korea-Seoul/Embedded-Software-Application-Engineer_R29348
+- **boseallaboutme [workday]** | Machine Learning / AI Engineer (Evergreen) | United States, Work from Home | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/United-States-Work-from-Home/Machine-Learning---AI-Engineer_R29361
+- **boseallaboutme [workday]** | Product Security Engineer - Audio Tech | United States, Work from Home | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/United-States-Work-from-Home/Senior-Product-Security-Engineer---Audio-Tech_R29102
+- **boseallaboutme [workday]** | Research Engineer — Agentic Audio ML Workflows | 16 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Research-Engineer---Agentic-Audio-ML-Workflows_R29334
+- **boseallaboutme [workday]** | Software Embedded Engineer | Japan, Tokyo Office | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/Japan-Tokyo-Office/Software-Embedded-Engineer_R29410
+- **boseallaboutme [workday]** | Software Integration Engineer - Audio Technology | CHN, Shenzhen BOC | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/CHN-Shenzhen-BOC/Software-Integration-Engineer---Audio-Technology_R29229
+- **boseallaboutme [workday]** | Software Integration Engineer, Audio Technology | CHN, Shenzhen BOC | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/CHN-Shenzhen-BOC/Software-Integration-Engineer--Audio-Technology_R29228
+- **boseallaboutme [workday]** | Software/DSP Research Engineer Co-op | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369
 - **bosonai [lever]** | Frontend Engineer | Santa Clara HQ | https://jobs.lever.co/bosonai/c019bac7-dbb5-4b0a-a78e-e13fd0d30444
 - **bosonai [lever]** | Machine Learning Engineer - Enterprise | Toronto | https://jobs.lever.co/bosonai/ab98b4e4-df64-4c94-b66e-f86e7bac63ae
 - **bosonai [lever]** | Member of Technical Staff - Agent Platform (Agent OS) | Santa Clara HQ | https://jobs.lever.co/bosonai/35858631-de70-4ddf-b310-ea9417af3b29
@@ -2806,8 +2823,6 @@
 - **lightmatter** | Machine Learning Infrastructure Researcher | Mountain View, CA | https://boards.greenhouse.io/lightmatter/jobs/4893269008?gh_jid=4893269008
 - **lightmatter** | Staff Embedded Software Engineer | Boston, MA; Mountain View, CA | https://boards.greenhouse.io/lightmatter/jobs/5216367008?gh_jid=5216367008
 - **lightmatter** | Systems Engineering, Intern Summer 2027 | Mountain View, CA | https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008
-- **lilasciences** | Co-Op, Automated Systems Engineer | Cambridge, MA USA | https://job-boards.greenhouse.io/lilasciences/jobs/4462594009
-- **lilasciences** | Co-op, Software, Applied AI Platform Engineer | San Francisco, CA USA | https://job-boards.greenhouse.io/lilasciences/jobs/4472540009
 - **lilasciences** | Contractor, Robotics Lab Technician | Cambridge, MA USA | https://job-boards.greenhouse.io/lilasciences/jobs/4412279009
 - **lilasciences** | Finance Business Partner, AI & Software | Cambridge, MA USA | https://job-boards.greenhouse.io/lilasciences/jobs/4359832009
 - **lilasciences** | Machine Learning Research Scientist, Open-Endedness | San Francisco, CA USA | https://job-boards.greenhouse.io/lilasciences/jobs/4215959009
@@ -2929,6 +2944,15 @@
 - **machindustries** | Summer 2027 Engineering Internship, Software/GNC | Huntington Beach, California, United States; San Francisco, California, United States | https://job-boards.greenhouse.io/machindustries/jobs/4420626009
 - **magnetforensics [lever]** | Security Engineer, Data Loss Prevention (DLP) | United States | https://jobs.lever.co/magnetforensics/0c1a207d-0705-4278-bd29-f669c407bcac
 - **magnetforensics [lever]** | Software Engineer - Magnet One (front-end, back-end, or full-stack opportunities) | Waterloo, Ontario | https://jobs.lever.co/magnetforensics/39181882-5eae-41c6-b494-c3d6791c978b
+- **marvell [workday]** | AI Infrastructure Engineer Intern, MS - Summer 2027 | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829
+- **marvell [workday]** | Applied AI/ML Research Scientist Intern, MS - Summer 2027 | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847
+- **marvell [workday]** | Firmware Engineer Intern, BS - Summer 2027 | 2 Locations | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--BS---Summer-2027_2604461-1
+- **marvell [workday]** | Firmware Engineer Intern, MS - Summer 2027 | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1
+- **marvell [workday]** | Firmware Engineering Intern | Pavia, Italy | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Pavia-Italy/Firmware-Engineering-Intern_2603916
+- **marvell [workday]** | Legal AI Enablement Intern, BS/BA - Summer 2027 | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582
+- **marvell [workday]** | Machine Learning Engineer Intern, BS/MS - Summer 2027 | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Machine-Learning-Engineer-Intern--BS-MS---Summer-2027_2604989
+- **marvell [workday]** | Software Engineer Intern - Master's Degree | Bangalore | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Bangalore/Software-Engineer-Intern---Master-s-Degree_2603868
+- **marvell [workday]** | Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start) | Santa Clara, CA | https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2
 - **matchgroup [lever]** | Android Engineer III | New York, New York | https://jobs.lever.co/matchgroup/cb977666-1e41-4098-ad9c-6ab387e56a7a
 - **matchgroup [lever]** | Android Engineer Intern | Los Angeles, California | https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d
 - **matchgroup [lever]** | Back-end Engineer, Product (Go) | Tokyo | https://jobs.lever.co/matchgroup/4f3e70ea-d843-4666-844a-c0ba07f2033f
@@ -4558,6 +4582,8 @@
 - **rescale [ashby]** | Intern - Software Engineer, AI | Remote (United States) | https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912
 - **rescale [ashby]** | Software Engineer, Agentic AI Systems | Remote (United States) | https://jobs.ashbyhq.com/rescale/7000359c-888c-4686-a17f-513a75d883a0
 - **rescale [ashby]** | Software Engineer, Money Team | Remote (North America) | https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6
+- **risepoint [workday]** | Analytics Solutions Co-Op | US - Remote | https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354
+- **risepoint [workday]** | Marketing & Ops Analytics Co-Op | US - Remote | https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Marketing---Ops-Analytics-Co-Op_JR101345
 - **rivet [ashby]** | AI Platform Engineer | Los Angeles, CA | https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be
 - **rivet [ashby]** | Deployment Strategist, Integration Partnerships | Washington, DC | https://jobs.ashbyhq.com/rivet/272a7af1-40bb-41de-9249-573f90ff338b
 - **rivet [ashby]** | Deployment Strategist, International | Washington, DC | https://jobs.ashbyhq.com/rivet/deba2a46-282b-47a7-a303-e2763904e09f
@@ -4738,8 +4764,8 @@
 - **salesforce [workday]** | Talent Advisor, AI Labs | California - San Francisco | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Talent-Advisor--AI-Labs_JR367295-1
 - **salesforce [workday]** | VP, Security Engineering - Slack | 7 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Director--Security-Engineering---Slack_JR361721-2
 - **samsara** | AI Engineer, Customer Success | Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle | https://www.samsara.com/company/careers/roles/8024110?gh_jid=8024110
-- **samsara** | Applied Scientist, Safety AI | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto | https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587
 - **samsara** | Applied Scientist, Safety AI | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | https://www.samsara.com/company/careers/roles/8430056?gh_jid=8430056
+- **samsara** | Applied Scientist, Safety AI | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Toronto | https://www.samsara.com/company/careers/roles/8478587?gh_jid=8478587
 - **samsara** | Data Engineer | Remote - Canada | https://www.samsara.com/company/careers/roles/7992889?gh_jid=7992889
 - **samsara** | Data Engineer | Remote - US | https://www.samsara.com/company/careers/roles/7922530?gh_jid=7922530
 - **samsara** | Head of Data Science | Remote - SF Bay Area | https://www.samsara.com/company/careers/roles/8329357?gh_jid=8329357
@@ -4750,18 +4776,18 @@
 - **samsara** | Software Engineering Internship - London | London - UK2 | https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093
 - **samsara** | Specialist Seller - Enterprise Select - (AI Products) | Remote - CA; Remote - NY; Remote - OH; Remote - TX | https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410
 - **samsara** | Specialist Seller - Enterprise Select -(AI Products) | Remote - CA; Remote - NC | https://www.samsara.com/company/careers/roles/8325411?gh_jid=8325411
-- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - DC | https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336
-- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - NY | https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331
 - **samsara** | Specialist Seller, Enterprise Core (AI Products) | Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX | https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413
+- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - NY | https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331
+- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - DC | https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336
 - **samsara** | Specialist Seller, Enterprise Select (AI Products) | Remote - US | https://www.samsara.com/company/careers/roles/7292081?gh_jid=7292081
-- **samsara** | Staff Application Security Engineer | Remote - Seattle | https://www.samsara.com/company/careers/roles/8205118?gh_jid=8205118
+- **samsara** | Staff Application Security Engineer | Remote - DC | https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139
+- **samsara** | Staff Application Security Engineer | Remote - NYC | https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146
+- **samsara** | Staff Application Security Engineer | Remote - Dallas | https://www.samsara.com/company/careers/roles/8205149?gh_jid=8205149
 - **samsara** | Staff Application Security Engineer | United Kingdom | https://www.samsara.com/company/careers/roles/8180630?gh_jid=8180630
 - **samsara** | Staff Application Security Engineer | Atlanta, Georgia, United States; Remote - FL; Remote - PA | https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183
-- **samsara** | Staff Application Security Engineer | Remote - Dallas | https://www.samsara.com/company/careers/roles/8205149?gh_jid=8205149
-- **samsara** | Staff Application Security Engineer | Remote - NYC | https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146
-- **samsara** | Staff Application Security Engineer | Remote - DC | https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139
-- **samsara** | Staff Applied Scientist, Safety AI | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147
+- **samsara** | Staff Application Security Engineer | Remote - Seattle | https://www.samsara.com/company/careers/roles/8205118?gh_jid=8205118
 - **samsara** | Staff Applied Scientist, Safety AI | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario | https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589
+- **samsara** | Staff Applied Scientist, Safety AI | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147
 - **samsungresearchamericainternship** | 2027 Spring Intern, Robotics Lab | 665 Clyde Avenue, Mountain View,  CA, USA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002
 - **samsungresearchamericainternship** | 2027 Spring/Summer Intern, Computer Vision | 665 Clyde Avenue, Mountain View,  CA, USA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002
 - **samsungresearchamericainternship** | 2027 Spring/Summer PhD Intern, AI Research | 665 Clyde Avenue, Mountain View,  CA, USA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002
@@ -5998,6 +6024,21 @@
 - **swarmaero [ashby]** | Systems Engineer | Oxnard | https://jobs.ashbyhq.com/swarmaero/f950d9ab-8568-48b9-a0b0-b9c3559b73d3
 - **swarmaero [ashby]** | Systems Engineer, Aircraft Software | Oxnard | https://jobs.ashbyhq.com/swarmaero/1bb59ee2-b721-4491-b0d0-da577948ea20
 - **swarmaero [ashby]** | Vice President, Software | Remote | https://jobs.ashbyhq.com/swarmaero/374b154f-e922-4cb4-b508-f543199dd433
+- **symbotic [workday]** | Embedded Software Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Embedded-Software-Engineer_R8582
+- **symbotic [workday]** | Intern - PhD, Physical AI Engineering | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202
+- **symbotic [workday]** | Intern- Data Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Data-Engineer_R7967
+- **symbotic [workday]** | Intern- PhD Applied Scientist, Robotics Planning | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966
+- **symbotic [workday]** | Intern- Software Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963
+- **symbotic [workday]** | New Grad- Software Engineer, Integrated Testing | USA Wilmington, MA - ITC | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Software-Engineer--Integrated-Testing_R8497
+- **symbotic [workday]** | Robotics Controls Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807
+- **symbotic [workday]** | Robotics Planning Engineer (All Levels) | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Planning-Engineer--All-Levels-_R7014
+- **symbotic [workday]** | Software Engineer - Platform | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer---Platform_R8826
+- **symbotic [workday]** | Software Support Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/System-Support-Engineer_R7020
+- **symbotic [workday]** | Staff Deployment Engineer (DevOps, Platform) | VNM Ho Chi Minh | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--Python--Kubernetes-_R8422
+- **symbotic [workday]** | Staff Mechatronics Engineer - Mobile Bot | USA Milpitas, CA | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Milpitas-CA/Staff-Mechanical-Engineer---Mobile-Bot_R8316
+- **symbotic [workday]** | Staff Robotics Platform Software Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Robotics-Software-Engineer_R8608
+- **symbotic [workday]** | Staff Robotics Software Engineer, Perception & AI | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Robotics-Software-Engineer--Perception---AI_R8366
+- **symbotic [workday]** | Staff Support Software Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Support-Software-Engineer_R7298
 - **tactilemedical** | Data Analytics & Enablement Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009
 - **tactilemedical** | Digital Firmware Engineer Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009
 - **tactilemedical** | Salesforce Software Engineer Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
