@@ -776,3 +776,80 @@ companies:
   site: TP-ICAP}
 - {name: 'velco [workday]', platform: workday, host: velco.wd12.myworkdayjobs.com,
   tenant: velco, site: VELCO}
+- {name: 'coinbase [ashby]', platform: ashby, slug: coinbase}
+- {name: 'hcompany [ashby]', platform: ashby, slug: hcompany}
+- {name: 'nowadays [ashby]', platform: ashby, slug: nowadays}
+- {name: 'overviewenergy [ashby]', platform: ashby, slug: overviewenergy}
+- {name: accuweather, platform: greenhouse, slug: accuweather}
+- {name: cognitiv, platform: greenhouse, slug: cognitiv}
+- {name: cylndrstudios, platform: greenhouse, slug: cylndrstudios}
+- {name: eginterns, platform: greenhouse, slug: eginterns}
+- {name: elementbiosciences, platform: greenhouse, slug: elementbiosciences}
+- {name: enfos, platform: greenhouse, slug: enfos}
+- {name: everlaw, platform: greenhouse, slug: everlaw}
+- {name: imanage, platform: greenhouse, slug: imanage}
+- {name: novabiomedical, platform: greenhouse, slug: novabiomedical}
+- {name: oceanx, platform: greenhouse, slug: oceanx}
+- {name: 'clovirtualfashion [lever]', platform: lever, slug: clovirtualfashion}
+- {name: 'asml [workday]', platform: workday, host: asml.wd3.myworkdayjobs.com, tenant: asml,
+  site: asmlext1}
+- {name: 'assetmark [workday]', platform: workday, host: assetmark.wd5.myworkdayjobs.com,
+  tenant: assetmark, site: AssetMark_Careers}
+- {name: 'astrazeneca [workday]', platform: workday, host: astrazeneca.wd3.myworkdayjobs.com,
+  tenant: astrazeneca, site: alexion}
+- {name: 'avav [workday]', platform: workday, host: avav.wd1.myworkdayjobs.com, tenant: avav,
+  site: avav}
+- {name: 'avisbudget [workday]', platform: workday, host: avisbudget.wd1.myworkdayjobs.com,
+  tenant: avisbudget, site: abg_careers}
+- {name: 'baird [workday]', platform: workday, host: baird.wd1.myworkdayjobs.com,
+  tenant: baird, site: careers}
+- {name: 'barr [workday]', platform: workday, host: barr.wd1.myworkdayjobs.com, tenant: barr,
+  site: barrcareers}
+- {name: 'blackrock [workday]', platform: workday, host: blackrock.wd1.myworkdayjobs.com,
+  tenant: blackrock, site: BlackRock_Early_Careers_Program}
+- {name: 'bloomenergy [workday]', platform: workday, host: bloomenergy.wd1.myworkdayjobs.com,
+  tenant: bloomenergy, site: bloomenergycareers}
+- {name: 'bostondynamics [workday]', platform: workday, host: bostondynamics.wd1.myworkdayjobs.com,
+  tenant: bostondynamics, site: Boston_Dynamics}
+- {name: 'broadridge [workday]', platform: workday, host: broadridge.wd5.myworkdayjobs.com,
+  tenant: broadridge, site: careers}
+- {name: 'brooklynpubliclibrary [workday]', platform: workday, host: brooklynpubliclibrary.wd12.myworkdayjobs.com,
+  tenant: brooklynpubliclibrary, site: BPL}
+- {name: 'bydeluxe [workday]', platform: workday, host: bydeluxe.wd5.myworkdayjobs.com,
+  tenant: bydeluxe, site: Deluxe_External}
+- {name: 'caci [workday]', platform: workday, host: caci.wd1.myworkdayjobs.com, tenant: caci,
+  site: external}
+- {name: 'cdpq [workday]', platform: workday, host: cdpq.wd10.myworkdayjobs.com, tenant: cdpq,
+  site: CDPQ-recrutement-universitaire}
+- {name: 'ebi [workday]', platform: workday, host: ebi.wd5.myworkdayjobs.com, tenant: ebi,
+  site: ebicareers}
+- {name: 'energytransfer [workday]', platform: workday, host: energytransfer.wd503.myworkdayjobs.com,
+  tenant: energytransfer, site: ET}
+- {name: 'frostbank [workday]', platform: workday, host: frostbank.wd5.myworkdayjobs.com,
+  tenant: frostbank, site: External}
+- {name: 'gdit [workday]', platform: workday, host: gdit.wd5.myworkdayjobs.com, tenant: gdit,
+  site: external_career_site}
+- {name: 'greatamerica [workday]', platform: workday, host: greatamerica.wd12.myworkdayjobs.com,
+  tenant: greatamerica, site: greatamericacareers}
+- {name: 'hpe [workday]', platform: workday, host: hpe.wd5.myworkdayjobs.com, tenant: hpe,
+  site: WFMathpe}
+- {name: 'intuitivemachines [workday]', platform: workday, host: intuitivemachines.wd115.myworkdayjobs.com,
+  tenant: intuitivemachines, site: lanterisspace}
+- {name: 'lilly [workday]', platform: workday, host: lilly.wd115.myworkdayjobs.com,
+  tenant: lilly, site: cmp}
+- {name: 'plexus [workday]', platform: workday, host: plexus.wd504.myworkdayjobs.com,
+  tenant: plexus, site: Plexus_Careers}
+- {name: 'regalrexnord [workday]', platform: workday, host: regalrexnord.wd1.myworkdayjobs.com,
+  tenant: regalrexnord, site: careers}
+- {name: 'sargentlundy [workday]', platform: workday, host: sargentlundy.wd503.myworkdayjobs.com,
+  tenant: sargentlundy, site: SargentLundyCareers}
+- {name: 'selective [workday]', platform: workday, host: selective.wd504.myworkdayjobs.com,
+  tenant: selective, site: selective_insurance_careers}
+- {name: 'selfhelp [workday]', platform: workday, host: selfhelp.wd108.myworkdayjobs.com,
+  tenant: selfhelp, site: SELF_HELP_CAREERS}
+- {name: 'takeda [workday]', platform: workday, host: takeda.wd502.myworkdayjobs.com,
+  tenant: takeda, site: external}
+- {name: 'umb [workday]', platform: workday, host: umb.wd1.myworkdayjobs.com, tenant: umb,
+  site: UMBExternal}
+- {name: 'vizient [workday]', platform: workday, host: vizient.wd1.myworkdayjobs.com,
+  tenant: vizient, site: Vizient_Careers}
