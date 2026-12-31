@@ -1,4 +1,4 @@
-# Currently open matching roles (6702)
+# Currently open matching roles (6716)
 
 - **abridge [ashby]** | Associate General Counsel, AI Products   | SF Office | https://jobs.ashbyhq.com/Abridge/c709786d-5d36-4c8a-b973-e4cd0c2a16cd
 - **abridge [ashby]** | Engineering Leader, GenAI | SF Office | https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d
@@ -32,22 +32,22 @@
 - **affirm** | Software Engineer I, Backend  | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8222698003
 - **affirm** | Software Engineer I, Backend (Edge Traffic)    | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8208526003
 - **affirm** | Software Engineer II - Enterprise IAM | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8016932003
-- **affirm** | Software Engineer II, Backend | Remote Poland | https://job-boards.greenhouse.io/affirm/jobs/8197315003
-- **affirm** | Software Engineer II, Backend | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8196112003
-- **affirm** | Software Engineer II, Backend | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8207671003
 - **affirm** | Software Engineer II, Backend | Remote Spain | https://job-boards.greenhouse.io/affirm/jobs/8197317003
+- **affirm** | Software Engineer II, Backend | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8207671003
+- **affirm** | Software Engineer II, Backend | Remote Poland | https://job-boards.greenhouse.io/affirm/jobs/8197315003
 - **affirm** | Software Engineer II, Backend | Remote UK | https://job-boards.greenhouse.io/affirm/jobs/8201566003
+- **affirm** | Software Engineer II, Backend | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8196112003
 - **affirm** | Software Engineer II, Full Stack (Card Pre-Swipe Experience) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8042399003
 - **affirm** | Software Engineer II, Full stack (Open Banking) | Remote UK | https://job-boards.greenhouse.io/affirm/jobs/8197543003
-- **affirm** | Software Engineer II, Fullstack (Capital Orchestration) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/7749753003
 - **affirm** | Software Engineer II, Fullstack (Capital Orchestration) | Remote US | https://job-boards.greenhouse.io/affirm/jobs/7749755003
+- **affirm** | Software Engineer II, Fullstack (Capital Orchestration) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/7749753003
 - **affirm** | Software Engineer II, Fullstack (Zero to One Labs) | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/8207835003
 - **affirm** | Software Engineer II, Fullstack (Zero to One Labs) | Remote US | https://job-boards.greenhouse.io/affirm/jobs/8207833003
 - **affirm** | Software Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | https://job-boards.greenhouse.io/affirm/jobs/8011590003
 - **affirm** | Software Engineer, Early Career (NYC) | New York, New York, United States | https://job-boards.greenhouse.io/affirm/jobs/8008649003
 - **affirm** | Software Engineer, Early Career (SF) | San Francisco, California, United States | https://job-boards.greenhouse.io/affirm/jobs/8010617003
-- **affirm** | Staff Security Engineer, Enterprise AI | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/7994555003
 - **affirm** | Staff Security Engineer, Enterprise AI | Remote US | https://job-boards.greenhouse.io/affirm/jobs/7994553003
+- **affirm** | Staff Security Engineer, Enterprise AI | Remote Canada | https://job-boards.greenhouse.io/affirm/jobs/7994555003
 - **agave [ashby]** | Software Engineer | San Francisco | https://jobs.ashbyhq.com/Agave/986e328a-7d38-4092-a3ac-e54dcafe1287
 - **airbnb** | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | https://careers.airbnb.com/positions/8506861?gh_jid=8506861
 - **airbnb** | Machine Learning Engineer, Assistance Engineering | Beijing, China | https://careers.airbnb.com/positions/7716341?gh_jid=7716341
@@ -92,7 +92,6 @@
 - **Amazon** | Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware | Taipei City, TWN | https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware
 - **Amazon** | Applied Scientist | Boston, Massachusetts, USA | https://www.amazon.jobs/en/jobs/10631326/applied-scientist
 - **Amazon** | Applied Scientist - Contextual Understanding, Fauna | New York, New York, USA | https://www.amazon.jobs/en/jobs/10639303/applied-scientist-contextual-understanding-fauna
-- **Amazon** | Applied Scientist I, Prime Video Experiences Technology | Bengaluru, Karnataka, IND | https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology
 - **Amazon** | Applied Scientist II | Pasadena, California, USA | https://www.amazon.jobs/en/jobs/10634364/applied-scientist-ii
 - **Amazon** | Applied Scientist II - AMZ10369695 | Austin, Texas, USA | https://www.amazon.jobs/en/jobs/10631297/applied-scientist-ii-amz10369695
 - **Amazon** | Applied Scientist II, AGI Science | Haifa, Haifa, ISR | https://www.amazon.jobs/en/jobs/10637071/applied-scientist-ii-agi-science
@@ -128,6 +127,7 @@
 - **Amazon** | Delivery Consultant - AI/ML, Professional Services - AWS Industries  | Zurich, Zurich, CHE | https://www.amazon.jobs/en/jobs/10637920/delivery-consultant-ai-ml-professional-services-aws-industries
 - **Amazon** | Delivery Consultant - DevOps, AWS Professional Services | New York, New York, USA | https://www.amazon.jobs/en/jobs/10636751/delivery-consultant-devops-aws-professional-services
 - **Amazon** | Delivery Consultant - DevOps, AWS Professional Services | London, England, GBR | https://www.amazon.jobs/en/jobs/10635800/delivery-consultant-devops-aws-professional-services
+- **Amazon** | Delivery Consultant, AI/ML, Professional Services | Milan, Lombardy, ITA | https://www.amazon.jobs/en/jobs/10640162/delivery-consultant-ai-ml-professional-services
 - **Amazon** | Jr. Software Development Engineer - Arlington/Herndon, VA, Jr. Developer Program | Arlington, Virginia, USA | https://www.amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program
 - **Amazon** | Jr. Software Development Engineer - Austin, TX, Jr. Developer Program | Austin, Texas, USA | https://www.amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program
 - **Amazon** | Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program | Detroit, Michigan, USA | https://www.amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program
@@ -821,9 +821,9 @@
 - **asana** | Fullstack Engineer | Warsaw | https://www.asana.com/jobs/apply/8264089?gh_jid=8264089
 - **asana** | Head of IT Systems Engineering | San Francisco | https://www.asana.com/jobs/apply/8326299?gh_jid=8326299
 - **asana** | Product Security Engineer | Warsaw | https://www.asana.com/jobs/apply/8244347?gh_jid=8244347
-- **asana** | Software Engineer Intern | Vancouver, BC | https://www.asana.com/jobs/apply/8443370?gh_jid=8443370
 - **asana** | Software Engineer Intern | Reykjavík | https://www.asana.com/jobs/apply/8443434?gh_jid=8443434
 - **asana** | Software Engineer Intern | Warsaw | https://www.asana.com/jobs/apply/8443383?gh_jid=8443383
+- **asana** | Software Engineer Intern | Vancouver, BC | https://www.asana.com/jobs/apply/8443370?gh_jid=8443370
 - **asana** | Software Engineer, AI | Vancouver, BC | https://www.asana.com/jobs/apply/7962306?gh_jid=7962306
 - **asana** | Software Engineer, Development Infrastructure | Reykjavík | https://www.asana.com/jobs/apply/8140029?gh_jid=8140029
 - **asana** | Software Engineer, Real-Time Sync Infrastructure | San Francisco | https://www.asana.com/jobs/apply/7962412?gh_jid=7962412
@@ -972,6 +972,21 @@
 - **bis [lever]** | Junior Data Analyst | Sherwood Park, Alberta | https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b
 - **blenheimchalcot** | Graduate Data Engineer | London | https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207802
 - **blenheimchalcot** | Junior Software Engineer | London | https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207847
+- **boseallaboutme [workday]** | Agentic AI Engineering Co-op – Active Noise Cancellation | Fall 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391
+- **boseallaboutme [workday]** | Audio AI Research Scientist — Audio Source Separation | 13 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-AI-Research-Scientist---Audio-Source-Separation_R29335
+- **boseallaboutme [workday]** | Audio AI Research Scientist — Audio Understanding | 13 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-AI-Research-Scientist---Audio-Understanding_R29333
+- **boseallaboutme [workday]** | Audio Machine Learning Co-op | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Co-op_R29274
+- **boseallaboutme [workday]** | Audio Machine Learning Research Intern | Summer 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446
+- **boseallaboutme [workday]** | Audio Machine Learning Research Intern | Summer 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455
+- **boseallaboutme [workday]** | Control Systems Engineer - Noise Cancellation | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Control-Systems-Engineer---Noise-Cancellation_R29123
+- **boseallaboutme [workday]** | Data Science Co-Op (NLP & GenAI) | 3 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Data-Science-Co-Op--NLP---GenAI-_R29251
+- **boseallaboutme [workday]** | DSP/ML Research Engineer Intern | Summer 2027 | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371
+- **boseallaboutme [workday]** | Embedded Software Application Engineer | Korea, Seoul | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/Korea-Seoul/Embedded-Software-Application-Engineer_R29348
+- **boseallaboutme [workday]** | Machine Learning / AI Engineer (Evergreen) | United States, Work from Home | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/United-States-Work-from-Home/Machine-Learning---AI-Engineer_R29361
+- **boseallaboutme [workday]** | Product Security Engineer - Audio Tech | United States, Work from Home | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/United-States-Work-from-Home/Senior-Product-Security-Engineer---Audio-Tech_R29102
+- **boseallaboutme [workday]** | Research Engineer — Agentic Audio ML Workflows | 16 Locations | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Research-Engineer---Agentic-Audio-ML-Workflows_R29334
+- **boseallaboutme [workday]** | Software Embedded Engineer | Japan, Tokyo Office | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/Japan-Tokyo-Office/Software-Embedded-Engineer_R29410
+- **boseallaboutme [workday]** | Software/DSP Research Engineer Co-op | US, MA - Framingham | https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Software-DSP-Research-Engineer-Co-op_R29369
 - **bosonai [lever]** | Frontend Engineer | Santa Clara HQ | https://jobs.lever.co/bosonai/c019bac7-dbb5-4b0a-a78e-e13fd0d30444
 - **bosonai [lever]** | Machine Learning Engineer - Enterprise | Toronto | https://jobs.lever.co/bosonai/ab98b4e4-df64-4c94-b66e-f86e7bac63ae
 - **bosonai [lever]** | Member of Technical Staff - Agent Platform (Agent OS) | Santa Clara HQ | https://jobs.lever.co/bosonai/35858631-de70-4ddf-b310-ea9417af3b29
@@ -1045,6 +1060,7 @@
 - **capitalone [workday]** | Data Engineer 5, Global Payment Network | McLean, VA | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1
 - **capitalone [workday]** | Data Scientist - Model Developer | Nottingham,  Eng | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Data-Scientist---Model-Developer_R1005524-1
 - **capitalone [workday]** | Distinguished AI Engineer | GenAI Platform Services | Toronto, ON | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Distinguished-AI-Engineer---GenAI-Platform-Services_R1007071-1
+- **capitalone [workday]** | Distinguished Engineer - AI | Bangalore, In | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Bangalore-In/Distinguished-Engineer---AI_R1006954-1
 - **capitalone [workday]** | Distinguished Engineer - Machine Learning | London, Eng | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/London-Eng/Distinguished-Engineer---Machine-Learning_R1006400-1
 - **capitalone [workday]** | Full Stack Engineer 4 | McLean, VA | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4_R1002591-1
 - **capitalone [workday]** | Full Stack Engineer 4 | McLean, VA | https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--PySpark-_R1002589-2
@@ -1212,12 +1228,6 @@
 - **chaosindustries** | Software Engineer, Sensing Systems | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5269079007
 - **chaosindustries** | Staff Hardware Systems Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5226285007
 - **chaosindustries** | Systems Engineer, Integration & Test | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5223416007
-- **chathamfinancial [workday]** | 2027 Software Engineering Intern | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348
-- **chathamfinancial [workday]** | 2027 Software Engineering Intern | Denver | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349
-- **chathamfinancial [workday]** | Application Support & Software Analyst | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/Application-Support---Software-Analyst_R-100372
-- **chathamfinancial [workday]** | Data Engineer | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/Data-Engineer_R-100347
-- **chathamfinancial [workday]** | Data Engineer, Asset Platform | Bucharest | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Bucharest/Data-Engineer--Asset-Platform_R-100281
-- **chathamfinancial [workday]** | Product Software Engineer- AI Workflow Applications | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/Product-Software-Engineer--AI-Workflow-Applications_R-100371
 - **chime** | AI/ML Engineer | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002
 - **chime** | Software Engineer, Deposits & Insights | San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002
 - **chime** | Software Engineer, Financial Platform | New York, NY, USA; San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002
@@ -1308,7 +1318,6 @@
 - **cloudflare** | Systems Engineer, MAPS | Hybrid | https://boards.greenhouse.io/cloudflare/jobs/7742773?gh_jid=7742773
 - **cloudflare** | Systems Engineer, Product Platform Tools | Hybrid | https://boards.greenhouse.io/cloudflare/jobs/8089031?gh_jid=8089031
 - **cloudflare** | Systems Engineer, SSL/TLS Team | Hybrid | https://boards.greenhouse.io/cloudflare/jobs/8130936?gh_jid=8130936
-- **cloudflare** | Systems Reliability Engineer (SRE), Edge | Hybrid | https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821
 - **cloudflare** | Technical Accounting Analyst (Infrastructure) | In-Office | https://boards.greenhouse.io/cloudflare/jobs/8485088?gh_jid=8485088
 - **cloudflare** | Technical Support Engineer, Developer Platform | Hybrid | https://boards.greenhouse.io/cloudflare/jobs/8329741?gh_jid=8329741
 - **cloudflare** | Territory Account Executive (AI & Digital Natives) | Distributed | https://boards.greenhouse.io/cloudflare/jobs/7804941?gh_jid=7804941
@@ -1425,8 +1434,8 @@
 - **cssmerge** | AI Researcher - New Grad (PhD) | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8980501002
 - **cssmerge** | Analytics Engineer | Seattle, WA | https://job-boards.greenhouse.io/cssmerge/jobs/8967076002
 - **cssmerge** | Back-End Engineer - Fleet Management | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8982051002
-- **cssmerge** | Backend Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8967463002
 - **cssmerge** | Backend Engineer | Mountain View, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8987543002
+- **cssmerge** | Backend Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8967463002
 - **cssmerge** | Cloud Platform - ML Robotics Infra Engineer | Pittsburgh, PA | https://job-boards.greenhouse.io/cssmerge/jobs/8948543002
 - **cssmerge** | Embedded Software QA Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8980433002
 - **cssmerge** | Frontend Engineer | San Francisco, CA | https://job-boards.greenhouse.io/cssmerge/jobs/8583309002
@@ -1473,13 +1482,13 @@
 - **databricks** | Applied AI Engineer | Belgrade, Serbia | https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002
 - **databricks** | Associate Forward Deployed Engineer | Remote - Brazil; Sao Paulo, Brazil | https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002
 - **databricks** | Data Science Intern (2027 Start) | Mountain View, California; San Francisco, California | https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002
+- **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002
 - **databricks** | Deployment Strategist | Sydney, Australia | https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002
 - **databricks** | Deployment Strategist | Munich, Germany | https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002
 - **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002
+- **databricks** | Deployment Strategist | India | https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002
 - **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002
 - **databricks** | Deployment Strategist | Remote - India | https://databricks.com/company/careers/open-positions/job?gh_jid=8637736002
-- **databricks** | Deployment Strategist | India | https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002
-- **databricks** | Deployment Strategist | London, United Kingdom | https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002
 - **databricks** | Deployment Strategist - AMER Enterprise | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002
 - **databricks** | Deployment Strategist - AMER Industries | United States | https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002
 - **databricks** | Deployment Strategist, FDE | Tokyo, Japan | https://databricks.com/company/careers/open-positions/job?gh_jid=8922947002
@@ -1684,26 +1693,26 @@
 - **ekimetrics [lever]** | Partner - Data Science & Marketing Effectiveness, London | London | https://jobs.lever.co/ekimetrics/653c0235-d1f5-4490-a839-1ddf68624ea8
 - **ekimetrics [lever]** | Stage 2027  Business Data Scientist - Marketing effectivness | Paris | https://jobs.lever.co/ekimetrics/8f0d6bb4-903a-4deb-8689-2f72e8b3e171
 - **ekimetrics [lever]** | Strategy & Data Science Internship - Shanghai | Shanghai | https://jobs.lever.co/ekimetrics/41495c5a-ce21-48b9-8afc-70c968822b42
-- **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Portugal | https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880
 - **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Spain | https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942
+- **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Portugal | https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880
 - **elastic** | Backend Software Engineer - Response Ops (Application Experience) | Greece | https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881
 - **elastic** | Regional Vice President - AI Natives | San Francisco, CA | https://jobs.elastic.co/jobs?gh_jid=8114222&gh_jid=8114222
-- **elastic** | Site Reliability Engineer - Platform Reliability | Portugal | https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032
-- **elastic** | Site Reliability Engineer - Platform Reliability | Spain | https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967
-- **elastic** | Site Reliability Engineer - Platform Reliability | Poland | https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131
 - **elastic** | Site Reliability Engineer - Platform Reliability | United Kingdom | https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039
-- **elastic** | Site Reliability Engineer - Platform Reliability | Ireland | https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037
 - **elastic** | Site Reliability Engineer - Platform Reliability | Greece | https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033
-- **elastic** | Software Engineer II (Go) - Observability - Integrations | Spain | https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112
+- **elastic** | Site Reliability Engineer - Platform Reliability | Ireland | https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037
+- **elastic** | Site Reliability Engineer - Platform Reliability | Portugal | https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032
+- **elastic** | Site Reliability Engineer - Platform Reliability | Poland | https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131
+- **elastic** | Site Reliability Engineer - Platform Reliability | Spain | https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967
 - **elastic** | Software Engineer II (Go) - Observability - Integrations | Greece | https://jobs.elastic.co/jobs?gh_jid=8446115&gh_jid=8446115
 - **elastic** | Software Engineer II (Go) - Observability - Integrations | Portugal | https://jobs.elastic.co/jobs?gh_jid=8446116&gh_jid=8446116
+- **elastic** | Software Engineer II (Go) - Observability - Integrations | Spain | https://jobs.elastic.co/jobs?gh_jid=8412112&gh_jid=8412112
 - **elastic** | Software Engineer II - AI Observability  | Greece | https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123
-- **elastic** | Software Engineer II - AI Observability  | Spain | https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198
 - **elastic** | Software Engineer II - AI Observability  | Portugal | https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124
+- **elastic** | Software Engineer II - AI Observability  | Spain | https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198
 - **elastic** | Software Engineer II - Kibana Platform Security | Portugal | https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889
 - **elastic** | Software Engineer II - Kibana Platform Security | United Kingdom | https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891
-- **elastic** | Software Engineer II - Kibana Platform Security | Greece | https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890
 - **elastic** | Software Engineer II - Kibana Platform Security | Spain | https://jobs.elastic.co/jobs?gh_jid=8493938&gh_jid=8493938
+- **elastic** | Software Engineer II - Kibana Platform Security | Greece | https://jobs.elastic.co/jobs?gh_jid=8501890&gh_jid=8501890
 - **elementbiosciences** | AI Intern | San Diego - Headquarters | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004
 - **elementbiosciences** | Embedded System Intern | San Diego - Headquarters | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004
 - **elementbiosciences** | Software Automation Test Intern | San Diego - Headquarters | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004
@@ -1729,6 +1738,7 @@
 - **epwealth [lever]** | Data AI Engineering Intern | Torrance CA | https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b
 - **eqbank [lever]** | Data Platform Administrator | Toronto | https://jobs.lever.co/eqbank/762b2011-5731-4af8-86a4-b247fe3c3f57
 - **eqbank [lever]** | Data Scientist, Growth (12 month contract) | Toronto | https://jobs.lever.co/eqbank/6d858052-8862-47b5-a25e-5915424c6691
+- **eqbank [lever]** | RPA Engineer II (& Power Platform) | Toronto | https://jobs.lever.co/eqbank/4a7ba42b-fd91-4ef0-8824-38e567347a4b
 - **eqtcorporation** | AI Engineer I/II/III | Remote | https://job-boards.greenhouse.io/eqtcorporation/jobs/5475011008
 - **eqtcorporation** | Head of US Natural Gas Trading | Houston, TX | https://job-boards.greenhouse.io/eqtcorporation/jobs/5518396008
 - **eqtcorporation** | LNG Trader I/II | Houston, TX | https://job-boards.greenhouse.io/eqtcorporation/jobs/5438352008
@@ -1808,10 +1818,8 @@
 - **expedia [workday]** | iOS Engineer II - Search Entry | Washington - Seattle Campus | https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/iOS-Engineer-II---Search-Entry_R-109973
 - **expedia [workday]** | iOS Engineer II - Search Entry | Washington - Seattle Campus | https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/iOS-Engineer-II---Search-Entry_R-109973-1
 - **expedia [workday]** | iOS Engineer II - Vrbo Brand | Washington - Seattle Campus | https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883
-- **expedia [workday]** | iOS Engineer II - Vrbo Brand | Washington - Seattle Campus | https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Mobile-Engineer-II---iOS_R-111883-1
 - **expedia [workday]** | Layla AI - Talent Community (Expedia Group) | 4 Locations | https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Layla-AI---Talent-Community--Expedia-Group-_R-108990
 - **expedia [workday]** | Machine Learning Engineer III | Washington - Seattle Campus | https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111731
-- **expedia [workday]** | Machine Learning Engineer III | Washington - Seattle Campus | https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567
 - **expedia [workday]** | Machine Learning Engineering Graduate - August 2026 - Bangalore | India - Bangalore | https://expedia.wd108.myworkdayjobs.com/private/job/India---Bangalore/Machine-Learning-Engineering-Graduate---August-2026---Bangalore_R-98771
 - **expedia [workday]** | Machine Learning Science Graduate - PhD - 2026 - San Jose, Seattle | 2 Locations | https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Science-Graduate---PhD---2026---San-Jose--Seattle_R-98587-1
 - **expedia [workday]** | Machine Learning Science Intern - PhD - 2026 - Austin, San Jose | 2 Locations | https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Machine-Learning-Science-Intern---PhD---2026---Austin--San-Jose_R-98585
@@ -2778,6 +2786,7 @@
 - **kaluza [ashby]** | Platform Engineer (C3) | London, UK | https://jobs.ashbyhq.com/kaluza/98bd1a92-41f6-4cc8-9a10-44fc0ca271c5
 - **kaluza [ashby]** | Site Reliability Engineer TL1 | Bristol, UK | https://jobs.ashbyhq.com/kaluza/e7df3fc3-086a-4103-937d-1cab9cc88223
 - **kaluza [ashby]** | Software Engineer - 12 month FTC | Melbourne, Australia | https://jobs.ashbyhq.com/kaluza/a0eeae4a-b8a7-4169-b844-494d755084da
+- **kaluza [ashby]** | Software Engineer: Forward Deployed Engineering | Bristol, UK | https://jobs.ashbyhq.com/kaluza/79cbd3bd-f8c5-42ba-9594-f9dca20c1934
 - **keplar [ashby]** | Forward Deployed Researcher | Remote (US and Canada) | https://jobs.ashbyhq.com/keplar/0c4fa14d-e933-49dd-b3ce-037d76696da0
 - **kepler [lever]** | Embedded Software Designer (Networking) | Toronto, Ontario | https://jobs.lever.co/kepler/5c5a8196-f7ac-470a-9773-a13f044d7a0c
 - **kepler [lever]** | Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months) | Toronto, Ontario | https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307
@@ -3011,20 +3020,20 @@
 - **mongodb** | Software Engineer 2, Atlas Growth Partner Integrations | New York City | https://www.mongodb.com/careers/job/?gh_jid=8383896
 - **mongodb** | Software Engineer 3 , Cloud Payments | Cork, Ireland; Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8403312
 - **mongodb** | Software Engineer 3, Agentic Integrations | United States | https://www.mongodb.com/careers/job/?gh_jid=8406812
-- **mongodb** | Software Engineer 3, Agentic Integrations | Ontario | https://www.mongodb.com/careers/job/?gh_jid=8406857
 - **mongodb** | Software Engineer 3, Agentic Integrations | New York City | https://www.mongodb.com/careers/job/?gh_jid=8348102
+- **mongodb** | Software Engineer 3, Agentic Integrations | Ontario | https://www.mongodb.com/careers/job/?gh_jid=8406857
 - **mongodb** | Software Engineer 3, Atlas Agent Engine | New York City | https://www.mongodb.com/careers/job/?gh_jid=8366703
 - **mongodb** | Software Engineer 3, Atlas Clusters Platform | New York City | https://www.mongodb.com/careers/job/?gh_jid=8089859
 - **mongodb** | Software Engineer 3, Atlas Clusters Platform | New York City | https://www.mongodb.com/careers/job/?gh_jid=8351199
 - **mongodb** | Software Engineer 3, Atlas Clusters Workload Management | New York City | https://www.mongodb.com/careers/job/?gh_jid=8367902
 - **mongodb** | Software Engineer 3, Atlas Growth | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8487669
-- **mongodb** | Software Engineer 3, Billing Platform | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8435741
 - **mongodb** | Software Engineer 3, Billing Platform | New York City | https://www.mongodb.com/careers/job/?gh_jid=8435729
+- **mongodb** | Software Engineer 3, Billing Platform | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8435741
 - **mongodb** | Software Engineer 3, Database Integration and Observability | Cork, Ireland; Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8371679
-- **mongodb** | Software Engineer 3, Enterprise Advanced | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8349256
 - **mongodb** | Software Engineer 3, Enterprise Advanced | Gurugram | https://www.mongodb.com/careers/job/?gh_jid=8358109
-- **mongodb** | Software Engineer 3, Identity and Access Management | Toronto | https://www.mongodb.com/careers/job/?gh_jid=8313374
+- **mongodb** | Software Engineer 3, Enterprise Advanced | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8349256
 - **mongodb** | Software Engineer 3, Identity and Access Management | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8414057
+- **mongodb** | Software Engineer 3, Identity and Access Management | Toronto | https://www.mongodb.com/careers/job/?gh_jid=8313374
 - **mongodb** | Software Engineer 3, Kubernetes | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8349259
 - **mongodb** | Software Engineer 3, Kubernetes Platform | Cork, Ireland; Dublin; Ireland | https://www.mongodb.com/careers/job/?gh_jid=8337438
 - **mongodb** | Software Engineer 3, Query Optimization | Dublin, Ireland | https://www.mongodb.com/careers/job/?gh_jid=8286403
@@ -3202,8 +3211,8 @@
 - **Notion** | Software Engineering Intern, iOS (Summer 2027) | New York, New York | https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947
 - **novabiomedical** | Software Engineer I | Update per job | https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009
 - **novabiomedical** | Software Engineer II | Update per job | https://job-boards.greenhouse.io/novabiomedical/jobs/4562843009
-- **novabiomedical** | Software Engineer II | Update per job | https://job-boards.greenhouse.io/novabiomedical/jobs/4562822009
 - **novabiomedical** | Software Engineer II | Update per job | https://job-boards.greenhouse.io/novabiomedical/jobs/4562813009
+- **novabiomedical** | Software Engineer II | Update per job | https://job-boards.greenhouse.io/novabiomedical/jobs/4562822009
 - **novabiomedical** | Staff DevOps Engineer  (Medical Device/Firmware/Embedded) | Update per job | https://job-boards.greenhouse.io/novabiomedical/jobs/4562872009
 - **nowadays [ashby]** | Forward Deployed Engineer (Enterprise) | San Francisco | https://jobs.ashbyhq.com/nowadays/59e6f83e-e0e2-4d03-a2f7-fbf5276cccef
 - **nowadays [ashby]** | Software Engineer | San Francisco | https://jobs.ashbyhq.com/nowadays/05f3b81e-a218-4904-b18d-73d2267a84b6
@@ -4035,9 +4044,9 @@
 - **planetlabs** | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | https://job-boards.greenhouse.io/planetlabs/jobs/8496900
 - **planetlabs** | Intern, Software Engineer - Enterprise AI | San Francisco, CA | https://job-boards.greenhouse.io/planetlabs/jobs/8448489
 - **planetlabs** | Software Architect, Professional Services | Arlington, VA | https://job-boards.greenhouse.io/planetlabs/jobs/8418043
+- **planetlabs** | Software Engineer | Haarlem, Netherlands | https://job-boards.greenhouse.io/planetlabs/jobs/8233192
 - **planetlabs** | Software Engineer | Berlin, Germany | https://job-boards.greenhouse.io/planetlabs/jobs/8190766
 - **planetlabs** | Software Engineer | Ljubljana, Slovenia | https://job-boards.greenhouse.io/planetlabs/jobs/8233193
-- **planetlabs** | Software Engineer | Haarlem, Netherlands | https://job-boards.greenhouse.io/planetlabs/jobs/8233192
 - **planetlabs** | Software Engineer, Platform Operations (Kubernetes) | Canada, Remote | https://job-boards.greenhouse.io/planetlabs/jobs/7593419
 - **planetlabs** | Software Engineer, Platform Operations (Kubernetes) | United States, Remote | https://job-boards.greenhouse.io/planetlabs/jobs/7555019
 - **planetlabs** | Solutions Architect Deployment Strategist | Abu Dhabi, UAE | https://job-boards.greenhouse.io/planetlabs/jobs/7377994
@@ -4572,6 +4581,8 @@
 - **rescale [ashby]** | Intern - Software Engineer, AI | Remote (United States) | https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912
 - **rescale [ashby]** | Software Engineer, Agentic AI Systems | Remote (United States) | https://jobs.ashbyhq.com/rescale/7000359c-888c-4686-a17f-513a75d883a0
 - **rescale [ashby]** | Software Engineer, Money Team | Remote (North America) | https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6
+- **risepoint [workday]** | Analytics Solutions Co-Op | US - Remote | https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354
+- **risepoint [workday]** | Marketing & Ops Analytics Co-Op | US - Remote | https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Marketing---Ops-Analytics-Co-Op_JR101345
 - **rivet [ashby]** | AI Platform Engineer | Los Angeles, CA | https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be
 - **rivet [ashby]** | Deployment Strategist, Integration Partnerships | Washington, DC | https://jobs.ashbyhq.com/rivet/272a7af1-40bb-41de-9249-573f90ff338b
 - **rivet [ashby]** | Deployment Strategist, International | Washington, DC | https://jobs.ashbyhq.com/rivet/deba2a46-282b-47a7-a303-e2763904e09f
@@ -4604,13 +4615,13 @@
 - **robinhood** | Software Developer, Compute | Toronto, Canada | https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628
 - **robinhood** | Software Developer, Data Engineering | Toronto, Canada | https://boards.greenhouse.io/robinhood/jobs/5616144?t=gh_src=&gh_jid=5616144
 - **robinhood** | Software Engineer | New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099
-- **robinhood** | Software Engineer | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132
-- **robinhood** | Software Engineer | Bellevue, WA | https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412
 - **robinhood** | Software Engineer | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136
+- **robinhood** | Software Engineer | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132
 - **robinhood** | Software Engineer | New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477126?t=gh_src=&gh_jid=8477126
+- **robinhood** | Software Engineer | Bellevue, WA | https://boards.greenhouse.io/robinhood/jobs/8469412?t=gh_src=&gh_jid=8469412
+- **robinhood** | Software Engineer  | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399
 - **robinhood** | Software Engineer  | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139
 - **robinhood** | Software Engineer  | Bellevue, WA | https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242
-- **robinhood** | Software Engineer  | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8469399?t=gh_src=&gh_jid=8469399
 - **robinhood** | Software Engineer II, Backend | Menlo Park, CA; New York, NY | https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890
 - **robinhood** | Software Engineer, Backend - Government Products | Menlo Park, CA; New York, NY | https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931
 - **robinhood** | Software Engineer, Credit Cards & Banking Platform | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8469448?t=gh_src=&gh_jid=8469448
@@ -4757,22 +4768,23 @@
 - **samsara** | Head of Data Science | Remote - SF Bay Area | https://www.samsara.com/company/careers/roles/8329357?gh_jid=8329357
 - **samsara** | Head of Machine Learning - Perception and Detections | Remote - SF Bay Area | https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945
 - **samsara** | People Analytics AI Engineer | Remote - DC; Remote - NYC; Remote - Seattle; Remote - SF Bay Area | https://www.samsara.com/company/careers/roles/7858719?gh_jid=7858719
-- **samsara** | Software Engineer II | Remote - Canada | https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814
 - **samsara** | Software Engineer II | Remote - US | https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645
+- **samsara** | Software Engineer II | Remote - Canada | https://www.samsara.com/company/careers/roles/8412814?gh_jid=8412814
+- **samsara** | Software Engineering Internship - London | London - UK2 | https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093
 - **samsara** | Specialist Seller - Enterprise Select - (AI Products) | Remote - CA; Remote - NY; Remote - OH; Remote - TX | https://www.samsara.com/company/careers/roles/8325410?gh_jid=8325410
 - **samsara** | Specialist Seller - Enterprise Select -(AI Products) | Remote - CA; Remote - NC | https://www.samsara.com/company/careers/roles/8325411?gh_jid=8325411
+- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - NY | https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331
 - **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - DC | https://www.samsara.com/company/careers/roles/7982336?gh_jid=7982336
 - **samsara** | Specialist Seller, Enterprise Core (AI Products) | Atlanta, Georgia, United States; Remote - Chicago; Remote - MA; Remote - TX | https://www.samsara.com/company/careers/roles/7960413?gh_jid=7960413
-- **samsara** | Specialist Seller, Enterprise Core (AI Products) | Remote - NY | https://www.samsara.com/company/careers/roles/7982331?gh_jid=7982331
 - **samsara** | Specialist Seller, Enterprise Select (AI Products) | Remote - US | https://www.samsara.com/company/careers/roles/7292081?gh_jid=7292081
-- **samsara** | Staff Application Security Engineer | Remote - NYC | https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146
+- **samsara** | Staff Application Security Engineer | Remote - Dallas | https://www.samsara.com/company/careers/roles/8205149?gh_jid=8205149
 - **samsara** | Staff Application Security Engineer | Atlanta, Georgia, United States; Remote - FL; Remote - PA | https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183
 - **samsara** | Staff Application Security Engineer | United Kingdom | https://www.samsara.com/company/careers/roles/8180630?gh_jid=8180630
 - **samsara** | Staff Application Security Engineer | Remote - Seattle | https://www.samsara.com/company/careers/roles/8205118?gh_jid=8205118
 - **samsara** | Staff Application Security Engineer | Remote - DC | https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139
-- **samsara** | Staff Application Security Engineer | Remote - Dallas | https://www.samsara.com/company/careers/roles/8205149?gh_jid=8205149
-- **samsara** | Staff Applied Scientist, Safety AI | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario | https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589
+- **samsara** | Staff Application Security Engineer | Remote - NYC | https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146
 - **samsara** | Staff Applied Scientist, Safety AI | Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote - US | https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147
+- **samsara** | Staff Applied Scientist, Safety AI | Remote - Calgary; Remote - Canada; Remote - Montreal; Remote - Ontario | https://www.samsara.com/company/careers/roles/8478589?gh_jid=8478589
 - **samsungresearchamericainternship** | 2027 Spring Intern, Robotics Lab | 665 Clyde Avenue, Mountain View,  CA, USA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927812002
 - **samsungresearchamericainternship** | 2027 Spring/Summer Intern, Computer Vision | 665 Clyde Avenue, Mountain View,  CA, USA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002
 - **samsungresearchamericainternship** | 2027 Spring/Summer PhD Intern, AI Research | 665 Clyde Avenue, Mountain View,  CA, USA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002
@@ -5976,19 +5988,21 @@
 - **swarmaero [ashby]** | Systems Engineer | Oxnard | https://jobs.ashbyhq.com/swarmaero/f950d9ab-8568-48b9-a0b0-b9c3559b73d3
 - **swarmaero [ashby]** | Systems Engineer, Aircraft Software | Oxnard | https://jobs.ashbyhq.com/swarmaero/1bb59ee2-b721-4491-b0d0-da577948ea20
 - **swarmaero [ashby]** | Vice President, Software | Remote | https://jobs.ashbyhq.com/swarmaero/374b154f-e922-4cb4-b508-f543199dd433
+- **symbotic [workday]** | Intern - PhD, Physical AI Engineering | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202
+- **symbotic [workday]** | Intern- PhD Applied Scientist, Robotics Planning | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/PhD-Applied-Scientist--Routing_R7966
+- **symbotic [workday]** | Intern- Robot Perception | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964
+- **symbotic [workday]** | New Grad- Robotics Controls Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Controls-Engineer_R8807
+- **symbotic [workday]** | Robotics Planning Engineer (All Levels) | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robotics-Planning-Engineer--All-Levels-_R7014
+- **symbotic [workday]** | Software Support Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/System-Support-Engineer_R7020
+- **symbotic [workday]** | Staff Deployment Engineer (DevOps, Platform) | VNM Ho Chi Minh | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--Python--Kubernetes-_R8422
+- **symbotic [workday]** | Staff Mechatronics Engineer - Mobile Bot | USA Milpitas, CA | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Milpitas-CA/Staff-Mechanical-Engineer---Mobile-Bot_R8316
+- **symbotic [workday]** | Staff Robotics Platform Software Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Robotics-Software-Engineer_R8608
+- **symbotic [workday]** | Staff Robotics Software Engineer, Perception & AI | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Robotics-Software-Engineer--Perception---AI_R8366
+- **symbotic [workday]** | Staff Support Software Engineer | USA Wilmington,  MA - HQ | https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Staff-Support-Software-Engineer_R7298
 - **tactilemedical** | Data Analytics & Enablement Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009
 - **tactilemedical** | Digital Firmware Engineer Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009
 - **tactilemedical** | Salesforce Software Engineer Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
 - **tahoebio-ai [lever]** | Machine Learning Research Intern (Summer 2027) | South San Francisco | https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336
-- **takeda [workday]** | 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Cambridge, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193718
-- **takeda [workday]** | 2027 Summer Internship Program: Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743
-- **takeda [workday]** | 2027 Summer Internship Program: Manufacturing Science AI/ML Intern | USA - IL - Round Lake - Drug Delivery | https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740
-- **takeda [workday]** | 2027 Summer Internship Program: Operational Technology and Computerized Systems Engineering Validation Intern | Brooklyn Park, MN | https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Operational-Technology-and-Computerized-Systems-Engineering-Validation-Intern_R0195247
-- **takeda [workday]** | 2027 Summer Internship Program: Quality Systems & Data Analytics Intern | USA - MA - Hayden - 45-55 | https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710
-- **takeda [workday]** | Data Scientist | Lexington, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/Data-Scientist_R0193233
-- **takeda [workday]** | Data Scientist | Cambridge, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/Data-Scientist_R0195954-1
-- **takeda [workday]** | Head, Data & Quantitative Sciences DD&T | Boston, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Boston-MA/Head--Data---Quantitative-Sciences-DD-T_R0189142
-- **takeda [workday]** | Laborant Analytics Endotoxin &  Bioburden Testing (w/m/d) | Singen, Germany | https://takeda.wd502.myworkdayjobs.com/external/job/Singen-Germany/Laborant-Analytics-Endotoxin----Bioburden-Testing--w-m-d-_R0195839-1
 - **tandemdiabetes [workday]** | Embedded Software Engineer I | California - High Bluff | https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1
 - **tanium** | AI Data Scientist Intern - Summer 2027  | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | https://job-boards.greenhouse.io/tanium/jobs/8176472
 - **tanium** | AI Research Scientist | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Reston, VA (Hybrid) | https://job-boards.greenhouse.io/tanium/jobs/8232146
@@ -6511,11 +6525,11 @@
 - **voyagertechnologiesinc** | Forward Deployed Engineer – Space Electronics | Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4510109009
 - **voyagertechnologiesinc** | Full Stack Software Engineer | Pittsburgh, PA; Littleton, CO | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4552758009
 - **voyagertechnologiesinc** | Machine Learning Engineer | El Segundo, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4506412009
-- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519914009
-- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Folsom, CA; Long Beach, CA; Huntsville, AL; Reno, NV | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4408506009
 - **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519905009
-- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Folsom, CA, Reno, NV, Huntsville, AL or Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4471229009
+- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Folsom, CA; Long Beach, CA; Huntsville, AL; Reno, NV | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4408506009
+- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519914009
 - **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519948009
+- **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Folsom, CA, Reno, NV, Huntsville, AL or Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4471229009
 - **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4519962009
 - **voyagertechnologiesinc** | Modeling & Simulation Systems Engineer V | Folsom, CA, Reno, NV, Huntsville, AL or Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4471246009
 - **voyagertechnologiesinc** | Software Engineer – Agentic Computational Engineering | Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4509499009
@@ -6526,8 +6540,8 @@
 - **voyagertechnologiesinc** | Systems Engineer III - Test | Reno, NV or Folsom, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4407260009
 - **voyagertechnologiesinc** | Systems Engineer IV - Test | Reno, NV or Folsom, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4312842009
 - **voyagertechnologiesinc** | Systems Engineer – Project Engineer III | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4391376009
-- **voyagertechnologiesinc** | Systems Engineer – Project Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4394246009
 - **voyagertechnologiesinc** | Systems Engineer – Project Engineer IV | Folsom, CA; Reno, NV; Long Beach; Huntsville, AL or Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4375538009
+- **voyagertechnologiesinc** | Systems Engineer – Project Engineer IV | Long Beach, CA | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4394246009
 - **voyagertechnologiesinc** | Systems Engineer – Project Engineer V | Folsom, CA; Reno, NV; Long Beach, CA; Huntsville, AL; Remote | https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4516549009
 - **waabi [lever]** | 2027 Intern, PhD Research Scientist | Toronto, ON | https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e
 - **waabi [lever]** | Applied Scientist | Toronto, ON | https://jobs.lever.co/waabi/df57aa7f-9ce4-46f7-93a5-f8e06c3ae0f3
