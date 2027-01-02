@@ -1,4 +1,4 @@
-# Currently open matching roles (6721)
+# Currently open matching roles (6701)
 
 - **abridge [ashby]** | Associate General Counsel, AI Products   | SF Office | https://jobs.ashbyhq.com/Abridge/c709786d-5d36-4c8a-b973-e4cd0c2a16cd
 - **abridge [ashby]** | Engineering Leader, GenAI | SF Office | https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d
@@ -1222,17 +1222,11 @@
 - **chaosindustries** | Mid-Career Software Engineer | El Segundo, CA | https://job-boards.greenhouse.io/chaosindustries/jobs/5315958007
 - **chaosindustries** | Product Security Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5270684007
 - **chaosindustries** | Production Software Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5257703007
-- **chaosindustries** | Software Engineer, Numerical Computing | Washington, District of Columbia, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5260586007
 - **chaosindustries** | Software Engineer, Numerical Computing | Washington, District of Columbia, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5311607007
+- **chaosindustries** | Software Engineer, Numerical Computing | Washington, District of Columbia, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5260586007
 - **chaosindustries** | Software Engineer, Sensing Systems | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5269079007
 - **chaosindustries** | Staff Hardware Systems Engineer | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5226285007
 - **chaosindustries** | Systems Engineer, Integration & Test | El Segundo, California, United States | https://job-boards.greenhouse.io/chaosindustries/jobs/5223416007
-- **chathamfinancial [workday]** | 2027 Software Engineering Intern | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/XMLNAME-2027-Software-Engineering-Intern_R-100348
-- **chathamfinancial [workday]** | 2027 Software Engineering Intern | Denver | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Denver/XMLNAME-2027-Software-Engineering-Intern_R-100349
-- **chathamfinancial [workday]** | Application Support & Software Analyst | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/Application-Support---Software-Analyst_R-100372
-- **chathamfinancial [workday]** | Data Engineer | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/Data-Engineer_R-100347
-- **chathamfinancial [workday]** | Data Engineer, Asset Platform | Bucharest | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Bucharest/Data-Engineer--Asset-Platform_R-100281
-- **chathamfinancial [workday]** | Product Software Engineer- AI Workflow Applications | Kennett Square | https://chathamfinancial.wd501.myworkdayjobs.com/ChathamFinancial/job/Kennett-Square/Product-Software-Engineer--AI-Workflow-Applications_R-100371
 - **chime** | AI/ML Engineer | Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002
 - **chime** | Software Engineer, Deposits & Insights | San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002
 - **chime** | Software Engineer, Financial Platform | New York, NY, USA; San Francisco, CA, USA | https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002
@@ -1389,7 +1383,6 @@
 - **composio [ashby]** | Infrastructure Engineer | San Francisco | https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e
 - **composio [ashby]** | Security Engineer | San Francisco | https://jobs.ashbyhq.com/composio/3f56e9d4-22fc-4279-81ec-5e8512597fbe
 - **composio [ashby]** | Systems Engineer | San Francisco | https://jobs.ashbyhq.com/composio/8ac5ca78-da0f-422f-a5e6-41a321fefde3
-- **conning [workday]** | Investment Data Analyst Intern (Summer 2027) | Hartford, CT | https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136
 - **coreweave** |  Software Engineer, Kubernetes Core Interfaces | Livingston, NJ / New York, NY  | https://coreweave.com/careers/job?4656273006&board=coreweave&gh_jid=4656273006
 - **coreweave** | Associate AI Operations Engineer | Sunnyvale, CA | https://coreweave.com/careers/job?4736351006&board=coreweave&gh_jid=4736351006
 - **coreweave** | Business Systems Engineer | Dallas, TX | https://coreweave.com/careers/job?4739270006&board=coreweave&gh_jid=4739270006
@@ -1722,8 +1715,6 @@
 - **elementbiosciences** | Embedded System Intern | San Diego - Headquarters | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004
 - **elementbiosciences** | Software Automation Test Intern | San Diego - Headquarters | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004
 - **elementbiosciences** | Software Development Intern | San Diego - Headquarters | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004
-- **emersoncollective [lever]** | Summer Intern, Technology: CRM AI Enablement | New York, NY | https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9
-- **emersoncollective [lever]** | Summer Intern, Technology: Enterprise Platforms and Data | New York, NY | https://jobs.lever.co/emersoncollective/9fec917d-229f-4d2d-9148-3856840da8d2
 - **enfos** | Software Engineer | Durham, NC | https://job-boards.greenhouse.io/enfos/jobs/4469140009
 - **enfos** | Software Engineer Intern (Summer 2027) | Durham, NC | https://job-boards.greenhouse.io/enfos/jobs/4469165009
 - **enfos** | Software Engineer Intern (Summer 2027) | Chicago, IL | https://job-boards.greenhouse.io/enfos/jobs/4547269009
@@ -4582,8 +4573,6 @@
 - **rescale [ashby]** | Intern - Software Engineer, AI | Remote (United States) | https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912
 - **rescale [ashby]** | Software Engineer, Agentic AI Systems | Remote (United States) | https://jobs.ashbyhq.com/rescale/7000359c-888c-4686-a17f-513a75d883a0
 - **rescale [ashby]** | Software Engineer, Money Team | Remote (North America) | https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6
-- **risepoint [workday]** | Analytics Solutions Co-Op | US - Remote | https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354
-- **risepoint [workday]** | Marketing & Ops Analytics Co-Op | US - Remote | https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Marketing---Ops-Analytics-Co-Op_JR101345
 - **rivet [ashby]** | AI Platform Engineer | Los Angeles, CA | https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be
 - **rivet [ashby]** | Deployment Strategist, Integration Partnerships | Washington, DC | https://jobs.ashbyhq.com/rivet/272a7af1-40bb-41de-9249-573f90ff338b
 - **rivet [ashby]** | Deployment Strategist, International | Washington, DC | https://jobs.ashbyhq.com/rivet/deba2a46-282b-47a7-a303-e2763904e09f
@@ -4739,6 +4728,7 @@
 - **salesforce [workday]** | Research Scientist - Salesforce AI Research | 2 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---Palo-Alto/Research-Scientist---Salesforce-AI-Research_JR365307
 - **salesforce [workday]** | Sales Compensation Associate Analyst +AI | India - Hyderabad | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514
 - **salesforce [workday]** | Software Engineer Junior — AI, Automation & Data | Mexico - Mexico City | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628
+- **salesforce [workday]** | Software Engineer SMTS | New York - New York | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineer-SMTS_JR365753
 - **salesforce [workday]** | Software Engineer SSR - Software Engineer — AI, Automation & Data | Mexico - Mexico City | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer---Junior---SSR---Automation---Reliability_JR364275
 - **salesforce [workday]** | Software Engineering AMTS (College Grad) | 7 Locations | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1
 - **salesforce [workday]** | Software Engineering AMTS (College Grad) | 7 Locations | https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047
@@ -5807,7 +5797,6 @@
 - **squarepointcapital** | Trading Infrastructure Specialist – Graduate Program | London, Montreal, Hong Kong, New York, Singapore | https://www.squarepoint-capital.com/open-opportunities?id=7757021&gh_jid=7757021
 - **squarepointcapital** | Travel Expense Administrator  | Bangalore | https://www.squarepoint-capital.com/open-opportunities?id=8143429&gh_jid=8143429
 - **stackav** | Staff Full-Stack Software Engineer, Machine Learning Platform | Pittsburgh, PA or Remote | https://job-boards.greenhouse.io/stackav/jobs/5234073007
-- **standtogether [lever]** | Technology Solutions Engineer | Arlington, VA | https://jobs.lever.co/standtogether/28ad1bf7-b441-47bb-a380-a5fe86c7895f
 - **steel [ashby]** | Software Engineer Intern (Summer 2027) | Toronto | https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c
 - **steerbridge [lever]** | Data Scientist | Vienna, VA | https://jobs.lever.co/steerbridge/8b142547-4cac-4829-be39-841919f4c94a
 - **steerbridge [lever]** | EUD Infrastructure & Readiness Practitioner | Washington, DC | https://jobs.lever.co/steerbridge/8687fe87-80d5-4ebc-90f2-369c5257aaa7
@@ -6002,15 +5991,6 @@
 - **tactilemedical** | Digital Firmware Engineer Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009
 - **tactilemedical** | Salesforce Software Engineer Intern | Minneapolis, Minnesota | https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009
 - **tahoebio-ai [lever]** | Machine Learning Research Intern (Summer 2027) | South San Francisco | https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336
-- **takeda [workday]** | 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Cambridge, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193718
-- **takeda [workday]** | 2027 Summer Internship Program: Deviation Data Analysis and Continuous Improvement Intern | Brooklyn Park, MN | https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743
-- **takeda [workday]** | 2027 Summer Internship Program: Manufacturing Science AI/ML Intern | USA - IL - Round Lake - Drug Delivery | https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740
-- **takeda [workday]** | 2027 Summer Internship Program: Operational Technology and Computerized Systems Engineering Validation Intern | Brooklyn Park, MN | https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Operational-Technology-and-Computerized-Systems-Engineering-Validation-Intern_R0195247
-- **takeda [workday]** | 2027 Summer Internship Program: Quality Systems & Data Analytics Intern | USA - MA - Hayden - 45-55 | https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710
-- **takeda [workday]** | Data Scientist | Lexington, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/Data-Scientist_R0193233
-- **takeda [workday]** | Data Scientist | Cambridge, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Cambridge-MA/Data-Scientist_R0195954-1
-- **takeda [workday]** | Head, Data & Quantitative Sciences DD&T | Boston, MA | https://takeda.wd502.myworkdayjobs.com/external/job/Boston-MA/Head--Data---Quantitative-Sciences-DD-T_R0189142
-- **takeda [workday]** | Laborant Analytics Endotoxin &  Bioburden Testing (w/m/d) | Singen, Germany | https://takeda.wd502.myworkdayjobs.com/external/job/Singen-Germany/Laborant-Analytics-Endotoxin----Bioburden-Testing--w-m-d-_R0195839-1
 - **tandemdiabetes [workday]** | Embedded Software Engineer I | California - High Bluff | https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Embedded-Software-Engineer-I_JR101820-1
 - **tanium** | AI Data Scientist Intern - Summer 2027  | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | https://job-boards.greenhouse.io/tanium/jobs/8176472
 - **tanium** | AI Research Scientist | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Reston, VA (Hybrid) | https://job-boards.greenhouse.io/tanium/jobs/8232146
